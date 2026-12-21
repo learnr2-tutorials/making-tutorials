@@ -18,6 +18,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`gelman.bda`](#gelmanbda) | [*Bayesian Data Analysis*](https://sites.stat.columbia.edu/gelman/book/) (3rd edition) by Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, and Donald B. Rubin | 23, one per chapter |
 | [`openintro.statistics`](#openintrostatistics) | [*OpenIntro Statistics*](https://www.openintro.org/book/os/) (4th edition) by David Diez, Mine Çetinkaya-Rundel, and Christopher D Barr | 9, one per chapter |
 | [`openintro.highschool`](#openintrohighschool) | [*Advanced High School Statistics*](https://www.openintro.org/book/ahss/) (4th edition) by Leah Dorazio, David Diez, Mine Çetinkaya-Rundel, and Christopher D Barr | 5, one per chapter |
+| [`think.bayes`](#thinkbayes) | [*Think Bayes*](https://allendowney.github.io/ThinkBayes2/) (2nd edition) by Allen B. Downey | 20, one per chapter |
 
 ### openintro.modern
 
@@ -278,6 +279,37 @@ The package takes the author's surname and the book's well-known initials, as `w
 | 4 | [Inference for Numerical Data: Means](https://github.com/learnr2-tutorials/openintro.highschool/tree/main/inst/tutorials/inference-for-means) | [Chapter 4: Inference for numerical data: means](https://github.com/OpenIntroOrg/advanced-high-school-statistics/tree/master/ch_inference_for_means) |
 | 5 | [Regression Analysis](https://github.com/learnr2-tutorials/openintro.highschool/tree/main/inst/tutorials/regression-analysis) | [Chapter 5: Regression Analysis](https://github.com/OpenIntroOrg/advanced-high-school-statistics/tree/master/ch_regression_analysis) |
 
+### think.bayes
+
+[Repository](https://github.com/learnr2-tutorials/think.bayes) · [Website](https://learnr2-tutorials.github.io/think.bayes/) · [Project guide](https://github.com/learnr2-tutorials/think.bayes/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Think Bayes*](https://allendowney.github.io/ThinkBayes2/) (2nd edition, 2023) by Allen B. Downey, a book whose text is under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), built from its Jupyter notebook source, [AllenDowney/ThinkBayes2](https://github.com/AllenDowney/ThinkBayes2).
+
+Like `think.stats`, `think.bayes` takes the Think series name and teaches the book's Bayesian ideas in R rather than Python, representing discrete prior and posterior distributions directly with tidyverse tibbles. A data file several of its tutorials use ships once, in the first tutorial that uses it.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Probability](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/probability) | [Chapter 1: Probability](https://allendowney.github.io/ThinkBayes2/chap01.html) |
+| 2 | [Bayes's Theorem](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/bayes-theorem) | [Chapter 2: Bayes's Theorem](https://allendowney.github.io/ThinkBayes2/chap02.html) |
+| 3 | [Distributions](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/distributions) | [Chapter 3: Distributions](https://allendowney.github.io/ThinkBayes2/chap03.html) |
+| 4 | [Estimating Proportions](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/estimating-proportions) | [Chapter 4: Estimating Proportions](https://allendowney.github.io/ThinkBayes2/chap04.html) |
+| 5 | [Estimating Counts](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/estimating-counts) | [Chapter 5: Estimating Counts](https://allendowney.github.io/ThinkBayes2/chap05.html) |
+| 6 | [Odds and Addends](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/odds-and-addends) | [Chapter 6: Odds and Addends](https://allendowney.github.io/ThinkBayes2/chap06.html) |
+| 7 | [Minimum, Maximum, and Mixture](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/minimum-maximum-mixture) | [Chapter 7: Minimum, Maximum, and Mixture](https://allendowney.github.io/ThinkBayes2/chap07.html) |
+| 8 | [Poisson Processes](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/poisson-processes) | [Chapter 8: Poisson Processes](https://allendowney.github.io/ThinkBayes2/chap08.html) |
+| 9 | [Decision Analysis](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/decision-analysis) | [Chapter 9: Decision Analysis](https://allendowney.github.io/ThinkBayes2/chap09.html) |
+| 10 | [Testing](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/testing) | [Chapter 10: Testing](https://allendowney.github.io/ThinkBayes2/chap10.html) |
+| 11 | [Comparison](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/comparison) | [Chapter 11: Comparison](https://allendowney.github.io/ThinkBayes2/chap11.html) |
+| 12 | [Classification](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/classification) | [Chapter 12: Classification](https://allendowney.github.io/ThinkBayes2/chap12.html) |
+| 13 | [Inference](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/inference) | [Chapter 13: Inference](https://allendowney.github.io/ThinkBayes2/chap13.html) |
+| 14 | [Survival Analysis](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/survival-analysis) | [Chapter 14: Survival Analysis](https://allendowney.github.io/ThinkBayes2/chap14.html) |
+| 15 | [Mark and Recapture](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/mark-and-recapture) | [Chapter 15: Mark and Recapture](https://allendowney.github.io/ThinkBayes2/chap15.html) |
+| 16 | [Logistic Regression](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/logistic-regression) | [Chapter 16: Logistic Regression](https://allendowney.github.io/ThinkBayes2/chap16.html) |
+| 17 | [Regression](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/regression) | [Chapter 17: Regression](https://allendowney.github.io/ThinkBayes2/chap17.html) |
+| 18 | [Conjugate Priors](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/conjugate-priors) | [Chapter 18: Conjugate Priors](https://allendowney.github.io/ThinkBayes2/chap18.html) |
+| 19 | [MCMC](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/mcmc) | [Chapter 19: MCMC](https://allendowney.github.io/ThinkBayes2/chap19_v3.html) |
+| 20 | [Approximate Bayesian Computation](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/approximate-bayesian-comp) | [Chapter 20: Approximate Bayesian Computation](https://allendowney.github.io/ThinkBayes2/chap20.html) |
+
 ## Projects in progress
 
 None at present.
@@ -313,7 +345,6 @@ OpenIntro calls *Introductory Statistics with Randomization and Simulation* de-e
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
 | Not chosen | [*Bayes Rules!*](https://www.bayesrulesbook.com) | 1st | Alicia A. Johnson, Miles Q. Ott, and Mine Dogucu | [CC BY-NC-SA 4.0](https://www.bayesrulesbook.com/preface.html) | None found. The companion package is [bayes-rules/bayesrules](https://github.com/bayes-rules/bayesrules). |
-| Not chosen | [*Think Bayes*](https://allendowney.github.io/ThinkBayes2) | 2nd, 2023 | Allen B. Downey | [CC BY-NC-SA 4.0](https://github.com/AllenDowney/ThinkBayes2), per the README. The repo's LICENSE.txt is MIT, probably for the code. | Jupyter notebooks, [AllenDowney/ThinkBayes2](https://github.com/AllenDowney/ThinkBayes2) |
 
 ### Regression and causal inference
 
