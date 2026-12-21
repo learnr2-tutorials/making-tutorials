@@ -21,6 +21,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`think.bayes`](#thinkbayes) | [*Think Bayes*](https://allendowney.github.io/ThinkBayes2/) (2nd edition) by Allen B. Downey | 20, one per chapter |
 | [`wickham.advanced`](#wickhamadvanced) | [*Advanced R*](https://adv-r.hadley.nz/) (2nd edition) by Hadley Wickham | 25, one per chapter |
 | [`irizarry.wrangling`](#irizarrywrangling) | [*Introduction to Data Science: Data Wrangling and Visualization with R*](https://rafalab.dfci.harvard.edu/dsbook-part-1/) (2nd edition, Part 1) by Rafael A. Irizarry | 20, one per chapter |
+| [`openintro.randomization`](#openintrorandomization) | [*Introductory Statistics with Randomization and Simulation*](https://www.openintro.org/book/isrs/) (1st edition) by David M Diez, Christopher D Barr, and Mine Çetinkaya-Rundel | 6, one per chapter |
 
 ### openintro.modern
 
@@ -375,6 +376,21 @@ Like `think.stats`, `think.bayes` takes the Think series name and teaches the bo
 | 19 | [Git and GitHub](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/git) | [Chapter 19: Git and GitHub](https://rafalab.dfci.harvard.edu/dsbook-part-1/productivity/git.html) |
 | 20 | [Reproducible Projects](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/reproducible-projects) | [Chapter 20: Reproducible projects](https://rafalab.dfci.harvard.edu/dsbook-part-1/productivity/reproducible-projects.html) |
 
+### openintro.randomization
+
+[Repository](https://github.com/learnr2-tutorials/openintro.randomization) · [Website](https://learnr2-tutorials.github.io/openintro.randomization/) · [Project guide](https://github.com/learnr2-tutorials/openintro.randomization/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Introductory Statistics with Randomization and Simulation*](https://www.openintro.org/book/isrs/) (1st edition, 2014) by David M Diez, Christopher D Barr, and Mine Çetinkaya-Rundel, a book under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The book has no public source files on OpenIntro's repositories and no chapter pages, so the table names each chapter without a link.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction to Data](https://github.com/learnr2-tutorials/openintro.randomization/tree/main/inst/tutorials/introduction-to-data) | Chapter 1: Introduction to data |
+| 2 | [Foundation for Inference](https://github.com/learnr2-tutorials/openintro.randomization/tree/main/inst/tutorials/foundation-for-inference) | Chapter 2: Foundation for inference |
+| 3 | [Inference for Categorical Data](https://github.com/learnr2-tutorials/openintro.randomization/tree/main/inst/tutorials/inference-categorical) | Chapter 3: Inference for categorical data |
+| 4 | [Inference for Numerical Data](https://github.com/learnr2-tutorials/openintro.randomization/tree/main/inst/tutorials/inference-numerical) | Chapter 4: Inference for numerical data |
+| 5 | [Introduction to Linear Regression](https://github.com/learnr2-tutorials/openintro.randomization/tree/main/inst/tutorials/linear-regression) | Chapter 5: Introduction to linear regression |
+| 6 | [Multiple and Logistic Regression](https://github.com/learnr2-tutorials/openintro.randomization/tree/main/inst/tutorials/multiple-logistic-regression) | Chapter 6: Multiple and logistic regression |
+
 ## Projects in progress
 
 None at present.
@@ -390,11 +406,8 @@ A book's package name is chosen with care when its collection is taken up (guide
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
 | `openintro.biomedical` | [*Introductory Statistics for the Life and Biomedical Sciences*](https://www.openintro.org/book/biostat/) | 1st, 2020 | Julie Vu and David Harrington | CC BY-SA: [3.0](https://www.openintro.org/license) on openintro.org, [4.0](https://leanpub.com/biostat) on Leanpub. Check the book's copyright page. | None public. The [PDF](https://leanpub.com/biostat) only. |
-| `openintro.randomization` | [*Introductory Statistics with Randomization and Simulation*](https://www.openintro.org/book/isrs/) | 1st, 2014 | David M Diez, Christopher D Barr, and Mine Çetinkaya-Rundel | [CC BY-SA 3.0](https://www.openintro.org/license) | None public. The PDF only. |
 | Not chosen | [*Introductory Statistics*](https://openstax.org/details/books/introductory-statistics-2e) | 2nd | Barbara Illowsky and Susan Dean | [CC BY-NC-SA 4.0](https://openstax.org/books/introductory-statistics-2e/pages/preface). Some third-party art carries its own license. | CNXML, [openstax/osbooks-introductory-statistics-bundle](https://github.com/openstax/osbooks-introductory-statistics-bundle) |
 | Not chosen | [*Introduction to Probability*](https://probabilitybook.net) | [2nd, 2019](https://www.routledge.com/Introduction-to-Probability-Second-Edition/Blitzstein-Hwang/p/book/9781138369917) | Joseph K. Blitzstein and Jessica Hwang | None found; free PDF. Check the PDF's copyright page. | None public. The PDF only. |
-
-OpenIntro calls *Introductory Statistics with Randomization and Simulation* de-emphasized: *Introduction to Modern Statistics*, already a collection, is its successor. Decide whether it needs a collection of its own before starting one.
 
 ### Statistical learning and machine learning
 
