@@ -20,6 +20,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`openintro.highschool`](#openintrohighschool) | [*Advanced High School Statistics*](https://www.openintro.org/book/ahss/) (4th edition) by Leah Dorazio, David Diez, Mine Çetinkaya-Rundel, and Christopher D Barr | 5, one per chapter |
 | [`think.bayes`](#thinkbayes) | [*Think Bayes*](https://allendowney.github.io/ThinkBayes2/) (2nd edition) by Allen B. Downey | 20, one per chapter |
 | [`wickham.advanced`](#wickhamadvanced) | [*Advanced R*](https://adv-r.hadley.nz/) (2nd edition) by Hadley Wickham | 25, one per chapter |
+| [`irizarry.wrangling`](#irizarrywrangling) | [*Introduction to Data Science: Data Wrangling and Visualization with R*](https://rafalab.dfci.harvard.edu/dsbook-part-1/) (2nd edition, Part 1) by Rafael A. Irizarry | 20, one per chapter |
 
 ### openintro.modern
 
@@ -345,6 +346,35 @@ Like `think.stats`, `think.bayes` takes the Think series name and teaches the bo
 | 24 | [Improving Performance](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/improving-performance) | [Chapter 24: Improving performance](https://adv-r.hadley.nz/perf-improve.html) |
 | 25 | [Rewriting R Code in C++](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/rcpp) | [Chapter 25: Rewriting R code in C++](https://adv-r.hadley.nz/rcpp.html) |
 
+### irizarry.wrangling
+
+[Repository](https://github.com/learnr2-tutorials/irizarry.wrangling) · [Website](https://learnr2-tutorials.github.io/irizarry.wrangling/) · [Project guide](https://github.com/learnr2-tutorials/irizarry.wrangling/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Introduction to Data Science: Data Wrangling and Visualization with R*](https://rafalab.dfci.harvard.edu/dsbook-part-1/) (2nd edition, Part 1) by Rafael A. Irizarry, a book under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), built from its Quarto source, [rafalab/dsbook-part-1](https://github.com/rafalab/dsbook-part-1).
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Getting Started](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/getting-started) | [Chapter 1: Getting started](https://rafalab.dfci.harvard.edu/dsbook-part-1/R/getting-started.html) |
+| 2 | [R Basics](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/r-basics) | [Chapter 2: R basics](https://rafalab.dfci.harvard.edu/dsbook-part-1/R/R-basics.html) |
+| 3 | [Programming Basics](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/programming-basics) | [Chapter 3: Programming basics](https://rafalab.dfci.harvard.edu/dsbook-part-1/R/programming-basics.html) |
+| 4 | [The Tidyverse](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/tidyverse) | [Chapter 4: The tidyverse](https://rafalab.dfci.harvard.edu/dsbook-part-1/R/tidyverse.html) |
+| 5 | [data.table](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/data-table) | [Chapter 5: data.table](https://rafalab.dfci.harvard.edu/dsbook-part-1/R/data-table.html) |
+| 6 | [Importing Data](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/importing-data) | [Chapter 6: Importing data](https://rafalab.dfci.harvard.edu/dsbook-part-1/R/importing-data.html) |
+| 7 | [Visualizing Data Distributions](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/distributions) | [Chapter 7: Visualizing data distributions](https://rafalab.dfci.harvard.edu/dsbook-part-1/dataviz/distributions.html) |
+| 8 | [ggplot2](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/ggplot2) | [Chapter 8: ggplot2](https://rafalab.dfci.harvard.edu/dsbook-part-1/dataviz/ggplot2.html) |
+| 9 | [Data Visualization Principles](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/dataviz-principles) | [Chapter 9: Data visualization principles](https://rafalab.dfci.harvard.edu/dsbook-part-1/dataviz/dataviz-principles.html) |
+| 10 | [Data Visualization in Practice](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/dataviz-in-practice) | [Chapter 10: Data visualization in practice](https://rafalab.dfci.harvard.edu/dsbook-part-1/dataviz/dataviz-in-practice.html) |
+| 11 | [Reshaping Data](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/reshaping-data) | [Chapter 11: Reshaping data](https://rafalab.dfci.harvard.edu/dsbook-part-1/wrangling/reshaping-data.html) |
+| 12 | [Joining Tables](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/joining-tables) | [Chapter 12: Joining tables](https://rafalab.dfci.harvard.edu/dsbook-part-1/wrangling/joining-tables.html) |
+| 13 | [Parsing Dates and Times](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/dates-and-times) | [Chapter 13: Parsing dates and times](https://rafalab.dfci.harvard.edu/dsbook-part-1/wrangling/dates-and-times.html) |
+| 14 | [Locales](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/locales) | [Chapter 14: Locales](https://rafalab.dfci.harvard.edu/dsbook-part-1/wrangling/locales.html) |
+| 15 | [Extracting Data from the Web](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/web-scraping) | [Chapter 15: Extracting data from the web](https://rafalab.dfci.harvard.edu/dsbook-part-1/wrangling/web-scraping.html) |
+| 16 | [String Processing](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/string-processing) | [Chapter 16: String processing](https://rafalab.dfci.harvard.edu/dsbook-part-1/wrangling/string-processing.html) |
+| 17 | [Text Analysis](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/text-analysis) | [Chapter 17: Text analysis](https://rafalab.dfci.harvard.edu/dsbook-part-1/wrangling/text-analysis.html) |
+| 18 | [Organizing with Unix](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/unix) | [Chapter 18: Organizing with Unix](https://rafalab.dfci.harvard.edu/dsbook-part-1/productivity/unix.html) |
+| 19 | [Git and GitHub](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/git) | [Chapter 19: Git and GitHub](https://rafalab.dfci.harvard.edu/dsbook-part-1/productivity/git.html) |
+| 20 | [Reproducible Projects](https://github.com/learnr2-tutorials/irizarry.wrangling/tree/main/inst/tutorials/reproducible-projects) | [Chapter 20: Reproducible projects](https://rafalab.dfci.harvard.edu/dsbook-part-1/productivity/reproducible-projects.html) |
+
 ## Projects in progress
 
 None at present.
@@ -395,7 +425,7 @@ OpenIntro calls *Introductory Statistics with Randomization and Simulation* de-e
 |---|---|---|---|---|---|
 | Not chosen | [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org) | 3rd, in progress online | Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen | [None](https://github.com/hadley/ggplot2-book/issues/163): free to read online by the publisher's permission. | Quarto, [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book) |
 | Not chosen | [*Tidy Modeling with R*](https://www.tmwr.org) | 1st (online version 1.0.0, 2023) | Max Kuhn and Julia Silge | [CC BY-NC-SA 4.0](https://github.com/tidymodels/TMwR/blob/main/README.md), for the online version. | R Markdown, [tidymodels/TMwR](https://github.com/tidymodels/TMwR) |
-| Not chosen | *Introduction to Data Science*: [*Data Wrangling and Visualization with R*](https://rafalab.github.io/dsbook-part-1/) and [*Statistics and Prediction Algorithms Through Case Studies*](https://rafalab.github.io/dsbook-part-2/) | 2nd, in two parts | Rafael A. Irizarry | CC BY-NC-SA 4.0, stated in each part's index | Quarto, [rafalab/dsbook-part-1](https://github.com/rafalab/dsbook-part-1) and [rafalab/dsbook-part-2](https://github.com/rafalab/dsbook-part-2) |
+| `irizarry.prediction` | [*Introduction to Data Science: Statistics and Prediction Algorithms Through Case Studies*](https://rafalab.github.io/dsbook-part-2/) | 2nd, Part 2 | Rafael A. Irizarry | CC BY-NC-SA 4.0, stated in the book's index | Quarto, [rafalab/dsbook-part-2](https://github.com/rafalab/dsbook-part-2) |
 
 The first edition of *Introduction to Data Science*, at [rafalab.dfci.harvard.edu/dsbook](https://rafalab.dfci.harvard.edu/dsbook), is marked out of date. Use the two parts of the second.
 
