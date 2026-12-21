@@ -16,6 +16,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`james.islr`](#jamesislr) | [*An Introduction to Statistical Learning, with Applications in R*](https://www.statlearning.com) (2nd edition) by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani | 13, one per chapter |
 | [`bishop.prml`](#bishopprml) | [*Pattern Recognition and Machine Learning*](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) by Christopher M. Bishop | 14, one per chapter |
 | [`gelman.bda`](#gelmanbda) | [*Bayesian Data Analysis*](https://sites.stat.columbia.edu/gelman/book/) (3rd edition) by Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, and Donald B. Rubin | 23, one per chapter |
+| [`openintro.statistics`](#openintrostatistics) | [*OpenIntro Statistics*](https://www.openintro.org/book/os/) (4th edition) by David Diez, Mine Çetinkaya-Rundel, and Christopher D Barr | 9, one per chapter |
 | [`openintro.highschool`](#openintrohighschool) | [*Advanced High School Statistics*](https://www.openintro.org/book/ahss/) (4th edition) by Leah Dorazio, David Diez, Mine Çetinkaya-Rundel, and Christopher D Barr | 5, one per chapter |
 
 ### openintro.modern
@@ -245,6 +246,24 @@ The package takes the author's surname and the book's well-known initials, as `w
 | 22 | [Finite Mixture Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/finite-mixture-models) | Chapter 22: Finite Mixture Models |
 | 23 | [Dirichlet Process Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/dirichlet-process-models) | Chapter 23: Dirichlet Process Models |
 
+### openintro.statistics
+
+[Repository](https://github.com/learnr2-tutorials/openintro.statistics) · [Website](https://learnr2-tutorials.github.io/openintro.statistics/) · [Project guide](https://github.com/learnr2-tutorials/openintro.statistics/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*OpenIntro Statistics*](https://www.openintro.org/book/os/) (4th edition, 2019) by David Diez, Mine Çetinkaya-Rundel, and Christopher D Barr, a book under [CC BY-SA 3.0](https://github.com/OpenIntroStat/openintro-statistics/blob/master/LICENSE.md), built from its LaTeX source, [OpenIntroStat/openintro-statistics](https://github.com/OpenIntroStat/openintro-statistics).
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction to Data](https://github.com/learnr2-tutorials/openintro.statistics/tree/main/inst/tutorials/introduction-to-data) | [Chapter 1: Introduction to data](https://github.com/OpenIntroStat/openintro-statistics/tree/master/ch_intro_to_data) |
+| 2 | [Summarizing Data](https://github.com/learnr2-tutorials/openintro.statistics/tree/main/inst/tutorials/summarizing-data) | [Chapter 2: Summarizing data](https://github.com/OpenIntroStat/openintro-statistics/tree/master/ch_summarizing_data) |
+| 3 | [Probability](https://github.com/learnr2-tutorials/openintro.statistics/tree/main/inst/tutorials/probability) | [Chapter 3: Probability](https://github.com/OpenIntroStat/openintro-statistics/tree/master/ch_probability) |
+| 4 | [Distributions of Random Variables](https://github.com/learnr2-tutorials/openintro.statistics/tree/main/inst/tutorials/distributions) | [Chapter 4: Distributions of random variables](https://github.com/OpenIntroStat/openintro-statistics/tree/master/ch_distributions) |
+| 5 | [Foundations for Inference](https://github.com/learnr2-tutorials/openintro.statistics/tree/main/inst/tutorials/foundations-for-inference) | [Chapter 5: Foundations for inference](https://github.com/OpenIntroStat/openintro-statistics/tree/master/ch_foundations_for_inf) |
+| 6 | [Inference for Categorical Data](https://github.com/learnr2-tutorials/openintro.statistics/tree/main/inst/tutorials/inference-categorical) | [Chapter 6: Inference for categorical data](https://github.com/OpenIntroStat/openintro-statistics/tree/master/ch_inference_for_props) |
+| 7 | [Inference for Numerical Data](https://github.com/learnr2-tutorials/openintro.statistics/tree/main/inst/tutorials/inference-numerical) | [Chapter 7: Inference for numerical data](https://github.com/OpenIntroStat/openintro-statistics/tree/master/ch_inference_for_means) |
+| 8 | [Introduction to Linear Regression](https://github.com/learnr2-tutorials/openintro.statistics/tree/main/inst/tutorials/linear-regression) | [Chapter 8: Introduction to linear regression](https://github.com/OpenIntroStat/openintro-statistics/tree/master/ch_regr_simple_linear) |
+| 9 | [Multiple and Logistic Regression](https://github.com/learnr2-tutorials/openintro.statistics/tree/main/inst/tutorials/multiple-logistic-regression) | [Chapter 9: Multiple and logistic regression](https://github.com/OpenIntroStat/openintro-statistics/tree/master/ch_regr_mult_and_log) |
+
 ### openintro.highschool
 
 [Repository](https://github.com/learnr2-tutorials/openintro.highschool) · [Website](https://learnr2-tutorials.github.io/openintro.highschool/) · [Project guide](https://github.com/learnr2-tutorials/openintro.highschool/blob/main/PROJECT-GUIDE.md)
@@ -273,7 +292,6 @@ A book's package name is chosen with care when its collection is taken up (guide
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| `openintro.statistics` | [*OpenIntro Statistics*](https://www.openintro.org/book/os/) | 4th, 2019 | David Diez, Mine Çetinkaya-Rundel, and Christopher D Barr | [CC BY-SA 3.0](https://github.com/OpenIntroStat/openintro-statistics/blob/master/LICENSE.md) | LaTeX, [OpenIntroStat/openintro-statistics](https://github.com/OpenIntroStat/openintro-statistics) |
 | `openintro.biomedical` | [*Introductory Statistics for the Life and Biomedical Sciences*](https://www.openintro.org/book/biostat/) | 1st, 2020 | Julie Vu and David Harrington | CC BY-SA: [3.0](https://www.openintro.org/license) on openintro.org, [4.0](https://leanpub.com/biostat) on Leanpub. Check the book's copyright page. | None public. The [PDF](https://leanpub.com/biostat) only. |
 | `openintro.randomization` | [*Introductory Statistics with Randomization and Simulation*](https://www.openintro.org/book/isrs/) | 1st, 2014 | David M Diez, Christopher D Barr, and Mine Çetinkaya-Rundel | [CC BY-SA 3.0](https://www.openintro.org/license) | None public. The PDF only. |
 | Not chosen | [*Introductory Statistics*](https://openstax.org/details/books/introductory-statistics-2e) | 2nd | Barbara Illowsky and Susan Dean | [CC BY-NC-SA 4.0](https://openstax.org/books/introductory-statistics-2e/pages/preface). Some third-party art carries its own license. | CNXML, [openstax/osbooks-introductory-statistics-bundle](https://github.com/openstax/osbooks-introductory-statistics-bundle) |
