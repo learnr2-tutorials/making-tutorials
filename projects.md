@@ -15,6 +15,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`wickham.r4ds`](#wickhamr4ds) | [*R for Data Science*](https://r4ds.hadley.nz) (2nd edition) by Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund | 29, one per chapter |
 | [`james.islr`](#jamesislr) | [*An Introduction to Statistical Learning, with Applications in R*](https://www.statlearning.com) (2nd edition) by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani | 13, one per chapter |
 | [`bishop.prml`](#bishopprml) | [*Pattern Recognition and Machine Learning*](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) by Christopher M. Bishop | 14, one per chapter |
+| [`gelman.bda`](#gelmanbda) | [*Bayesian Data Analysis*](https://sites.stat.columbia.edu/gelman/book/) (3rd edition) by Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, and Donald B. Rubin | 23, one per chapter |
 
 ### openintro.modern
 
@@ -209,15 +210,43 @@ The package takes the author's surname and the book's well-known initials, as `w
 | 13 | [Sequential Data](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/sequential-data) | Chapter 13: Sequential Data |
 | 14 | [Combining Models](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/combining-models) | Chapter 14: Combining Models |
 
+### gelman.bda
+
+[Repository](https://github.com/learnr2-tutorials/gelman.bda) · [Website](https://learnr2-tutorials.github.io/gelman.bda/) · [Project guide](https://github.com/learnr2-tutorials/gelman.bda/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Bayesian Data Analysis*](https://sites.stat.columbia.edu/gelman/book/) (3rd edition, 2013) by Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, and Donald B. Rubin. No license stated; the authors offer a free PDF for non-commercial purposes. The book has no public source files and no chapter pages, so the table names each chapter without a link.
+
+`gelman.bda` takes the lead author's surname and the book's well-known initials, as `wickham.r4ds` does. The book is not openly licensed, so its tutorials restate each chapter in their own words and copy no text, code, or figures; `tools/overlap.py` checks each tutorial against the chapter's text. Computation uses base R and the tidyverse (exact conjugate draws, grid approximation, importance sampling, Laplace approximations, and Gibbs, Metropolis, and Hamiltonian Monte Carlo samplers written in R) so every tutorial renders without compiling Stan.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Probability and Inference](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/probability-and-inference) | Chapter 1: Probability and Inference |
+| 2 | [Single-Parameter Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/single-parameter-models) | Chapter 2: Single-Parameter Models |
+| 3 | [Introduction to Multiparameter Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/multiparameter-models) | Chapter 3: Introduction to Multiparameter Models |
+| 4 | [Asymptotics and Connections to Non-Bayesian Approaches](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/asymptotics) | Chapter 4: Asymptotics and Connections to Non-Bayesian Approaches |
+| 5 | [Hierarchical Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/hierarchical-models) | Chapter 5: Hierarchical Models |
+| 6 | [Model Checking](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/model-checking) | Chapter 6: Model Checking |
+| 7 | [Evaluating, Comparing, and Expanding Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/evaluating-models) | Chapter 7: Evaluating, Comparing, and Expanding Models |
+| 8 | [Modeling Accounting for Data Collection](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/data-collection) | Chapter 8: Modeling Accounting for Data Collection |
+| 9 | [Decision Analysis](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/decision-analysis) | Chapter 9: Decision Analysis |
+| 10 | [Introduction to Bayesian Computation](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/bayesian-computation) | Chapter 10: Introduction to Bayesian Computation |
+| 11 | [Basics of Markov Chain Simulation](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/markov-chain-simulation) | Chapter 11: Basics of Markov Chain Simulation |
+| 12 | [Computationally Efficient Markov Chain Simulation](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/efficient-mcmc) | Chapter 12: Computationally Efficient Markov Chain Simulation |
+| 13 | [Modal and Distributional Approximations](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/modal-approximations) | Chapter 13: Modal and Distributional Approximations |
+| 14 | [Introduction to Regression Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/regression-models) | Chapter 14: Introduction to Regression Models |
+| 15 | [Hierarchical Linear Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/hierarchical-linear-models) | Chapter 15: Hierarchical Linear Models |
+| 16 | [Generalized Linear Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/generalized-linear-models) | Chapter 16: Generalized Linear Models |
+| 17 | [Models for Robust Inference](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/robust-inference) | Chapter 17: Models for Robust Inference |
+| 18 | [Models for Missing Data](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/missing-data) | Chapter 18: Models for Missing Data |
+| 19 | [Parametric Nonlinear Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/nonlinear-models) | Chapter 19: Parametric Nonlinear Models |
+| 20 | [Basis Function Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/basis-function-models) | Chapter 20: Basis Function Models |
+| 21 | [Gaussian Process Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/gaussian-processes) | Chapter 21: Gaussian Process Models |
+| 22 | [Finite Mixture Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/finite-mixture-models) | Chapter 22: Finite Mixture Models |
+| 23 | [Dirichlet Process Models](https://github.com/learnr2-tutorials/gelman.bda/tree/main/inst/tutorials/dirichlet-process-models) | Chapter 23: Dirichlet Process Models |
+
 ## Projects in progress
 
-Collections whose repositories exist and whose tutorials are being written, one per chapter, in the book's order. Each package's README lists the tutorials written so far.
-
-| Package | Book | Edition | Authors | License | Source files | Chapters |
-|---|---|---|---|---|---|---|
-| [`gelman.bda`](https://github.com/learnr2-tutorials/gelman.bda) | [*Bayesian Data Analysis*](https://sites.stat.columbia.edu/gelman/book) | 3rd | Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, and Donald B. Rubin | None stated; [free PDF for non-commercial purposes](https://sites.stat.columbia.edu/gelman/book). | None public. Demo code only: [avehtari/BDA_R_demos](https://github.com/avehtari/BDA_R_demos), [avehtari/BDA_py_demos](https://github.com/avehtari/BDA_py_demos). | 23 |
-
-`gelman.bda` takes the lead author's surname and the book's well-known initials, as `wickham.r4ds` does. The book is not openly licensed, so its tutorials restate each chapter in their own words and copy no text, code, or figures; `tools/overlap.py` checks a tutorial against the chapter's text.
+None at present.
 
 ## Forthcoming projects
 
