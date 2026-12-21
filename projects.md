@@ -10,6 +10,10 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 |---|---|---|
 | [`openintro.modern`](#openintromodern) | [*Introduction to Modern Statistics*](https://openintrostat.github.io/ims/) by Mine Çetinkaya-Rundel and Johanna Hardin | 27, one per chapter |
 | [`walker.census`](#walkercensus) | [*Analyzing US Census Data: Methods, Maps, and Models in R*](https://walker-data.com/census-r/) by Kyle Walker | 12, one per chapter |
+| [`ismay.moderndive`](#ismaymoderndive) | [*Statistical Inference via Data Science: A ModernDive into R and the Tidyverse*](https://moderndive.com/v2/) by Chester Ismay, Albert Y. Kim, and Arturo Valdivia | 11, one per chapter |
+| [`think.stats`](#thinkstats) | [*Think Stats*](https://allendowney.github.io/ThinkStats/) (3rd edition) by Allen B. Downey | 14, one per chapter |
+| [`wickham.r4ds`](#wickhamr4ds) | [*R for Data Science*](https://r4ds.hadley.nz) (2nd edition) by Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund | 29, one per chapter |
+| [`james.islr`](#jamesislr) | [*An Introduction to Statistical Learning, with Applications in R*](https://www.statlearning.com) (2nd edition) by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani | 13, one per chapter |
 
 ### openintro.modern
 
@@ -68,6 +72,128 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | 11 | [Other Census and Government Data Resources](https://github.com/learnr2-tutorials/walker.census/tree/main/inst/tutorials/other-government-data) | [Chapter 11: Other Census and government data resources](https://walker-data.com/census-r/other-census-and-government-data-resources.html) |
 | 12 | [Working with Census Data Outside the United States](https://github.com/learnr2-tutorials/walker.census/tree/main/inst/tutorials/census-data-outside-us) | [Chapter 12: Working with Census data outside the United States](https://walker-data.com/census-r/working-with-census-data-outside-the-united-states.html) |
 
+### ismay.moderndive
+
+[Repository](https://github.com/learnr2-tutorials/ismay.moderndive) · [Website](https://learnr2-tutorials.github.io/ismay.moderndive/) · [Project guide](https://github.com/learnr2-tutorials/ismay.moderndive/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Statistical Inference via Data Science: A ModernDive into R and the Tidyverse*](https://moderndive.com/v2/) (2nd edition) by Chester Ismay, Albert Y. Kim, and Arturo Valdivia, a book under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+The package cannot be `moderndive`, the CRAN package the book teaches.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Getting Started with Data in R](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/getting-started) | [Chapter 1: Getting Started with Data in R](https://moderndive.com/v2/01-getting-started.html) |
+| 2 | [Data Visualization](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/data-visualization) | [Chapter 2: Data Visualization](https://moderndive.com/v2/02-visualization.html) |
+| 3 | [Data Wrangling](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/data-wrangling) | [Chapter 3: Data Wrangling](https://moderndive.com/v2/03-wrangling.html) |
+| 4 | [Data Importing and Tidy Data](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/tidy-data) | [Chapter 4: Data Importing and Tidy Data](https://moderndive.com/v2/04-tidy.html) |
+| 5 | [Simple Linear Regression](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/simple-linear-regression) | [Chapter 5: Simple Linear Regression](https://moderndive.com/v2/05-regression.html) |
+| 6 | [Multiple Regression](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/multiple-regression) | [Chapter 6: Multiple Regression](https://moderndive.com/v2/06-multiple-regression.html) |
+| 7 | [Sampling](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/sampling) | [Chapter 7: Sampling](https://moderndive.com/v2/07-sampling.html) |
+| 8 | [Estimation, Confidence Intervals, and Bootstrapping](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/confidence-intervals) | [Chapter 8: Estimation, Confidence Intervals, and Bootstrapping](https://moderndive.com/v2/08-confidence-intervals.html) |
+| 9 | [Hypothesis Testing](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/hypothesis-testing) | [Chapter 9: Hypothesis Testing](https://moderndive.com/v2/09-hypothesis-testing.html) |
+| 10 | [Inference for Regression](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/inference-for-regression) | [Chapter 10: Inference for Regression](https://moderndive.com/v2/10-inference-for-regression.html) |
+| 11 | [Tell Your Story with Data](https://github.com/learnr2-tutorials/ismay.moderndive/tree/main/inst/tutorials/tell-your-story) | [Chapter 11: Tell Your Story with Data](https://moderndive.com/v2/11-tell-your-story-with-data.html) |
+
+### think.stats
+
+[Repository](https://github.com/learnr2-tutorials/think.stats) · [Website](https://learnr2-tutorials.github.io/think.stats/) · [Project guide](https://github.com/learnr2-tutorials/think.stats/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Think Stats: Exploratory Data Analysis in Python*](https://allendowney.github.io/ThinkStats/) (3rd edition) by Allen B. Downey, a book whose text is under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+*Think Stats* is one of Allen Downey's Think series, all by him, so it takes the series name, as the OpenIntro books do: *Think Bayes* would be `think.bayes`. The book teaches Python, but its tutorials use R: they follow the book's chapters and ideas and do its analyses in R, so they restate its code rather than copy it. A data file several of its tutorials use ships once, in the first tutorial that uses it.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Exploratory Data Analysis](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/exploratory-data-analysis) | [Chapter 1: Exploratory Data Analysis](https://allendowney.github.io/ThinkStats/chap01.html) |
+| 2 | [Distributions](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/distributions) | [Chapter 2: Distributions](https://allendowney.github.io/ThinkStats/chap02.html) |
+| 3 | [Probability Mass Functions](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/probability-mass-functions) | [Chapter 3: Probability Mass Functions](https://allendowney.github.io/ThinkStats/chap03.html) |
+| 4 | [Cumulative Distribution Functions](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/cumulative-distributions) | [Chapter 4: Cumulative Distribution Functions](https://allendowney.github.io/ThinkStats/chap04.html) |
+| 5 | [Modeling Distributions](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/modeling-distributions) | [Chapter 5: Modeling Distributions](https://allendowney.github.io/ThinkStats/chap05.html) |
+| 6 | [Probability Density Functions](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/probability-density-functions) | [Chapter 6: Probability Density Functions](https://allendowney.github.io/ThinkStats/chap06.html) |
+| 7 | [Relationships Between Variables](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/relationships) | [Chapter 7: Relationships Between Variables](https://allendowney.github.io/ThinkStats/chap07.html) |
+| 8 | [Estimation](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/estimation) | [Chapter 8: Estimation](https://allendowney.github.io/ThinkStats/chap08.html) |
+| 9 | [Hypothesis Testing](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/hypothesis-testing) | [Chapter 9: Hypothesis Testing](https://allendowney.github.io/ThinkStats/chap09.html) |
+| 10 | [Least Squares](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/least-squares) | [Chapter 10: Least Squares](https://allendowney.github.io/ThinkStats/chap10.html) |
+| 11 | [Multiple Regression](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/multiple-regression) | [Chapter 11: Multiple Regression](https://allendowney.github.io/ThinkStats/chap11.html) |
+| 12 | [Time Series Analysis](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/time-series-analysis) | [Chapter 12: Time Series Analysis](https://allendowney.github.io/ThinkStats/chap12.html) |
+| 13 | [Survival Analysis](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/survival-analysis) | [Chapter 13: Survival Analysis](https://allendowney.github.io/ThinkStats/chap13.html) |
+| 14 | [Analytic Methods](https://github.com/learnr2-tutorials/think.stats/tree/main/inst/tutorials/analytic-methods) | [Chapter 14: Analytic Methods](https://allendowney.github.io/ThinkStats/chap14.html) |
+
+### wickham.r4ds
+
+[Repository](https://github.com/learnr2-tutorials/wickham.r4ds) · [Website](https://learnr2-tutorials.github.io/wickham.r4ds/) · [Project guide](https://github.com/learnr2-tutorials/wickham.r4ds/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*R for Data Science*](https://r4ds.hadley.nz) (2nd edition) by Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund, a book under [CC BY-NC-ND 3.0 US](https://github.com/hadley/r4ds/blob/main/LICENSE), built from its Quarto source, [hadley/r4ds](https://github.com/hadley/r4ds).
+
+The package puts the lead author's surname before the book's well-known initials, to set it apart from **r4ds.tutorials**, the older PPBDS package on CRAN for the same book. The book is CC BY-NC-ND, so its tutorials may quote it word for word but not adapt it (guide §7). Chapter 22's tutorial ships a 3,000-row random sample of the book's 9 GB file of library checkouts, and Chapter 24's ships the saved web pages it scrapes.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Data Visualization](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/data-visualization) | [Chapter 1: Data visualization](https://r4ds.hadley.nz/data-visualize.html) |
+| 2 | [Workflow: Basics](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/workflow-basics) | [Chapter 2: Workflow: basics](https://r4ds.hadley.nz/workflow-basics.html) |
+| 3 | [Data Transformation](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/data-transformation) | [Chapter 3: Data transformation](https://r4ds.hadley.nz/data-transform.html) |
+| 4 | [Workflow: Code Style](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/workflow-code-style) | [Chapter 4: Workflow: code style](https://r4ds.hadley.nz/workflow-style.html) |
+| 5 | [Data Tidying](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/data-tidying) | [Chapter 5: Data tidying](https://r4ds.hadley.nz/data-tidy.html) |
+| 6 | [Workflow: Scripts and Projects](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/workflow-scripts-projects) | [Chapter 6: Workflow: scripts and projects](https://r4ds.hadley.nz/workflow-scripts.html) |
+| 7 | [Data Import](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/data-import) | [Chapter 7: Data import](https://r4ds.hadley.nz/data-import.html) |
+| 8 | [Workflow: Getting Help](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/workflow-getting-help) | [Chapter 8: Workflow: getting help](https://r4ds.hadley.nz/workflow-help.html) |
+| 9 | [Layers](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/layers) | [Chapter 9: Layers](https://r4ds.hadley.nz/layers.html) |
+| 10 | [Exploratory Data Analysis](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/exploratory-data-analysis) | [Chapter 10: Exploratory data analysis](https://r4ds.hadley.nz/EDA.html) |
+| 11 | [Communication](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/communication) | [Chapter 11: Communication](https://r4ds.hadley.nz/communication.html) |
+| 12 | [Logical Vectors](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/logical-vectors) | [Chapter 12: Logical vectors](https://r4ds.hadley.nz/logicals.html) |
+| 13 | [Numbers](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/numbers) | [Chapter 13: Numbers](https://r4ds.hadley.nz/numbers.html) |
+| 14 | [Strings](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/strings) | [Chapter 14: Strings](https://r4ds.hadley.nz/strings.html) |
+| 15 | [Regular Expressions](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/regular-expressions) | [Chapter 15: Regular expressions](https://r4ds.hadley.nz/regexps.html) |
+| 16 | [Factors](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/factors) | [Chapter 16: Factors](https://r4ds.hadley.nz/factors.html) |
+| 17 | [Dates and Times](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/dates-and-times) | [Chapter 17: Dates and times](https://r4ds.hadley.nz/datetimes.html) |
+| 18 | [Missing Values](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/missing-values) | [Chapter 18: Missing values](https://r4ds.hadley.nz/missing-values.html) |
+| 19 | [Joins](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/joins) | [Chapter 19: Joins](https://r4ds.hadley.nz/joins.html) |
+| 20 | [Spreadsheets](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/spreadsheets) | [Chapter 20: Spreadsheets](https://r4ds.hadley.nz/spreadsheets.html) |
+| 21 | [Databases](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/databases) | [Chapter 21: Databases](https://r4ds.hadley.nz/databases.html) |
+| 22 | [Arrow](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/arrow) | [Chapter 22: Arrow](https://r4ds.hadley.nz/arrow.html) |
+| 23 | [Hierarchical Data](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/hierarchical-data) | [Chapter 23: Hierarchical data](https://r4ds.hadley.nz/rectangling.html) |
+| 24 | [Web Scraping](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/web-scraping) | [Chapter 24: Web scraping](https://r4ds.hadley.nz/webscraping.html) |
+| 25 | [Functions](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/functions) | [Chapter 25: Functions](https://r4ds.hadley.nz/functions.html) |
+| 26 | [Iteration](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/iteration) | [Chapter 26: Iteration](https://r4ds.hadley.nz/iteration.html) |
+| 27 | [A Field Guide to Base R](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/base-r) | [Chapter 27: A field guide to base R](https://r4ds.hadley.nz/base-R.html) |
+| 28 | [Quarto](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/quarto) | [Chapter 28: Quarto](https://r4ds.hadley.nz/quarto.html) |
+| 29 | [Quarto Formats](https://github.com/learnr2-tutorials/wickham.r4ds/tree/main/inst/tutorials/quarto-formats) | [Chapter 29: Quarto formats](https://r4ds.hadley.nz/quarto-formats.html) |
+
+### james.islr
+
+[Repository](https://github.com/learnr2-tutorials/james.islr) · [Website](https://learnr2-tutorials.github.io/james.islr/) · [Project guide](https://github.com/learnr2-tutorials/james.islr/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*An Introduction to Statistical Learning, with Applications in R*](https://www.statlearning.com) (2nd edition, 2021) by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani. All rights reserved; the authors offer a free PDF. The book has no public source files and no chapter pages, so the table names each chapter without a link.
+
+The package takes the lead author's surname and the book's well-known initials, and follows the R edition. The book is not openly licensed, so the tutorials restate each chapter in their own words and copy no text, code, or figures; `tools/overlap.py` checks each tutorial against the chapter's text. The tutorials write their own code rather than the labs', fit Chapter 10's networks with **nnet** rather than torch, and give each chapter its own ISLR2 datasets, so no two tutorials end on the same discovery.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/introduction) | Chapter 1: Introduction |
+| 2 | [Statistical Learning](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/statistical-learning) | Chapter 2: Statistical Learning |
+| 3 | [Linear Regression](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/linear-regression) | Chapter 3: Linear Regression |
+| 4 | [Classification](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/classification) | Chapter 4: Classification |
+| 5 | [Resampling Methods](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/resampling-methods) | Chapter 5: Resampling Methods |
+| 6 | [Linear Model Selection and Regularization](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/model-selection) | Chapter 6: Linear Model Selection and Regularization |
+| 7 | [Moving Beyond Linearity](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/moving-beyond-linearity) | Chapter 7: Moving Beyond Linearity |
+| 8 | [Tree-Based Methods](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/tree-based-methods) | Chapter 8: Tree-Based Methods |
+| 9 | [Support Vector Machines](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/support-vector-machines) | Chapter 9: Support Vector Machines |
+| 10 | [Deep Learning](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/deep-learning) | Chapter 10: Deep Learning |
+| 11 | [Survival Analysis and Censored Data](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/survival-analysis) | Chapter 11: Survival Analysis and Censored Data |
+| 12 | [Unsupervised Learning](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/unsupervised-learning) | Chapter 12: Unsupervised Learning |
+| 13 | [Multiple Testing](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/multiple-testing) | Chapter 13: Multiple Testing |
+
+## Projects in progress
+
+Collections whose repositories exist and whose tutorials are being written, one per chapter, in the book's order. Each package's README lists the tutorials written so far.
+
+| Package | Book | Edition | Authors | License | Source files | Chapters |
+|---|---|---|---|---|---|---|
+| [`bishop.prml`](https://github.com/learnr2-tutorials/bishop.prml) | [*Pattern Recognition and Machine Learning*](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book) | 1st, 2006 | Christopher M. Bishop | None stated. Its figures may be reproduced for non-commercial use, with acknowledgement. | None public. The PDF only. | 14 |
+| [`gelman.bda`](https://github.com/learnr2-tutorials/gelman.bda) | [*Bayesian Data Analysis*](https://sites.stat.columbia.edu/gelman/book) | 3rd | Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, and Donald B. Rubin | None stated; [free PDF for non-commercial purposes](https://sites.stat.columbia.edu/gelman/book). | None public. Demo code only: [avehtari/BDA_R_demos](https://github.com/avehtari/BDA_R_demos), [avehtari/BDA_py_demos](https://github.com/avehtari/BDA_py_demos). | 23 |
+
+Both take the lead author's surname and the book's well-known initials, as `wickham.r4ds` does. Their books are not openly licensed, so their tutorials restate each chapter in their own words and copy no text, code, or figures; each package's `tools/overlap.py` checks a tutorial against the chapter's text. `bishop.prml`'s book has no code, so its tutorials implement its methods in R.
+
 ## Forthcoming projects
 
 Books chosen for a collection that does not exist yet, each in its latest edition, grouped by subject. Work from a book's source files where they are public (guide §7, *A book chapter*).
@@ -83,8 +209,6 @@ A book's package name is chosen with care when its collection is taken up (guide
 | `openintro.biomedical` | [*Introductory Statistics for the Life and Biomedical Sciences*](https://www.openintro.org/book/biostat/) | 1st, 2020 | Julie Vu and David Harrington | CC BY-SA: [3.0](https://www.openintro.org/license) on openintro.org, [4.0](https://leanpub.com/biostat) on Leanpub. Check the book's copyright page. | None public. The [PDF](https://leanpub.com/biostat) only. |
 | `openintro.randomization` | [*Introductory Statistics with Randomization and Simulation*](https://www.openintro.org/book/isrs/) | 1st, 2014 | David M Diez, Christopher D Barr, and Mine Çetinkaya-Rundel | [CC BY-SA 3.0](https://www.openintro.org/license) | None public. The PDF only. |
 | Not chosen | [*Introductory Statistics*](https://openstax.org/details/books/introductory-statistics-2e) | 2nd | Barbara Illowsky and Susan Dean | [CC BY-NC-SA 4.0](https://openstax.org/books/introductory-statistics-2e/pages/preface). Some third-party art carries its own license. | CNXML, [openstax/osbooks-introductory-statistics-bundle](https://github.com/openstax/osbooks-introductory-statistics-bundle) |
-| Not chosen | [*Statistical Inference via Data Science: A ModernDive into R and the Tidyverse*](https://moderndive.com/v2/) | 2nd | Chester Ismay, Albert Y. Kim, and Arturo Valdivia | [CC BY-NC-SA 4.0](https://moderndive.com/v2/) | R Markdown, [moderndive/ModernDive_book](https://github.com/moderndive/ModernDive_book), `v2` branch |
-| Not chosen | [*Think Stats*](https://allendowney.github.io/ThinkStats) | 3rd | Allen B. Downey | [Creative Commons, non-commercial](https://allendowney.github.io/ThinkStats/); variant and version not stated. The repo's MIT license probably covers only the code. | Jupyter notebooks, [AllenDowney/ThinkStats](https://github.com/AllenDowney/ThinkStats) |
 | Not chosen | [*Introduction to Probability*](https://probabilitybook.net) | [2nd, 2019](https://www.routledge.com/Introduction-to-Probability-Second-Edition/Blitzstein-Hwang/p/book/9781138369917) | Joseph K. Blitzstein and Jessica Hwang | None found; free PDF. Check the PDF's copyright page. | None public. The PDF only. |
 
 OpenIntro calls *Introductory Statistics with Randomization and Simulation* de-emphasized: *Introduction to Modern Statistics*, already a collection, is its successor. Decide whether it needs a collection of its own before starting one.
@@ -93,9 +217,7 @@ OpenIntro calls *Introductory Statistics with Randomization and Simulation* de-e
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| Not chosen | [*An Introduction to Statistical Learning*](https://www.statlearning.com) | R: 2nd, 2021. Python: 2023. | Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani. The Python edition adds Jonathan Taylor. | [All rights reserved](https://www.statlearning.com); free PDFs. | None public. The Python labs only: [intro-stat-learning/ISLP_labs](https://github.com/intro-stat-learning/ISLP_labs) (BSD-2, code). |
 | Not chosen | [*The Elements of Statistical Learning*](https://hastie.su.domains/ElemStatLearn) | 2nd, 2009 (12th printing, 2017) | Trevor Hastie, Robert Tibshirani, and Jerome Friedman | [All rights reserved](https://hastie.su.domains/ElemStatLearn/download.html) (Springer); free PDF by the publisher's permission. | None public. The PDF only. |
-| Not chosen | [*Pattern Recognition and Machine Learning*](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book) | 1st, 2006 | Christopher M. Bishop | None stated. Its figures may be reproduced for non-commercial use, with acknowledgement. | None public. The PDF only. |
 | Not chosen | [*Deep Learning*](https://www.deeplearningbook.org) | 1st, 2016 | Ian Goodfellow, Yoshua Bengio, and Aaron Courville | None stated; free to read online. | None public. HTML only. |
 | Not chosen | [*Probabilistic Machine Learning*](https://probml.github.io/pml-book) | Two volumes: *An Introduction*, 2022; *Advanced Topics*, 2023 | Kevin P. Murphy | [CC BY-NC-ND](https://probml.github.io/pml-book) for the draft PDFs; version not stated. | None public. The PDFs only; [probml/pml-book](https://github.com/probml/pml-book) and [probml/pml2-book](https://github.com/probml/pml2-book) hold releases and issues, under an MIT license for the repos. |
 | Not chosen | [*Computer Age Statistical Inference*](https://hastie.su.domains/CASI) | 1st, 2016 (Student Edition, 2021) | Bradley Efron and Trevor Hastie | [Personal use only](https://hastie.su.domains/CASI); free PDF. | None public. The PDF only. |
@@ -104,7 +226,6 @@ OpenIntro calls *Introductory Statistics with Randomization and Simulation* de-e
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| Not chosen | [*Bayesian Data Analysis*](https://sites.stat.columbia.edu/gelman/book) | 3rd | Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, and Donald B. Rubin | None stated; [free PDF for non-commercial purposes](https://sites.stat.columbia.edu/gelman/book). | None public. Demo code only: [avehtari/BDA_R_demos](https://github.com/avehtari/BDA_R_demos), [avehtari/BDA_py_demos](https://github.com/avehtari/BDA_py_demos). |
 | Not chosen | [*Bayes Rules!*](https://www.bayesrulesbook.com) | 1st | Alicia A. Johnson, Miles Q. Ott, and Mine Dogucu | [CC BY-NC-SA 4.0](https://www.bayesrulesbook.com/preface.html) | None found. The companion package is [bayes-rules/bayesrules](https://github.com/bayes-rules/bayesrules). |
 | Not chosen | [*Think Bayes*](https://allendowney.github.io/ThinkBayes2) | 2nd, 2023 | Allen B. Downey | [CC BY-NC-SA 4.0](https://github.com/AllenDowney/ThinkBayes2), per the README. The repo's LICENSE.txt is MIT, probably for the code. | Jupyter notebooks, [AllenDowney/ThinkBayes2](https://github.com/AllenDowney/ThinkBayes2) |
 
@@ -120,7 +241,6 @@ OpenIntro calls *Introductory Statistics with Randomization and Simulation* de-e
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| Not chosen | [*R for Data Science*](https://r4ds.hadley.nz) | 2nd | Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund | [CC BY-NC-ND 3.0 US](https://github.com/hadley/r4ds/blob/main/LICENSE) | Quarto, [hadley/r4ds](https://github.com/hadley/r4ds) |
 | Not chosen | [*Advanced R*](https://adv-r.hadley.nz) | 2nd | Hadley Wickham | [CC BY-NC-SA 4.0](https://adv-r.hadley.nz); code also MIT. | R Markdown, [hadley/adv-r](https://github.com/hadley/adv-r) |
 | Not chosen | [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org) | 3rd, in progress online | Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen | [None](https://github.com/hadley/ggplot2-book/issues/163): free to read online by the publisher's permission. | Quarto, [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book) |
 | Not chosen | [*Tidy Modeling with R*](https://www.tmwr.org) | 1st (online version 1.0.0, 2023) | Max Kuhn and Julia Silge | [CC BY-NC-SA 4.0](https://github.com/tidymodels/TMwR/blob/main/README.md), for the online version. | R Markdown, [tidymodels/TMwR](https://github.com/tidymodels/TMwR) |

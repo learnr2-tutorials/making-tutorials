@@ -75,7 +75,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
 
 **Particular plots.**
 
-- **Density plots drop the y-axis entirely** (`y = NULL`, with `axis.text.y` and `axis.ticks.y` set to `element_blank()`). Density values are not interpretable, and a numeric axis invites readers to read values off it. Histograms keep their y-axis, because counts are meaningful.
+- **Density plots drop the y-axis entirely** (`y = NULL`, with `axis.text.y` and `axis.ticks.y` set to `element_blank()`). Density values are not interpretable, and a numeric axis invites readers to read values off it. Histograms keep their y-axis, because counts are meaningful. The rule is for finished plots: a rough density plot along the way, which the student will build on, keeps the default axis.
 - **Distribution plots state `n`** when missing values or filters exclude rows. Put it in the subtitle or caption, so readers know whether they are seeing all the data.
 
 **Style.** Use `theme_minimal()` or `theme_classic()`, never a custom theme. A map is the exception: it uses `theme_void()`, because a map has no axes worth keeping. Keep ggplot's default colors unless a palette does real work (a red–blue scale for US political parties, say).
