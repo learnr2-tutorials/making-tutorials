@@ -14,6 +14,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`think.stats`](#thinkstats) | [*Think Stats*](https://allendowney.github.io/ThinkStats/) (3rd edition) by Allen B. Downey | 14, one per chapter |
 | [`wickham.r4ds`](#wickhamr4ds) | [*R for Data Science*](https://r4ds.hadley.nz) (2nd edition) by Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund | 29, one per chapter |
 | [`james.islr`](#jamesislr) | [*An Introduction to Statistical Learning, with Applications in R*](https://www.statlearning.com) (2nd edition) by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani | 13, one per chapter |
+| [`bishop.prml`](#bishopprml) | [*Pattern Recognition and Machine Learning*](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) by Christopher M. Bishop | 14, one per chapter |
 
 ### openintro.modern
 
@@ -183,16 +184,40 @@ The package takes the lead author's surname and the book's well-known initials, 
 | 12 | [Unsupervised Learning](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/unsupervised-learning) | Chapter 12: Unsupervised Learning |
 | 13 | [Multiple Testing](https://github.com/learnr2-tutorials/james.islr/tree/main/inst/tutorials/multiple-testing) | Chapter 13: Multiple Testing |
 
+### bishop.prml
+
+[Repository](https://github.com/learnr2-tutorials/bishop.prml) · [Website](https://learnr2-tutorials.github.io/bishop.prml/) · [Project guide](https://github.com/learnr2-tutorials/bishop.prml/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Pattern Recognition and Machine Learning*](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/) (2006) by Christopher M. Bishop. No license stated; Microsoft Research offers a free PDF, and the book's figures may be reproduced for non-commercial use with acknowledgement. The book has no public source files and no chapter pages, so the table names each chapter without a link.
+
+The package takes the author's surname and the book's well-known initials, as `wickham.r4ds` does. The book is not openly licensed and has no code, so its tutorials restate each chapter in their own words, draw their own plots rather than copying the book's figures, and implement each method in R before checking it against a CRAN package; `tools/overlap.py` checks each tutorial against the chapter's text.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/introduction) | Chapter 1: Introduction |
+| 2 | [Probability Distributions](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/probability-distributions) | Chapter 2: Probability Distributions |
+| 3 | [Linear Models for Regression](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/linear-regression) | Chapter 3: Linear Models for Regression |
+| 4 | [Linear Models for Classification](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/linear-classification) | Chapter 4: Linear Models for Classification |
+| 5 | [Neural Networks](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/neural-networks) | Chapter 5: Neural Networks |
+| 6 | [Kernel Methods](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/kernel-methods) | Chapter 6: Kernel Methods |
+| 7 | [Sparse Kernel Machines](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/sparse-kernel-machines) | Chapter 7: Sparse Kernel Machines |
+| 8 | [Graphical Models](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/graphical-models) | Chapter 8: Graphical Models |
+| 9 | [Mixture Models and EM](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/mixture-models-em) | Chapter 9: Mixture Models and EM |
+| 10 | [Approximate Inference](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/approximate-inference) | Chapter 10: Approximate Inference |
+| 11 | [Sampling Methods](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/sampling-methods) | Chapter 11: Sampling Methods |
+| 12 | [Continuous Latent Variables](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/continuous-latent-variables) | Chapter 12: Continuous Latent Variables |
+| 13 | [Sequential Data](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/sequential-data) | Chapter 13: Sequential Data |
+| 14 | [Combining Models](https://github.com/learnr2-tutorials/bishop.prml/tree/main/inst/tutorials/combining-models) | Chapter 14: Combining Models |
+
 ## Projects in progress
 
 Collections whose repositories exist and whose tutorials are being written, one per chapter, in the book's order. Each package's README lists the tutorials written so far.
 
 | Package | Book | Edition | Authors | License | Source files | Chapters |
 |---|---|---|---|---|---|---|
-| [`bishop.prml`](https://github.com/learnr2-tutorials/bishop.prml) | [*Pattern Recognition and Machine Learning*](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book) | 1st, 2006 | Christopher M. Bishop | None stated. Its figures may be reproduced for non-commercial use, with acknowledgement. | None public. The PDF only. | 14 |
 | [`gelman.bda`](https://github.com/learnr2-tutorials/gelman.bda) | [*Bayesian Data Analysis*](https://sites.stat.columbia.edu/gelman/book) | 3rd | Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, and Donald B. Rubin | None stated; [free PDF for non-commercial purposes](https://sites.stat.columbia.edu/gelman/book). | None public. Demo code only: [avehtari/BDA_R_demos](https://github.com/avehtari/BDA_R_demos), [avehtari/BDA_py_demos](https://github.com/avehtari/BDA_py_demos). | 23 |
 
-Both take the lead author's surname and the book's well-known initials, as `wickham.r4ds` does. Their books are not openly licensed, so their tutorials restate each chapter in their own words and copy no text, code, or figures; each package's `tools/overlap.py` checks a tutorial against the chapter's text. `bishop.prml`'s book has no code, so its tutorials implement its methods in R.
+`gelman.bda` takes the lead author's surname and the book's well-known initials, as `wickham.r4ds` does. The book is not openly licensed, so its tutorials restate each chapter in their own words and copy no text, code, or figures; `tools/overlap.py` checks a tutorial against the chapter's text.
 
 ## Forthcoming projects
 

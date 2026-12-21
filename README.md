@@ -77,10 +77,7 @@ guide*) gives the details. Together, this repo, a project's `PROJECT-GUIDE.md`, 
 its sources should be enough to rebuild the collection from scratch. A lesson that
 applies to every project gets fixed here, not in the project.
 
-The projects that build on this repo are
-[`openintro.modern`](https://github.com/learnr2-tutorials/openintro.modern) and
-[`walker.census`](https://github.com/learnr2-tutorials/walker.census)
-(see [`projects.md`](projects.md)).
+The projects that build on this repo are listed in [`projects.md`](projects.md).
 
 ## Layout
 
