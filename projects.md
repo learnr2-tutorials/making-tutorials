@@ -19,6 +19,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`openintro.statistics`](#openintrostatistics) | [*OpenIntro Statistics*](https://www.openintro.org/book/os/) (4th edition) by David Diez, Mine Çetinkaya-Rundel, and Christopher D Barr | 9, one per chapter |
 | [`openintro.highschool`](#openintrohighschool) | [*Advanced High School Statistics*](https://www.openintro.org/book/ahss/) (4th edition) by Leah Dorazio, David Diez, Mine Çetinkaya-Rundel, and Christopher D Barr | 5, one per chapter |
 | [`think.bayes`](#thinkbayes) | [*Think Bayes*](https://allendowney.github.io/ThinkBayes2/) (2nd edition) by Allen B. Downey | 20, one per chapter |
+| [`wickham.advanced`](#wickhamadvanced) | [*Advanced R*](https://adv-r.hadley.nz/) (2nd edition) by Hadley Wickham | 25, one per chapter |
 
 ### openintro.modern
 
@@ -310,6 +311,40 @@ Like `think.stats`, `think.bayes` takes the Think series name and teaches the bo
 | 19 | [MCMC](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/mcmc) | [Chapter 19: MCMC](https://allendowney.github.io/ThinkBayes2/chap19_v3.html) |
 | 20 | [Approximate Bayesian Computation](https://github.com/learnr2-tutorials/think.bayes/tree/main/inst/tutorials/approximate-bayesian-comp) | [Chapter 20: Approximate Bayesian Computation](https://allendowney.github.io/ThinkBayes2/chap20.html) |
 
+### wickham.advanced
+
+[Repository](https://github.com/learnr2-tutorials/wickham.advanced) · [Website](https://learnr2-tutorials.github.io/wickham.advanced/) · [Project guide](https://github.com/learnr2-tutorials/wickham.advanced/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Advanced R*](https://adv-r.hadley.nz/) (2nd edition) by Hadley Wickham, a book under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), built from its R Markdown source, [hadley/adv-r](https://github.com/hadley/adv-r).
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/introduction) | [Chapter 1: Introduction](https://adv-r.hadley.nz/introduction.html) |
+| 2 | [Names and Values](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/names-and-values) | [Chapter 2: Names and values](https://adv-r.hadley.nz/names-values.html) |
+| 3 | [Vectors](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/vectors) | [Chapter 3: Vectors](https://adv-r.hadley.nz/vectors-chap.html) |
+| 4 | [Subsetting](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/subsetting) | [Chapter 4: Subsetting](https://adv-r.hadley.nz/subsetting.html) |
+| 5 | [Control Flow](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/control-flow) | [Chapter 5: Control flow](https://adv-r.hadley.nz/control-flow.html) |
+| 6 | [Functions](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/functions) | [Chapter 6: Functions](https://adv-r.hadley.nz/functions.html) |
+| 7 | [Environments](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/environments) | [Chapter 7: Environments](https://adv-r.hadley.nz/environments.html) |
+| 8 | [Conditions](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/conditions) | [Chapter 8: Conditions](https://adv-r.hadley.nz/conditions.html) |
+| 9 | [Functionals](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/functionals) | [Chapter 9: Functionals](https://adv-r.hadley.nz/functionals.html) |
+| 10 | [Function Factories](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/function-factories) | [Chapter 10: Function factories](https://adv-r.hadley.nz/function-factories.html) |
+| 11 | [Function Operators](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/function-operators) | [Chapter 11: Function operators](https://adv-r.hadley.nz/function-operators.html) |
+| 12 | [Base Types](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/base-types) | [Chapter 12: Base types](https://adv-r.hadley.nz/base-types.html) |
+| 13 | [S3](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/s3) | [Chapter 13: S3](https://adv-r.hadley.nz/s3.html) |
+| 14 | [R6](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/r6) | [Chapter 14: R6](https://adv-r.hadley.nz/r6.html) |
+| 15 | [S4](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/s4) | [Chapter 15: S4](https://adv-r.hadley.nz/s4.html) |
+| 16 | [Trade-Offs](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/oo-tradeoffs) | [Chapter 16: Trade-offs](https://adv-r.hadley.nz/oo-tradeoffs.html) |
+| 17 | [Big Picture](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/big-picture) | [Chapter 17: Big picture](https://adv-r.hadley.nz/meta-big-picture.html) |
+| 18 | [Expressions](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/expressions) | [Chapter 18: Expressions](https://adv-r.hadley.nz/expressions.html) |
+| 19 | [Quasiquotation](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/quasiquotation) | [Chapter 19: Quasiquotation](https://adv-r.hadley.nz/quasiquotation.html) |
+| 20 | [Evaluation](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/evaluation) | [Chapter 20: Evaluation](https://adv-r.hadley.nz/evaluation.html) |
+| 21 | [Translating R Code](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/translating-r-code) | [Chapter 21: Translating R code](https://adv-r.hadley.nz/translation.html) |
+| 22 | [Debugging](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/debugging) | [Chapter 22: Debugging](https://adv-r.hadley.nz/debugging.html) |
+| 23 | [Measuring Performance](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/measuring-performance) | [Chapter 23: Measuring performance](https://adv-r.hadley.nz/perf-measure.html) |
+| 24 | [Improving Performance](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/improving-performance) | [Chapter 24: Improving performance](https://adv-r.hadley.nz/perf-improve.html) |
+| 25 | [Rewriting R Code in C++](https://github.com/learnr2-tutorials/wickham.advanced/tree/main/inst/tutorials/rcpp) | [Chapter 25: Rewriting R code in C++](https://adv-r.hadley.nz/rcpp.html) |
+
 ## Projects in progress
 
 None at present.
@@ -358,7 +393,6 @@ OpenIntro calls *Introductory Statistics with Randomization and Simulation* de-e
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| Not chosen | [*Advanced R*](https://adv-r.hadley.nz) | 2nd | Hadley Wickham | [CC BY-NC-SA 4.0](https://adv-r.hadley.nz); code also MIT. | R Markdown, [hadley/adv-r](https://github.com/hadley/adv-r) |
 | Not chosen | [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org) | 3rd, in progress online | Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen | [None](https://github.com/hadley/ggplot2-book/issues/163): free to read online by the publisher's permission. | Quarto, [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book) |
 | Not chosen | [*Tidy Modeling with R*](https://www.tmwr.org) | 1st (online version 1.0.0, 2023) | Max Kuhn and Julia Silge | [CC BY-NC-SA 4.0](https://github.com/tidymodels/TMwR/blob/main/README.md), for the online version. | R Markdown, [tidymodels/TMwR](https://github.com/tidymodels/TMwR) |
 | Not chosen | *Introduction to Data Science*: [*Data Wrangling and Visualization with R*](https://rafalab.github.io/dsbook-part-1/) and [*Statistics and Prediction Algorithms Through Case Studies*](https://rafalab.github.io/dsbook-part-2/) | 2nd, in two parts | Rafael A. Irizarry | CC BY-NC-SA 4.0, stated in each part's index | Quarto, [rafalab/dsbook-part-1](https://github.com/rafalab/dsbook-part-1) and [rafalab/dsbook-part-2](https://github.com/rafalab/dsbook-part-2) |
