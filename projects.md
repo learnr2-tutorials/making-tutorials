@@ -565,19 +565,21 @@ The book is not openly licensed, so its tutorials restate each chapter in their 
 
 ## Projects in progress
 
-None at present.
+Collections whose repositories exist and whose tutorials are being written, one per chapter, in the book's order. Each package's README lists the tutorials written so far.
+
+| Package | Book | Edition | Authors | License | Source files | Chapters |
+|---|---|---|---|---|---|---|
+| [`blitzstein.probability`](https://github.com/learnr2-tutorials/blitzstein.probability) | [*Introduction to Probability*](https://probabilitybook.net) | [2nd, 2019](https://www.routledge.com/Introduction-to-Probability-Second-Edition/Blitzstein-Hwang/p/book/9781138369917) | Joseph K. Blitzstein and Jessica Hwang | All rights reserved (Chapman & Hall/CRC, 2019); view-only PDF online. | None public. View-only PDF preview. | 13 |
+| [`gelman.regression`](https://github.com/learnr2-tutorials/gelman.regression) | [*Regression and Other Stories*](https://avehtari.github.io/ROS-Examples/) | 1st, 2020 | Andrew Gelman, Jennifer Hill, and Aki Vehtari | [Personal use only](https://avehtari.github.io/ROS-Examples/); no redistribution or derivative works. | None public. Example code and data only: [avehtari/ROS-Examples](https://github.com/avehtari/ROS-Examples) (no license). | 22 |
+| [`hernan.causal`](https://github.com/learnr2-tutorials/hernan.causal) | [*Causal Inference: What If*](https://miguelhernan.org/whatifbook) | Revised August 19, 2026 | Miguel A. Hernán and James M. Robins | All rights reserved (© 2020, 2026 Miguel Hernán and James Robins); [free PDF](https://miguelhernan.org/whatifbook). | None public. Companion data in CRAN **causaldata**. | 23 |
+
+Each package takes its lead author's surname and a distinctive word from its title (`blitzstein.probability`, `gelman.regression`, `hernan.causal`). None of the three books is openly licensed, so their tutorials restate each chapter in their own words and write original R analyses and graphics rather than copying prose, code, or figures; `tools/overlap.py` checks tutorials against extracted chapter text.
 
 ## Forthcoming projects
 
 Books chosen for a collection that does not exist yet, each in its latest edition, grouped by subject. Work from a book's source files where they are public (guide §7, *A book chapter*).
 
 A book's package name is chosen with care when its collection is taken up (guide §8, *Naming the package*); "Not chosen" marks the rest. Its edition, full author list, license, and source files were checked against the book's own pages and repos in December 2026. A year is given only where a page confirmed it. The license decides how much of the book a tutorial may copy (guide §7, *The source's license*): a book with no license stated is all rights reserved, so its tutorials restate it in their own words. Read the license again, and the book's copyright page, before writing any tutorial.
-
-### Introductory statistics
-
-| Name | Book | Edition | Authors | License | Source files |
-|---|---|---|---|---|---|
-| Not chosen | [*Introduction to Probability*](https://probabilitybook.net) | [2nd, 2019](https://www.routledge.com/Introduction-to-Probability-Second-Edition/Blitzstein-Hwang/p/book/9781138369917) | Joseph K. Blitzstein and Jessica Hwang | None found; free PDF. Check the PDF's copyright page. | None public. The PDF only. |
 
 ### Statistical learning and machine learning
 
@@ -592,8 +594,6 @@ A book's package name is chosen with care when its collection is taken up (guide
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| Not chosen | [*Regression and Other Stories*](https://avehtari.github.io/ROS-Examples) | 1st, 2020 | Andrew Gelman, Jennifer Hill, and Aki Vehtari | [Personal use only](https://avehtari.github.io/ROS-Examples/); no redistribution or derivative works. | None public. Example code and data only: [avehtari/ROS-Examples](https://github.com/avehtari/ROS-Examples) (no license). |
-| Not chosen | [*Causal Inference: What If*](https://miguelhernan.org/whatifbook) | No edition number; revised online without a change log. Print edition planned. | Miguel A. Hernán and James M. Robins | None stated; [free PDF](https://miguelhernan.org/whatifbook), © Miguel Hernán. | None public. |
 | Not chosen | [*Causal Inference: The Mixtape*](https://mixtape.scunning.com) | 2nd, in progress online (1st, Yale, 2021) | Scott Cunningham | None stated on the site. | None public. Data and code only: [scunning1975/mixtape](https://github.com/scunning1975/mixtape) (MIT). |
 
 ### Data science with R
