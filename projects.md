@@ -22,6 +22,9 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`wickham.advanced`](#wickhamadvanced) | [*Advanced R*](https://adv-r.hadley.nz/) (2nd edition) by Hadley Wickham | 25, one per chapter |
 | [`irizarry.wrangling`](#irizarrywrangling) | [*Introduction to Data Science: Data Wrangling and Visualization with R*](https://rafalab.dfci.harvard.edu/dsbook-part-1/) (2nd edition, Part 1) by Rafael A. Irizarry | 20, one per chapter |
 | [`openintro.randomization`](#openintrorandomization) | [*Introductory Statistics with Randomization and Simulation*](https://www.openintro.org/book/isrs/) (1st edition) by David M Diez, Christopher D Barr, and Mine Çetinkaya-Rundel | 6, one per chapter |
+| [`openintro.biomedical`](#openintrobiomedical) | [*Introductory Statistics for the Life and Biomedical Sciences*](https://www.openintro.org/book/biostat/) (1st edition) by Julie Vu and David Harrington | 8, one per chapter |
+| [`irizarry.prediction`](#irizarryprediction) | [*Introduction to Data Science: Statistics and Prediction Algorithms Through Case Studies*](https://rafalab.dfci.harvard.edu/dsbook-part-2/) (2nd edition, Part 2) by Rafael A. Irizarry | 32, one per chapter |
+| [`kuhn.tidymodeling`](#kuhntidymodeling) | [*Tidy Modeling with R*](https://www.tmwr.org/) (1st edition) by Max Kuhn and Julia Silge | 21, one per chapter |
 
 ### openintro.modern
 
@@ -391,6 +394,96 @@ Like `think.stats`, `think.bayes` takes the Think series name and teaches the bo
 | 5 | [Introduction to Linear Regression](https://github.com/learnr2-tutorials/openintro.randomization/tree/main/inst/tutorials/linear-regression) | Chapter 5: Introduction to linear regression |
 | 6 | [Multiple and Logistic Regression](https://github.com/learnr2-tutorials/openintro.randomization/tree/main/inst/tutorials/multiple-logistic-regression) | Chapter 6: Multiple and logistic regression |
 
+### openintro.biomedical
+
+[Repository](https://github.com/learnr2-tutorials/openintro.biomedical) · [Website](https://learnr2-tutorials.github.io/openintro.biomedical/) · [Project guide](https://github.com/learnr2-tutorials/openintro.biomedical/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Introductory Statistics for the Life and Biomedical Sciences*](https://www.openintro.org/book/biostat/) (1st edition, 2020) by Julie Vu and David Harrington, a book under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), built from its LaTeX source, [dave-harrington/oi_biostat_text](https://github.com/dave-harrington/oi_biostat_text).
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction to Data](https://github.com/learnr2-tutorials/openintro.biomedical/tree/main/inst/tutorials/introduction-to-data) | [Chapter 1: Introduction to Data](https://github.com/dave-harrington/oi_biostat_text/tree/master/ch_intro_to_data_oi_biostat) |
+| 2 | [Probability](https://github.com/learnr2-tutorials/openintro.biomedical/tree/main/inst/tutorials/probability) | [Chapter 2: Probability](https://github.com/dave-harrington/oi_biostat_text/tree/master/ch_probability_oi_biostat) |
+| 3 | [Distributions of Random Variables](https://github.com/learnr2-tutorials/openintro.biomedical/tree/main/inst/tutorials/distributions) | [Chapter 3: Distributions of Random Variables](https://github.com/dave-harrington/oi_biostat_text/tree/master/ch_distributions_oi_biostat) |
+| 4 | [Foundations for Inference](https://github.com/learnr2-tutorials/openintro.biomedical/tree/main/inst/tutorials/foundations-for-inference) | [Chapter 4: Foundations for Inference](https://github.com/dave-harrington/oi_biostat_text/tree/master/ch_inference_foundations_oi_biostat) |
+| 5 | [Inference for Numerical Data](https://github.com/learnr2-tutorials/openintro.biomedical/tree/main/inst/tutorials/inference-for-means) | [Chapter 5: Inference for Numerical Data](https://github.com/dave-harrington/oi_biostat_text/tree/master/ch_inference_for_means_oi_biostat) |
+| 6 | [Simple Linear Regression](https://github.com/learnr2-tutorials/openintro.biomedical/tree/main/inst/tutorials/simple-linear-regression) | [Chapter 6: Simple Linear Regression](https://github.com/dave-harrington/oi_biostat_text/tree/master/ch_simple_linear_regression_oi_biostat) |
+| 7 | [Multiple Linear Regression](https://github.com/learnr2-tutorials/openintro.biomedical/tree/main/inst/tutorials/multiple-regression) | [Chapter 7: Multiple Linear Regression](https://github.com/dave-harrington/oi_biostat_text/tree/master/ch_multiple_linear_regression_oi_biostat) |
+| 8 | [Inference for Categorical Data](https://github.com/learnr2-tutorials/openintro.biomedical/tree/main/inst/tutorials/inference-for-proportions) | [Chapter 8: Inference for Categorical Data](https://github.com/dave-harrington/oi_biostat_text/tree/master/ch_inference_for_props_oi_biostat) |
+
+### irizarry.prediction
+
+[Repository](https://github.com/learnr2-tutorials/irizarry.prediction) · [Website](https://learnr2-tutorials.github.io/irizarry.prediction/) · [Project guide](https://github.com/learnr2-tutorials/irizarry.prediction/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Introduction to Data Science: Statistics and Prediction Algorithms Through Case Studies*](https://rafalab.dfci.harvard.edu/dsbook-part-2/) (2nd edition, Part 2) by Rafael A. Irizarry, a book under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), built from its Quarto source, [rafalab/dsbook-part-2](https://github.com/rafalab/dsbook-part-2).
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Distributions](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/distributions) | [Chapter 1: Distributions](https://rafalab.dfci.harvard.edu/dsbook-part-2/summaries/distributions.html) |
+| 2 | [Numerical Summaries](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/numerical-summaries) | [Chapter 2: Numerical Summaries](https://rafalab.dfci.harvard.edu/dsbook-part-2/summaries/numerical-summaries.html) |
+| 3 | [Comparing Groups](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/comparing-groups) | [Chapter 3: Comparing Groups](https://rafalab.dfci.harvard.edu/dsbook-part-2/summaries/comparing-groups.html) |
+| 4 | [Connecting Data and Probability](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/data-and-probability) | [Chapter 4: Connecting Data and Probability](https://rafalab.dfci.harvard.edu/dsbook-part-2/prob/connecting-data-and-probability.html) |
+| 5 | [Discrete Probability](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/discrete-probability) | [Chapter 5: Discrete Probability](https://rafalab.dfci.harvard.edu/dsbook-part-2/prob/discrete-probability.html) |
+| 6 | [Continuous Probability](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/continuous-probability) | [Chapter 6: Continuous Probability](https://rafalab.dfci.harvard.edu/dsbook-part-2/prob/continuous-probability.html) |
+| 7 | [Random Variables](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/random-variables) | [Chapter 7: Random Variables](https://rafalab.dfci.harvard.edu/dsbook-part-2/prob/random-variables.html) |
+| 8 | [Sampling Models and the Central Limit Theorem](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/sampling-models-and-clt) | [Chapter 8: Sampling Models and the Central Limit Theorem](https://rafalab.dfci.harvard.edu/dsbook-part-2/prob/sampling-models-and-clt.html) |
+| 9 | [Estimates and Confidence Intervals](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/confidence-intervals) | [Chapter 9: Estimates and Confidence Intervals](https://rafalab.dfci.harvard.edu/dsbook-part-2/inference/estimates-confidence-intervals.html) |
+| 10 | [Data-Driven Models](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/data-driven-models) | [Chapter 10: Data-Driven Models](https://rafalab.dfci.harvard.edu/dsbook-part-2/inference/models.html) |
+| 11 | [Bayesian Statistics](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/bayesian-statistics) | [Chapter 11: Bayesian Statistics](https://rafalab.dfci.harvard.edu/dsbook-part-2/inference/bayes.html) |
+| 12 | [Hierarchical Models](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/hierarchical-models) | [Chapter 12: Hierarchical Models](https://rafalab.dfci.harvard.edu/dsbook-part-2/inference/hierarchical-models.html) |
+| 13 | [Hypothesis Testing](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/hypothesis-testing) | [Chapter 13: Hypothesis Testing](https://rafalab.dfci.harvard.edu/dsbook-part-2/inference/hypothesis-testing.html) |
+| 14 | [Bootstrap](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/bootstrap) | [Chapter 14: Bootstrap](https://rafalab.dfci.harvard.edu/dsbook-part-2/inference/bootstrap.html) |
+| 15 | [Introduction to Regression](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/regression) | [Chapter 15: Introduction to Regression](https://rafalab.dfci.harvard.edu/dsbook-part-2/linear-models/regression.html) |
+| 16 | [The Linear Model Framework](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/linear-model-framework) | [Chapter 16: The Linear Model Framework](https://rafalab.dfci.harvard.edu/dsbook-part-2/linear-models/linear-model-framework.html) |
+| 17 | [Treatment Effect Models](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/treatment-effect-models) | [Chapter 17: Treatment Effect Models](https://rafalab.dfci.harvard.edu/dsbook-part-2/linear-models/treatment-effect-models.html) |
+| 18 | [Generalized Linear Models](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/generalized-linear-models) | [Chapter 18: Generalized Linear Models](https://rafalab.dfci.harvard.edu/dsbook-part-2/linear-models/glm.html) |
+| 19 | [Association Is Not Causation](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/association-not-causation) | [Chapter 19: Association Is Not Causation](https://rafalab.dfci.harvard.edu/dsbook-part-2/linear-models/association-not-causation.html) |
+| 20 | [Multivariable Regression](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/multivariable-regression) | [Chapter 20: Multivariable Regression](https://rafalab.dfci.harvard.edu/dsbook-part-2/linear-models/multivariable-regression.html) |
+| 21 | [Working with Matrices in R](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/matrices-in-r) | [Chapter 21: Working with Matrices in R](https://rafalab.dfci.harvard.edu/dsbook-part-2/highdim/matrices-in-R.html) |
+| 22 | [Applied Linear Algebra](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/linear-algebra) | [Chapter 22: Applied Linear Algebra](https://rafalab.dfci.harvard.edu/dsbook-part-2/highdim/linear-algebra.html) |
+| 23 | [Dimension Reduction](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/dimension-reduction) | [Chapter 23: Dimension Reduction](https://rafalab.dfci.harvard.edu/dsbook-part-2/highdim/dimension-reduction.html) |
+| 24 | [Regularization](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/regularization) | [Chapter 24: Regularization](https://rafalab.dfci.harvard.edu/dsbook-part-2/highdim/regularization.html) |
+| 25 | [Latent Factor Models](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/latent-factor-models) | [Chapter 25: Latent Factor Models](https://rafalab.dfci.harvard.edu/dsbook-part-2/highdim/latent-factor-models.html) |
+| 26 | [Notation and Terminology](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/notation-and-terminology) | [Chapter 26: Notation and Terminology](https://rafalab.dfci.harvard.edu/dsbook-part-2/ml/notation-and-terminology.html) |
+| 27 | [Performance Metrics](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/evaluation-metrics) | [Chapter 27: Performance Metrics](https://rafalab.dfci.harvard.edu/dsbook-part-2/ml/evaluation-metrics.html) |
+| 28 | [Conditional Expectations and Smoothing](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/conditionals-smoothing) | [Chapter 28: Conditional Expectations and Smoothing](https://rafalab.dfci.harvard.edu/dsbook-part-2/ml/conditionals-and-smoothing.html) |
+| 29 | [Resampling and Model Assessment](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/resampling-methods) | [Chapter 29: Resampling and Model Assessment](https://rafalab.dfci.harvard.edu/dsbook-part-2/ml/resampling-methods.html) |
+| 30 | [Supervised Learning Methods](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/supervised-learning) | [Chapter 30: Supervised Learning Methods](https://rafalab.dfci.harvard.edu/dsbook-part-2/ml/algorithms.html) |
+| 31 | [Building Machine Learning Models](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/ml-in-practice) | [Chapter 31: Building Machine Learning Models](https://rafalab.dfci.harvard.edu/dsbook-part-2/ml/ml-in-practice.html) |
+| 32 | [Unsupervised Learning: Clustering](https://github.com/learnr2-tutorials/irizarry.prediction/tree/main/inst/tutorials/clustering) | [Chapter 32: Unsupervised Learning: Clustering](https://rafalab.dfci.harvard.edu/dsbook-part-2/ml/clustering.html) |
+
+### kuhn.tidymodeling
+
+[Repository](https://github.com/learnr2-tutorials/kuhn.tidymodeling) · [Website](https://learnr2-tutorials.github.io/kuhn.tidymodeling/) · [Project guide](https://github.com/learnr2-tutorials/kuhn.tidymodeling/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Tidy Modeling with R*](https://www.tmwr.org/) (1st edition, online version 1.0.0, 2023) by Max Kuhn and Julia Silge, a book under [CC BY-NC-SA 4.0](https://github.com/tidymodels/TMwR/blob/main/README.md), built from its R Markdown source, [tidymodels/TMwR](https://github.com/tidymodels/TMwR).
+
+`kuhn.tidymodeling` takes lead author Max Kuhn's surname and `tidymodeling` from the title, distinguishing it from Kuhn and Johnson's *Applied Predictive Modeling*.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Software for Modeling](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/software-for-modeling) | [Chapter 1: Software for Modeling](https://www.tmwr.org/software-modeling.html) |
+| 2 | [A Tidyverse Primer](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/tidyverse-primer) | [Chapter 2: A Tidyverse Primer](https://www.tmwr.org/tidyverse.html) |
+| 3 | [A Review of R Modeling Fundamentals](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/r-modeling-fundamentals) | [Chapter 3: A Review of R Modeling Fundamentals](https://www.tmwr.org/base-r.html) |
+| 4 | [The Ames Housing Data](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/ames-housing-data) | [Chapter 4: The Ames Housing Data](https://www.tmwr.org/ames.html) |
+| 5 | [Spending our Data](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/spending-our-data) | [Chapter 5: Spending our Data](https://www.tmwr.org/splitting.html) |
+| 6 | [Fitting Models with parsnip](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/fitting-models) | [Chapter 6: Fitting Models with parsnip](https://www.tmwr.org/models.html) |
+| 7 | [A Model Workflow](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/model-workflow) | [Chapter 7: A Model Workflow](https://www.tmwr.org/workflows.html) |
+| 8 | [Feature Engineering with recipes](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/feature-engineering) | [Chapter 8: Feature Engineering with recipes](https://www.tmwr.org/recipes.html) |
+| 9 | [Judging Model Effectiveness](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/judging-effectiveness) | [Chapter 9: Judging Model Effectiveness](https://www.tmwr.org/performance.html) |
+| 10 | [Resampling for Evaluating Performance](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/resampling) | [Chapter 10: Resampling for Evaluating Performance](https://www.tmwr.org/resampling.html) |
+| 11 | [Comparing Models with Resampling](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/comparing-models) | [Chapter 11: Comparing Models with Resampling](https://www.tmwr.org/compare.html) |
+| 12 | [Model Tuning and the Dangers of Overfitting](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/model-tuning) | [Chapter 12: Model Tuning and the Dangers of Overfitting](https://www.tmwr.org/tuning.html) |
+| 13 | [Grid Search](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/grid-search) | [Chapter 13: Grid Search](https://www.tmwr.org/grid-search.html) |
+| 14 | [Iterative Search](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/iterative-search) | [Chapter 14: Iterative Search](https://www.tmwr.org/iterative-search.html) |
+| 15 | [Screening Many Models](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/workflow-sets) | [Chapter 15: Screening Many Models](https://www.tmwr.org/workflow-sets.html) |
+| 16 | [Dimensionality Reduction](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/dimensionality-reduction) | [Chapter 16: Dimensionality Reduction](https://www.tmwr.org/dimensionality.html) |
+| 17 | [Encoding Categorical Data](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/encoding-categorical-data) | [Chapter 17: Encoding Categorical Data](https://www.tmwr.org/categorical.html) |
+| 18 | [Explaining Models and Predictions](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/explaining-models) | [Chapter 18: Explaining Models and Predictions](https://www.tmwr.org/explain.html) |
+| 19 | [When Should You Trust Your Predictions?](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/trusting-predictions) | [Chapter 19: When Should You Trust Your Predictions?](https://www.tmwr.org/trust.html) |
+| 20 | [Ensembles of Models](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/ensemble-models) | [Chapter 20: Ensembles of Models](https://www.tmwr.org/ensembles.html) |
+| 21 | [Inferential Analysis](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/inferential-analysis) | [Chapter 21: Inferential Analysis](https://www.tmwr.org/inferential.html) |
+
 ## Projects in progress
 
 None at present.
@@ -405,7 +498,6 @@ A book's package name is chosen with care when its collection is taken up (guide
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| `openintro.biomedical` | [*Introductory Statistics for the Life and Biomedical Sciences*](https://www.openintro.org/book/biostat/) | 1st, 2020 | Julie Vu and David Harrington | CC BY-SA: [3.0](https://www.openintro.org/license) on openintro.org, [4.0](https://leanpub.com/biostat) on Leanpub. Check the book's copyright page. | None public. The [PDF](https://leanpub.com/biostat) only. |
 | Not chosen | [*Introductory Statistics*](https://openstax.org/details/books/introductory-statistics-2e) | 2nd | Barbara Illowsky and Susan Dean | [CC BY-NC-SA 4.0](https://openstax.org/books/introductory-statistics-2e/pages/preface). Some third-party art carries its own license. | CNXML, [openstax/osbooks-introductory-statistics-bundle](https://github.com/openstax/osbooks-introductory-statistics-bundle) |
 | Not chosen | [*Introduction to Probability*](https://probabilitybook.net) | [2nd, 2019](https://www.routledge.com/Introduction-to-Probability-Second-Edition/Blitzstein-Hwang/p/book/9781138369917) | Joseph K. Blitzstein and Jessica Hwang | None found; free PDF. Check the PDF's copyright page. | None public. The PDF only. |
 
@@ -437,10 +529,7 @@ A book's package name is chosen with care when its collection is taken up (guide
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
 | Not chosen | [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org) | 3rd, in progress online | Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen | [None](https://github.com/hadley/ggplot2-book/issues/163): free to read online by the publisher's permission. | Quarto, [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book) |
-| Not chosen | [*Tidy Modeling with R*](https://www.tmwr.org) | 1st (online version 1.0.0, 2023) | Max Kuhn and Julia Silge | [CC BY-NC-SA 4.0](https://github.com/tidymodels/TMwR/blob/main/README.md), for the online version. | R Markdown, [tidymodels/TMwR](https://github.com/tidymodels/TMwR) |
-| `irizarry.prediction` | [*Introduction to Data Science: Statistics and Prediction Algorithms Through Case Studies*](https://rafalab.github.io/dsbook-part-2/) | 2nd, Part 2 | Rafael A. Irizarry | CC BY-NC-SA 4.0, stated in the book's index | Quarto, [rafalab/dsbook-part-2](https://github.com/rafalab/dsbook-part-2) |
 
-The first edition of *Introduction to Data Science*, at [rafalab.dfci.harvard.edu/dsbook](https://rafalab.dfci.harvard.edu/dsbook), is marked out of date. Use the two parts of the second.
 
 ### Data science with Python
 
