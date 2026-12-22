@@ -25,6 +25,9 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`openintro.biomedical`](#openintrobiomedical) | [*Introductory Statistics for the Life and Biomedical Sciences*](https://www.openintro.org/book/biostat/) (1st edition) by Julie Vu and David Harrington | 8, one per chapter |
 | [`irizarry.prediction`](#irizarryprediction) | [*Introduction to Data Science: Statistics and Prediction Algorithms Through Case Studies*](https://rafalab.dfci.harvard.edu/dsbook-part-2/) (2nd edition, Part 2) by Rafael A. Irizarry | 32, one per chapter |
 | [`kuhn.tidymodeling`](#kuhntidymodeling) | [*Tidy Modeling with R*](https://www.tmwr.org/) (1st edition) by Max Kuhn and Julia Silge | 21, one per chapter |
+| [`illowsky.statistics`](#illowskystatistics) | [*Introductory Statistics*](https://openstax.org/details/books/introductory-statistics-2e) (2nd edition) by Barbara Illowsky and Susan Dean | 13, one per chapter |
+| [`johnson.bayesrules`](#johnsonbayesrules) | [*Bayes Rules! An Introduction to Applied Bayesian Modeling*](https://www.bayesrulesbook.com/) (1st edition) by Alicia A. Johnson, Miles Q. Ott, and Mine Dogucu | 19, one per chapter |
+| [`hyndman.forecasting`](#hyndmanforecasting) | [*Forecasting: Principles and Practice*](https://otexts.com/fpp3/) (3rd edition) by Rob J Hyndman and George Athanasopoulos | 13, one per chapter |
 
 ### openintro.modern
 
@@ -484,6 +487,82 @@ Like `think.stats`, `think.bayes` takes the Think series name and teaches the bo
 | 20 | [Ensembles of Models](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/ensemble-models) | [Chapter 20: Ensembles of Models](https://www.tmwr.org/ensembles.html) |
 | 21 | [Inferential Analysis](https://github.com/learnr2-tutorials/kuhn.tidymodeling/tree/main/inst/tutorials/inferential-analysis) | [Chapter 21: Inferential Analysis](https://www.tmwr.org/inferential.html) |
 
+### illowsky.statistics
+
+[Repository](https://github.com/learnr2-tutorials/illowsky.statistics) · [Website](https://learnr2-tutorials.github.io/illowsky.statistics/) · [Project guide](https://github.com/learnr2-tutorials/illowsky.statistics/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Introductory Statistics*](https://openstax.org/details/books/introductory-statistics-2e) (2nd edition) by Barbara Illowsky and Susan Dean, an OpenStax book under [CC BY-NC-SA 4.0](https://openstax.org/books/introductory-statistics-2e/pages/preface), built from its CNXML source, [openstax/osbooks-introductory-statistics-bundle](https://github.com/openstax/osbooks-introductory-statistics-bundle).
+
+`illowsky.statistics` takes lead author Barbara Illowsky's surname and `statistics` from the title, implementing the book's calculator examples directly in R.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Sampling and Data](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/sampling-and-data) | [Chapter 1: Sampling and Data](https://openstax.org/books/introductory-statistics-2e/pages/1-introduction) |
+| 2 | [Descriptive Statistics](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/descriptive-statistics) | [Chapter 2: Descriptive Statistics](https://openstax.org/books/introductory-statistics-2e/pages/2-introduction) |
+| 3 | [Probability Topics](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/probability-topics) | [Chapter 3: Probability Topics](https://openstax.org/books/introductory-statistics-2e/pages/3-introduction) |
+| 4 | [Discrete Random Variables](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/discrete-random-variables) | [Chapter 4: Discrete Random Variables](https://openstax.org/books/introductory-statistics-2e/pages/4-introduction) |
+| 5 | [Continuous Random Variables](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/continuous-variables) | [Chapter 5: Continuous Random Variables](https://openstax.org/books/introductory-statistics-2e/pages/5-introduction) |
+| 6 | [The Normal Distribution](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/normal-distribution) | [Chapter 6: The Normal Distribution](https://openstax.org/books/introductory-statistics-2e/pages/6-introduction) |
+| 7 | [The Central Limit Theorem](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/central-limit-theorem) | [Chapter 7: The Central Limit Theorem](https://openstax.org/books/introductory-statistics-2e/pages/7-introduction) |
+| 8 | [Confidence Intervals](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/confidence-intervals) | [Chapter 8: Confidence Intervals](https://openstax.org/books/introductory-statistics-2e/pages/8-introduction) |
+| 9 | [Hypothesis Testing with One Sample](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/one-sample-testing) | [Chapter 9: Hypothesis Testing with One Sample](https://openstax.org/books/introductory-statistics-2e/pages/9-introduction) |
+| 10 | [Hypothesis Testing with Two Samples](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/two-sample-testing) | [Chapter 10: Hypothesis Testing with Two Samples](https://openstax.org/books/introductory-statistics-2e/pages/10-introduction) |
+| 11 | [The Chi-Square Distribution](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/chi-square-distribution) | [Chapter 11: The Chi-Square Distribution](https://openstax.org/books/introductory-statistics-2e/pages/11-introduction) |
+| 12 | [Linear Regression and Correlation](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/linear-regression) | [Chapter 12: Linear Regression and Correlation](https://openstax.org/books/introductory-statistics-2e/pages/12-introduction) |
+| 13 | [F Distribution and One-Way ANOVA](https://github.com/learnr2-tutorials/illowsky.statistics/tree/main/inst/tutorials/f-distribution-and-anova) | [Chapter 13: F Distribution and One-Way ANOVA](https://openstax.org/books/introductory-statistics-2e/pages/13-introduction) |
+
+### johnson.bayesrules
+
+[Repository](https://github.com/learnr2-tutorials/johnson.bayesrules) · [Website](https://learnr2-tutorials.github.io/johnson.bayesrules/) · [Project guide](https://github.com/learnr2-tutorials/johnson.bayesrules/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Bayes Rules! An Introduction to Applied Bayesian Modeling*](https://www.bayesrulesbook.com/) (1st edition, 2022) by Alicia A. Johnson, Miles Q. Ott, and Mine Dogucu, a book under [CC BY-NC-SA 4.0](https://www.bayesrulesbook.com/preface.html), accompanied by [bayes-rules/bayesrules](https://github.com/bayes-rules/bayesrules).
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [The Big (Bayesian) Picture](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/big-bayesian-picture) | [Chapter 1: The Big (Bayesian) Picture](https://www.bayesrulesbook.com/chapter-1.html) |
+| 2 | [Bayes' Rule](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/bayes-rule) | [Chapter 2: Bayes' Rule](https://www.bayesrulesbook.com/chapter-2.html) |
+| 3 | [The Beta-Binomial Bayesian Model](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/beta-binomial-model) | [Chapter 3: The Beta-Binomial Bayesian Model](https://www.bayesrulesbook.com/chapter-3.html) |
+| 4 | [Balance and Sequentiality in Bayesian Analyses](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/balance-and-sequentiality) | [Chapter 4: Balance and Sequentiality in Bayesian Analyses](https://www.bayesrulesbook.com/chapter-4.html) |
+| 5 | [Conjugate Families](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/conjugate-families) | [Chapter 5: Conjugate Families](https://www.bayesrulesbook.com/chapter-5.html) |
+| 6 | [Approximating the Posterior](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/approximating-posterior) | [Chapter 6: Approximating the Posterior](https://www.bayesrulesbook.com/chapter-6.html) |
+| 7 | [MCMC under the Hood](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/mcmc-under-the-hood) | [Chapter 7: MCMC under the Hood](https://www.bayesrulesbook.com/chapter-7.html) |
+| 8 | [Posterior Inference and Prediction](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/posterior-inference) | [Chapter 8: Posterior Inference and Prediction](https://www.bayesrulesbook.com/chapter-8.html) |
+| 9 | [Simple Normal Regression](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/simple-normal-regression) | [Chapter 9: Simple Normal Regression](https://www.bayesrulesbook.com/chapter-9.html) |
+| 10 | [Evaluating Regression Models](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/evaluating-regression) | [Chapter 10: Evaluating Regression Models](https://www.bayesrulesbook.com/chapter-10.html) |
+| 11 | [Extending the Normal Regression Model](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/extending-normal-models) | [Chapter 11: Extending the Normal Regression Model](https://www.bayesrulesbook.com/chapter-11.html) |
+| 12 | [Poisson and Negative Binomial Regression](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/poisson-negbin-regression) | [Chapter 12: Poisson and Negative Binomial Regression](https://www.bayesrulesbook.com/chapter-12.html) |
+| 13 | [Logistic Regression](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/logistic-regression) | [Chapter 13: Logistic Regression](https://www.bayesrulesbook.com/chapter-13.html) |
+| 14 | [Naive Bayes Classification](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/naive-bayes) | [Chapter 14: Naive Bayes Classification](https://www.bayesrulesbook.com/chapter-14.html) |
+| 15 | [Hierarchical Models are Exciting](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/hierarchical-models-intro) | [Chapter 15: Hierarchical Models are Exciting](https://www.bayesrulesbook.com/chapter-15.html) |
+| 16 | [Normal Hierarchical Models without Predictors](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/normal-hierarchical) | [Chapter 16: Normal Hierarchical Models without Predictors](https://www.bayesrulesbook.com/chapter-16.html) |
+| 17 | [Normal Hierarchical Models with Predictors](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/hierarchical-predictors) | [Chapter 17: Normal Hierarchical Models with Predictors](https://www.bayesrulesbook.com/chapter-17.html) |
+| 18 | [Non-Normal Hierarchical Regression and Classification](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/non-normal-hierarchical) | [Chapter 18: Non-Normal Hierarchical Regression and Classification](https://www.bayesrulesbook.com/chapter-18.html) |
+| 19 | [Adding More Layers](https://github.com/learnr2-tutorials/johnson.bayesrules/tree/main/inst/tutorials/adding-more-layers) | [Chapter 19: Adding More Layers](https://www.bayesrulesbook.com/chapter-19.html) |
+
+### hyndman.forecasting
+
+[Repository](https://github.com/learnr2-tutorials/hyndman.forecasting) · [Website](https://learnr2-tutorials.github.io/hyndman.forecasting/) · [Project guide](https://github.com/learnr2-tutorials/hyndman.forecasting/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Forecasting: Principles and Practice*](https://otexts.com/fpp3/) (3rd edition, 2021 in print; revised online) by Rob J Hyndman and George Athanasopoulos. No license stated; free to read online.
+
+The book is not openly licensed, so its tutorials restate each chapter in their own words and write original R analyses using CRAN **fpp3**; `tools/overlap.py` checks each tutorial against the chapter's text.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Getting Started](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/getting-started) | [Chapter 1: Getting Started](https://otexts.com/fpp3/intro.html) |
+| 2 | [Time Series Graphics](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/time-series-graphics) | [Chapter 2: Time Series Graphics](https://otexts.com/fpp3/graphics.html) |
+| 3 | [Time Series Decomposition](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/decomposition) | [Chapter 3: Time Series Decomposition](https://otexts.com/fpp3/decomposition.html) |
+| 4 | [Time Series Features](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/time-series-features) | [Chapter 4: Time Series Features](https://otexts.com/fpp3/features.html) |
+| 5 | [The Forecaster's Toolbox](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/forecasters-toolbox) | [Chapter 5: The Forecaster's Toolbox](https://otexts.com/fpp3/toolbox.html) |
+| 6 | [Judgmental Forecasts](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/judgmental-forecasts) | [Chapter 6: Judgmental Forecasts](https://otexts.com/fpp3/judgmental.html) |
+| 7 | [Time Series Regression Models](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/time-series-regression) | [Chapter 7: Time Series Regression Models](https://otexts.com/fpp3/regression.html) |
+| 8 | [Exponential Smoothing](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/exponential-smoothing) | [Chapter 8: Exponential Smoothing](https://otexts.com/fpp3/exponential-smoothing.html) |
+| 9 | [ARIMA Models](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/arima-models) | [Chapter 9: ARIMA Models](https://otexts.com/fpp3/arima.html) |
+| 10 | [Dynamic Regression Models](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/dynamic-regression) | [Chapter 10: Dynamic Regression Models](https://otexts.com/fpp3/dynamic-regression.html) |
+| 11 | [Forecasting Hierarchical and Grouped Time Series](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/hierarchical-forecasting) | [Chapter 11: Forecasting Hierarchical and Grouped Time Series](https://otexts.com/fpp3/hierarchical-forecasting.html) |
+| 12 | [Advanced Forecasting Methods](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/advanced-forecasting) | [Chapter 12: Advanced Forecasting Methods](https://otexts.com/fpp3/advanced.html) |
+| 13 | [Some Practical Forecasting Issues](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/practical-issues) | [Chapter 13: Some Practical Forecasting Issues](https://otexts.com/fpp3/practical.html) |
+
 ## Projects in progress
 
 None at present.
@@ -498,7 +577,6 @@ A book's package name is chosen with care when its collection is taken up (guide
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| Not chosen | [*Introductory Statistics*](https://openstax.org/details/books/introductory-statistics-2e) | 2nd | Barbara Illowsky and Susan Dean | [CC BY-NC-SA 4.0](https://openstax.org/books/introductory-statistics-2e/pages/preface). Some third-party art carries its own license. | CNXML, [openstax/osbooks-introductory-statistics-bundle](https://github.com/openstax/osbooks-introductory-statistics-bundle) |
 | Not chosen | [*Introduction to Probability*](https://probabilitybook.net) | [2nd, 2019](https://www.routledge.com/Introduction-to-Probability-Second-Edition/Blitzstein-Hwang/p/book/9781138369917) | Joseph K. Blitzstein and Jessica Hwang | None found; free PDF. Check the PDF's copyright page. | None public. The PDF only. |
 
 ### Statistical learning and machine learning
@@ -509,12 +587,6 @@ A book's package name is chosen with care when its collection is taken up (guide
 | Not chosen | [*Deep Learning*](https://www.deeplearningbook.org) | 1st, 2016 | Ian Goodfellow, Yoshua Bengio, and Aaron Courville | None stated; free to read online. | None public. HTML only. |
 | Not chosen | [*Probabilistic Machine Learning*](https://probml.github.io/pml-book) | Two volumes: *An Introduction*, 2022; *Advanced Topics*, 2023 | Kevin P. Murphy | [CC BY-NC-ND](https://probml.github.io/pml-book) for the draft PDFs; version not stated. | None public. The PDFs only; [probml/pml-book](https://github.com/probml/pml-book) and [probml/pml2-book](https://github.com/probml/pml2-book) hold releases and issues, under an MIT license for the repos. |
 | Not chosen | [*Computer Age Statistical Inference*](https://hastie.su.domains/CASI) | 1st, 2016 (Student Edition, 2021) | Bradley Efron and Trevor Hastie | [Personal use only](https://hastie.su.domains/CASI); free PDF. | None public. The PDF only. |
-
-### Bayesian
-
-| Name | Book | Edition | Authors | License | Source files |
-|---|---|---|---|---|---|
-| Not chosen | [*Bayes Rules!*](https://www.bayesrulesbook.com) | 1st | Alicia A. Johnson, Miles Q. Ott, and Mine Dogucu | [CC BY-NC-SA 4.0](https://www.bayesrulesbook.com/preface.html) | None found. The companion package is [bayes-rules/bayesrules](https://github.com/bayes-rules/bayesrules). |
 
 ### Regression and causal inference
 
@@ -537,9 +609,3 @@ A book's package name is chosen with care when its collection is taken up (guide
 |---|---|---|---|---|---|
 | Not chosen | [*Python Data Science Handbook*](https://jakevdp.github.io/PythonDataScienceHandbook) | 1st, 2016 | Jake VanderPlas | [CC BY-NC-ND 3.0](https://github.com/jakevdp/PythonDataScienceHandbook/blob/master/LICENSE-TEXT); code MIT. | Jupyter notebooks, [jakevdp/PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) |
 | Not chosen | [*Python for Data Analysis*](https://wesmckinney.com/book) | 3rd, 2022 | Wes McKinney | [All rights reserved](https://wesmckinney.com/book/); free to read online. Code MIT. | None public. Code notebooks only: [wesm/pydata-book](https://github.com/wesm/pydata-book), `3rd-edition` branch. |
-
-### Forecasting
-
-| Name | Book | Edition | Authors | License | Source files |
-|---|---|---|---|---|---|
-| Not chosen | [*Forecasting: Principles and Practice*](https://otexts.com/fpp3) | 3rd, 2021 in print; revised online since ([changelog](https://otexts.com/fpp3/changelog.html)) | Rob J Hyndman and George Athanasopoulos | None stated; free to read online. | None public. Data package only: [robjhyndman/fpp3](https://github.com/robjhyndman/fpp3). |
