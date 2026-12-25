@@ -32,6 +32,20 @@ Checking requires understanding.
 
 A tutorial teaches the concepts a student needs to steer the AI and to understand what it produces. Students may no longer code, but they still must understand and explain.
 
+## Build, then explain
+
+We teach two skills. The first is building: telling an AI what you want and checking what it hands back. The second is explaining: saying, in your own words, what the thing you built shows and what it means. AI does the building. Only the student can do the explaining, because explaining requires the information to be in her head. It is not enough to have the AI answer.
+
+> *Students build with AI. Students explain for themselves.*
+
+The second skill is the one that matters after graduation. Nobody is paid for making a graphic. People are paid for explaining the graphic to a boss, a colleague or a client, and for answering the question that follows. A student who can build anything and explain nothing is not useful.
+
+Explaining takes practice, and practice means many repetitions of easy things, the way a language learner says simple sentences hundreds of times before attempting an argument. So tutorials ask students to speak, often. The typical prompt is "Describe what this table shows" or "Explain what this graphic shows", recorded in the browser right after the student has made the table or graphic. The answer is on the screen. Nearly every student can give it. Over a semester a student records dozens of such answers, and talking about data stops being frightening.
+
+The question is easy. The model answer is what teaches. Our answer follows one small shape every time: what the table or graphic shows, the pattern in it, and what that means. The student records, then reads ours, notices what she skipped, and includes it next time. That is feedback without a grade.
+
+Voice questions also make it harder to have an AI complete a tutorial for you. That is a side effect. We never mention it to students. The tutorials are presented as what they are: practice at building with AI and at talking about what you built.
+
 ## The shallowest possible learning curve
 
 Imagine the *shallowest* possible learning curve. Almost every student should be able to complete almost every exercise. There are no hard questions. In fact, there really aren't any *questions* at all. Instead, there are *instructions*: do one thing, then the next, and then the next.
