@@ -28,6 +28,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`illowsky.statistics`](#illowskystatistics) | [*Introductory Statistics*](https://openstax.org/details/books/introductory-statistics-2e) (2nd edition) by Barbara Illowsky and Susan Dean | 13, one per chapter |
 | [`johnson.bayesrules`](#johnsonbayesrules) | [*Bayes Rules! An Introduction to Applied Bayesian Modeling*](https://www.bayesrulesbook.com/) (1st edition) by Alicia A. Johnson, Miles Q. Ott, and Mine Dogucu | 19, one per chapter |
 | [`hyndman.forecasting`](#hyndmanforecasting) | [*Forecasting: Principles and Practice*](https://otexts.com/fpp3/) (3rd edition) by Rob J Hyndman and George Athanasopoulos | 13, one per chapter |
+| [`blitzstein.probability`](#blitzsteinprobability) | [*Introduction to Probability*](https://probabilitybook.net) (2nd edition) by Joseph K. Blitzstein and Jessica Hwang | 13, one per chapter |
 
 ### openintro.modern
 
@@ -563,17 +564,40 @@ The book is not openly licensed, so its tutorials restate each chapter in their 
 | 12 | [Advanced Forecasting Methods](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/advanced-forecasting) | [Chapter 12: Advanced Forecasting Methods](https://otexts.com/fpp3/advanced.html) |
 | 13 | [Some Practical Forecasting Issues](https://github.com/learnr2-tutorials/hyndman.forecasting/tree/main/inst/tutorials/practical-issues) | [Chapter 13: Some Practical Forecasting Issues](https://otexts.com/fpp3/practical.html) |
 
+### blitzstein.probability
+
+[Repository](https://github.com/learnr2-tutorials/blitzstein.probability) · [Website](https://learnr2-tutorials.github.io/blitzstein.probability/) · [Project guide](https://github.com/learnr2-tutorials/blitzstein.probability/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Introduction to Probability*](https://probabilitybook.net) (2nd edition, 2019) by Joseph K. Blitzstein and Jessica Hwang. All rights reserved (Chapman & Hall/CRC, 2019); view-only PDF online. The book has no public source files and no chapter pages, so the table names each chapter without a link.
+
+`blitzstein.probability` takes lead author Joseph K. Blitzstein's surname and `probability` from the title. The book is not openly licensed, so its tutorials restate each chapter in their own words and pair exact analytical formulas in R with reproducible Monte Carlo simulations and graphics rather than copying prose, code, or figures.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Probability and Counting](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/probability-and-counting) | Chapter 1: Probability and Counting |
+| 2 | [Conditional Probability](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/conditional-probability) | Chapter 2: Conditional Probability |
+| 3 | [Random Variables and Their Distributions](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/random-variables) | Chapter 3: Random Variables and Their Distributions |
+| 4 | [Expectation](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/expectation) | Chapter 4: Expectation |
+| 5 | [Continuous Random Variables](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/continuous-variables) | Chapter 5: Continuous Random Variables |
+| 6 | [Moments](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/moments) | Chapter 6: Moments |
+| 7 | [Joint Distributions](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/joint-distributions) | Chapter 7: Joint Distributions |
+| 8 | [Transformations](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/transformations) | Chapter 8: Transformations |
+| 9 | [Conditional Expectation](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/conditional-expectation) | Chapter 9: Conditional Expectation |
+| 10 | [Inequalities and Limit Theorems](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/inequalities-limit-theorems) | Chapter 10: Inequalities and Limit Theorems |
+| 11 | [Markov Chains](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/markov-chains) | Chapter 11: Markov Chains |
+| 12 | [Markov Chain Monte Carlo](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/markov-chain-monte-carlo) | Chapter 12: Markov Chain Monte Carlo |
+| 13 | [Poisson Processes](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/poisson-processes) | Chapter 13: Poisson Processes |
+
 ## Projects in progress
 
 Collections whose repositories exist and whose tutorials are being written, one per chapter, in the book's order. Each package's README lists the tutorials written so far.
 
 | Package | Book | Edition | Authors | License | Source files | Chapters |
 |---|---|---|---|---|---|---|
-| [`blitzstein.probability`](https://github.com/learnr2-tutorials/blitzstein.probability) | [*Introduction to Probability*](https://probabilitybook.net) | [2nd, 2019](https://www.routledge.com/Introduction-to-Probability-Second-Edition/Blitzstein-Hwang/p/book/9781138369917) | Joseph K. Blitzstein and Jessica Hwang | All rights reserved (Chapman & Hall/CRC, 2019); view-only PDF online. | None public. View-only PDF preview. | 13 |
 | [`gelman.regression`](https://github.com/learnr2-tutorials/gelman.regression) | [*Regression and Other Stories*](https://avehtari.github.io/ROS-Examples/) | 1st, 2020 | Andrew Gelman, Jennifer Hill, and Aki Vehtari | [Personal use only](https://avehtari.github.io/ROS-Examples/); no redistribution or derivative works. | None public. Example code and data only: [avehtari/ROS-Examples](https://github.com/avehtari/ROS-Examples) (no license). | 22 |
 | [`hernan.causal`](https://github.com/learnr2-tutorials/hernan.causal) | [*Causal Inference: What If*](https://miguelhernan.org/whatifbook) | Revised August 19, 2026 | Miguel A. Hernán and James M. Robins | All rights reserved (© 2020, 2026 Miguel Hernán and James Robins); [free PDF](https://miguelhernan.org/whatifbook). | None public. Companion data in CRAN **causaldata**. | 23 |
 
-Each package takes its lead author's surname and a distinctive word from its title (`blitzstein.probability`, `gelman.regression`, `hernan.causal`). None of the three books is openly licensed, so their tutorials restate each chapter in their own words and write original R analyses and graphics rather than copying prose, code, or figures; `tools/overlap.py` checks tutorials against extracted chapter text.
+Each package takes its lead author's surname and a distinctive word from its title (`gelman.regression`, `hernan.causal`). Neither book is openly licensed, so their tutorials restate each chapter in their own words and write original R analyses and graphics rather than copying prose, code, or figures; `tools/overlap.py` checks tutorials against extracted chapter text.
 
 ## Forthcoming projects
 
