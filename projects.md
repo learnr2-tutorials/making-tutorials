@@ -29,6 +29,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`johnson.bayesrules`](#johnsonbayesrules) | [*Bayes Rules! An Introduction to Applied Bayesian Modeling*](https://www.bayesrulesbook.com/) (1st edition) by Alicia A. Johnson, Miles Q. Ott, and Mine Dogucu | 19, one per chapter |
 | [`hyndman.forecasting`](#hyndmanforecasting) | [*Forecasting: Principles and Practice*](https://otexts.com/fpp3/) (3rd edition) by Rob J Hyndman and George Athanasopoulos | 13, one per chapter |
 | [`blitzstein.probability`](#blitzsteinprobability) | [*Introduction to Probability*](https://probabilitybook.net) (2nd edition) by Joseph K. Blitzstein and Jessica Hwang | 13, one per chapter |
+| [`gelman.regression`](#gelmanregression) | [*Regression and Other Stories*](https://avehtari.github.io/ROS-Examples/) (1st edition) by Andrew Gelman, Jennifer Hill, and Aki Vehtari | 22, one per chapter |
 
 ### openintro.modern
 
@@ -588,16 +589,48 @@ The book is not openly licensed, so its tutorials restate each chapter in their 
 | 12 | [Markov Chain Monte Carlo](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/markov-chain-monte-carlo) | Chapter 12: Markov Chain Monte Carlo |
 | 13 | [Poisson Processes](https://github.com/learnr2-tutorials/blitzstein.probability/tree/main/inst/tutorials/poisson-processes) | Chapter 13: Poisson Processes |
 
+### gelman.regression
+
+[Repository](https://github.com/learnr2-tutorials/gelman.regression) · [Website](https://learnr2-tutorials.github.io/gelman.regression/) · [Project guide](https://github.com/learnr2-tutorials/gelman.regression/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Regression and Other Stories*](https://avehtari.github.io/ROS-Examples/) (1st edition, 2020) by Andrew Gelman, Jennifer Hill, and Aki Vehtari. Personal use only (Cambridge University Press, 2020); no redistribution or derivative works. The book has no public source files and no chapter pages, so the table names each chapter without a link.
+
+`gelman.regression` takes lead author Andrew Gelman's surname and `regression` from the title. The book is not openly licensed, so its tutorials restate each chapter in their own words and write original R analyses and graphics using CRAN packages (**rstanarm**, **loo**, **MatchIt**, **WeightIt**) and published datasets rather than copying prose, code, or figures; `tools/overlap.py` checks each tutorial against the chapter's text.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Overview](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/overview) | Chapter 1: Overview |
+| 2 | [Data and Measurement](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/data-and-measurement) | Chapter 2: Data and Measurement |
+| 3 | [Some Basic Methods in Mathematics and Probability](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/mathematics-and-probability) | Chapter 3: Some Basic Methods in Mathematics and Probability |
+| 4 | [Statistical Inference](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/statistical-inference) | Chapter 4: Statistical Inference |
+| 5 | [Simulation](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/simulation) | Chapter 5: Simulation |
+| 6 | [Background on Regression Modeling](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/regression-background) | Chapter 6: Background on Regression Modeling |
+| 7 | [Linear Regression with a Single Predictor](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/single-predictor) | Chapter 7: Linear Regression with a Single Predictor |
+| 8 | [Fitting Regression Models](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/fitting-regression) | Chapter 8: Fitting Regression Models |
+| 9 | [Prediction and Bayesian Inference](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/prediction-and-bayesian) | Chapter 9: Prediction and Bayesian Inference |
+| 10 | [Linear Regression with Multiple Predictors](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/multiple-predictors) | Chapter 10: Linear Regression with Multiple Predictors |
+| 11 | [Assumptions, Diagnostics, and Model Evaluation](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/assumptions-and-diagnostics) | Chapter 11: Assumptions, Diagnostics, and Model Evaluation |
+| 12 | [Transformations and Regression](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/transformations) | Chapter 12: Transformations and Regression |
+| 13 | [Logistic Regression](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/logistic-regression) | Chapter 13: Logistic Regression |
+| 14 | [Working with Logistic Regression](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/working-with-logistic) | Chapter 14: Working with Logistic Regression |
+| 15 | [Other Generalized Linear Models](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/other-glms) | Chapter 15: Other Generalized Linear Models |
+| 16 | [Design and Sample Size Decisions](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/design-and-sample-size) | Chapter 16: Design and Sample Size Decisions |
+| 17 | [Poststratification and Missing-Data Imputation](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/poststratification-missing) | Chapter 17: Poststratification and Missing-Data Imputation |
+| 18 | [Causal Inference and Randomized Experiments](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/randomized-experiments) | Chapter 18: Causal Inference and Randomized Experiments |
+| 19 | [Causal Inference Using Regression on the Treatment Variable](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/regression-on-treatment) | Chapter 19: Causal Inference Using Regression on the Treatment Variable |
+| 20 | [Observational Studies with All Confounders Assumed to Be Measured](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/observational-studies) | Chapter 20: Observational Studies with All Confounders Assumed to Be Measured |
+| 21 | [Additional Topics in Causal Inference](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/additional-causal-topics) | Chapter 21: Additional Topics in Causal Inference |
+| 22 | [Advanced Regression and Multilevel Models](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/advanced-regression) | Chapter 22: Advanced Regression and Multilevel Models |
+
 ## Projects in progress
 
 Collections whose repositories exist and whose tutorials are being written, one per chapter, in the book's order. Each package's README lists the tutorials written so far.
 
 | Package | Book | Edition | Authors | License | Source files | Chapters |
 |---|---|---|---|---|---|---|
-| [`gelman.regression`](https://github.com/learnr2-tutorials/gelman.regression) | [*Regression and Other Stories*](https://avehtari.github.io/ROS-Examples/) | 1st, 2020 | Andrew Gelman, Jennifer Hill, and Aki Vehtari | [Personal use only](https://avehtari.github.io/ROS-Examples/); no redistribution or derivative works. | None public. Example code and data only: [avehtari/ROS-Examples](https://github.com/avehtari/ROS-Examples) (no license). | 22 |
 | [`hernan.causal`](https://github.com/learnr2-tutorials/hernan.causal) | [*Causal Inference: What If*](https://miguelhernan.org/whatifbook) | Revised August 19, 2026 | Miguel A. Hernán and James M. Robins | All rights reserved (© 2020, 2026 Miguel Hernán and James Robins); [free PDF](https://miguelhernan.org/whatifbook). | None public. Companion data in CRAN **causaldata**. | 23 |
 
-Each package takes its lead author's surname and a distinctive word from its title (`gelman.regression`, `hernan.causal`). Neither book is openly licensed, so their tutorials restate each chapter in their own words and write original R analyses and graphics rather than copying prose, code, or figures; `tools/overlap.py` checks tutorials against extracted chapter text.
+`hernan.causal` takes its lead author's surname and a distinctive word from its title. The book is not openly licensed, so its tutorials restate each chapter in their own words and write original R analyses and graphics rather than copying prose, code, or figures; `tools/overlap.py` checks tutorials against extracted chapter text.
 
 ## Forthcoming projects
 
