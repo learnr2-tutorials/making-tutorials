@@ -34,15 +34,15 @@ A tutorial teaches the concepts a student needs to steer the AI and to understan
 
 ## Build, then explain
 
-We teach two skills. The first is building: telling an AI what you want and checking what it hands back. The second is explaining: saying, in your own words, what the thing you built shows and what it means. AI does the building. Only the student can do the explaining, because explaining requires the information to be in her head. It is not enough to have the AI answer.
+We teach two skills. The first is building: telling an AI what you want and checking what it hands back. The second is explaining: saying, in your own words, what the thing you built shows, or restating an idea the tutorial just taught. AI does the building. Only the student can do the explaining, because explaining requires the information to be in her head. It is not enough to have the AI answer.
 
 > *Students build with AI. Students explain for themselves.*
 
 The second skill is the one that matters after graduation. Nobody is paid for making a graphic. People are paid for explaining the graphic to a boss, a colleague or a client, and for answering the question that follows. A student who can build anything and explain nothing is not useful.
 
-Explaining takes practice, and practice means many repetitions of easy things, the way a language learner says simple sentences hundreds of times before attempting an argument. So tutorials ask students to speak, often. The typical prompt is "Describe what this table shows" or "Explain what this graphic shows", recorded in the browser right after the student has made the table or graphic. The answer is on the screen. Nearly every student can give it. Over a semester a student records dozens of such answers, and talking about data stops being frightening.
+Explaining takes practice, and practice means many repetitions of easy things, the way a language learner says simple sentences hundreds of times before attempting an argument. So tutorials ask students to speak, often, in three simple ways. Most often, right after creating an image, the student describes the graphic. Next most often, she describes a newly created data frame or summary table. Just saying what it shows in the simplest way is enough. We do not expect students to solve puzzles about why it looks that way or what it reveals. Finally, we ask her to repeat or rephrase something from the last few knowledge drops, right after she was supposed to read them. Nearly every student can answer every one. Over a semester a student records dozens of such answers, and talking about data stops being frightening.
 
-The question is easy. The model answer is what teaches. Our answer follows one small shape every time: what the table or graphic shows, the pattern in it, and what that means. The student records, then reads ours, notices what she skipped, and includes it next time. That is feedback without a grade.
+The question is easy. The model answer is what teaches. The student records, then reads our short answer, notices what she skipped, and includes it next time. That is feedback without a grade.
 
 Voice questions also make it harder to have an AI complete a tutorial for you. That is a side effect. We never mention it to students. The tutorials are presented as what they are: practice at building with AI and at talking about what you built.
 
@@ -73,6 +73,8 @@ Students will not read more than two sentences at a time without a break. Many w
 Almost every exercise ends with a knowledge drop: a bit of information, rarely more than two sentences, given after the student has followed the instructions. Imagine that you are giving the student a private lesson. You ask her to do something. She does it, and shows you the result. What would you say to her next? What do you want to teach her, given that context? That is the knowledge drop.
 
 Good knowledge drops are hard. Make them short.
+
+Voice questions help make sure students read them. Asking a student to restate a point from the last few drops, right after she was supposed to read them, gives her a reason to slow down and take them in.
 
 A knowledge drop is never a road sign, such as "In the next section we will explore the data further." Don't spend the student's time on what you are about to do, or what you have just done. Teach her something real.
 
