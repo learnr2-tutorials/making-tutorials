@@ -562,6 +562,8 @@ When changing or creating subject-area tutorials, use an AI agent iteratively:
 
 The package's tests run `check_tutorial()` and `render_tutorials()` over every tutorial (`learnr2::available_tutorials(package = "<your package>", type = "quarto")$path`), so a tutorial that fails either fails `devtools::check()`.
 
+These checks find broken files. To find steps that no longer work and screenshots that are out of date, an AI completes the tutorial as a student would. [`checking.md`](checking.md) explains how. That is a separate job, done when someone asks for it.
+
 ---
 
 ## 7. From source to tutorial

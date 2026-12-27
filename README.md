@@ -3,14 +3,17 @@
 This repo explains, mostly to AI agents, how to take a source and turn it into a
 learnr2 tutorial. The source is usually a book chapter, but it can also be an
 article, or simply a statistical concept. The repo also holds example tutorials
-made this way. It belongs to the [learnr2-tutorials](https://github.com/learnr2-tutorials)
-organization and is shared publicly so others can read, borrow, and adapt it.
+made this way. It also explains how to check tutorials that already exist, and how
+to turn a package of tutorials into a companion book. It belongs to the
+[learnr2-tutorials](https://github.com/learnr2-tutorials) organization and is shared
+publicly so others can read, borrow, and adapt it.
 
 **This guidance builds on [*Tutorials in the Age of AI*](philosophy.md),** an
 essay that sets out the philosophy: "Students no longer code. They check." Read it
 first. The guide turns it into working rules.
 
-The guidance is plain Markdown and is not tied to any one AI tool. Each project
+The guidance is plain Markdown and is not tied to any one AI tool. What is true of
+only one AI's tools is kept apart, in [`agents/`](agents/README.md). Each project
 keeps its own rules in a `PROJECT-GUIDE.md` (see below), and whatever instruction
 file its agent reads (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`,
 `.github/copilot-instructions.md`, …) only points to that file.
@@ -24,7 +27,7 @@ answer and a short "knowledge drop".
 
 ## What you will be asked to do
 
-Make a tutorial from one of three kinds of source:
+Most often, make a tutorial from one of three kinds of source:
 
 1. **A book chapter.** "Here is a book chapter. Make a tutorial." This is the most
    common request. Current examples:
@@ -42,6 +45,14 @@ Make a tutorial from one of three kinds of source:
    data. Make a tutorial." Expect back-and-forth with the person before writing
    anything, to find a good example and dataset.
 
+Or work with tutorials that already exist:
+
+- **Check them.** "Check all the tutorials in this package." Complete each one as a
+  student would, compare every picture with the real screen, and fix what is wrong.
+  See [`checking.md`](checking.md).
+- **Make or update a companion book.** "Make a book from these tutorials." See
+  [`books.md`](books.md).
+
 ## Start here
 
 1. Read [*Tutorials in the Age of AI*](philosophy.md), the philosophy behind it all.
@@ -49,6 +60,9 @@ Make a tutorial from one of three kinds of source:
 3. Read the [style rules](style.md): prose, facts and links, formatting, code,
    data, figures, and numbers.
 4. Read the project's `PROJECT-GUIDE.md`, at the root of its repo.
+5. To check tutorials, read [`checking.md`](checking.md). For a companion book, read
+   [`books.md`](books.md). Then read the file for your AI in
+   [`agents/`](agents/README.md), if there is one.
 
 ## Example tutorials
 
@@ -86,7 +100,11 @@ README.md      this file
 philosophy.md  Tutorials in the Age of AI: why tutorials look the way they do
 guide.md       the tutorial guide
 style.md       the style rules
+checking.md    how to check tutorials by completing them
+books.md       how to make a companion book from tutorials, and keep it in step
 projects.md    every tutorial package in the organization, and its sources
+agents/        notes for one AI each, such as Claude
+tools/         helper scripts for checking.md and books.md
 ```
 
 ## License
