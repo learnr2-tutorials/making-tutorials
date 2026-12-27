@@ -31,6 +31,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`blitzstein.probability`](#blitzsteinprobability) | [*Introduction to Probability*](https://probabilitybook.net) (2nd edition) by Joseph K. Blitzstein and Jessica Hwang | 13, one per chapter |
 | [`gelman.regression`](#gelmanregression) | [*Regression and Other Stories*](https://avehtari.github.io/ROS-Examples/) (1st edition) by Andrew Gelman, Jennifer Hill, and Aki Vehtari | 22, one per chapter |
 | [`wickham.ggplot2`](#wickhamggplot2) | [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org/) (3rd edition) by Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen | 21, one per chapter |
+| [`hernan.causal`](#hernancausal) | [*Causal Inference: What If*](https://miguelhernan.org/whatifbook) (revised August 19, 2026) by Miguel A. Hernán and James M. Robins | 23, one per chapter |
 
 ### openintro.modern
 
@@ -655,15 +656,43 @@ The package cannot be `ggplot2`, the CRAN package the book teaches, so `wickham.
 | 20 | [Extending ggplot2](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/extending-ggplot2) | [Chapter 20: Extending ggplot2](https://ggplot2-book.org/extensions.html) |
 | 21 | [A Case Study](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/a-case-study) | [Chapter 21: A case study](https://ggplot2-book.org/ext-springs.html) |
 
+### hernan.causal
+
+[Repository](https://github.com/learnr2-tutorials/hernan.causal) · [Website](https://learnr2-tutorials.github.io/hernan.causal/) · [Project guide](https://github.com/learnr2-tutorials/hernan.causal/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Causal Inference: What If*](https://miguelhernan.org/whatifbook) (revised August 19, 2026) by Miguel A. Hernán and James M. Robins. All rights reserved (© 2020, 2026 Miguel Hernán and James Robins; Chapman & Hall/CRC); free PDF online. The book has no public source files and no chapter pages, so the table names each chapter without a link.
+
+`hernan.causal` takes lead author Miguel A. Hernán's surname and `causal` from the title. The book is not openly licensed, so its tutorials restate each chapter in their own words and write original R analyses and graphics using CRAN **causaldata** (`greek_data`, `nhefs`, `nhefs_complete`), **geepack**, **MatchIt**, **WeightIt**, **AER**, **survival**, **boot**, and **marginaleffects** alongside reproducible longitudinal structural simulations rather than copying prose, code, or figures; `tools/overlap.py` checks each tutorial against the chapter's text.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [A Definition of Causal Effect](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/definition-of-causal-effect) | Chapter 1: A Definition of Causal Effect |
+| 2 | [Randomized Experiments](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/randomized-experiments) | Chapter 2: Randomized Experiments |
+| 3 | [Observational Studies](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/observational-studies) | Chapter 3: Observational Studies |
+| 4 | [Effect Modification](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/effect-modification) | Chapter 4: Effect Modification |
+| 5 | [Interaction](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/interaction) | Chapter 5: Interaction |
+| 6 | [Graphical Representation of Causal Effects](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/graphical-representation) | Chapter 6: Graphical Representation of Causal Effects |
+| 7 | [Confounding](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/confounding) | Chapter 7: Confounding |
+| 8 | [Selection Bias](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/selection-bias) | Chapter 8: Selection Bias |
+| 9 | [Measurement Bias and Noncausal Diagrams](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/measurement-bias) | Chapter 9: Measurement Bias and Noncausal Diagrams |
+| 10 | [Random Variability](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/random-variability) | Chapter 10: Random Variability |
+| 11 | [Why Model?](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/why-model) | Chapter 11: Why Model? |
+| 12 | [IP Weighting and Marginal Structural Models](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/ip-weighting-and-msms) | Chapter 12: IP Weighting and Marginal Structural Models |
+| 13 | [Standardization and the Parametric G-Formula](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/standardization-g-formula) | Chapter 13: Standardization and the Parametric G-Formula |
+| 14 | [G-Estimation of Structural Nested Models](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/g-estimation-snms) | Chapter 14: G-Estimation of Structural Nested Models |
+| 15 | [Outcome Regression and Propensity Scores](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/outcome-regression-pscores) | Chapter 15: Outcome Regression and Propensity Scores |
+| 16 | [Instrumental Variable Estimation](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/instrumental-variables) | Chapter 16: Instrumental Variable Estimation |
+| 17 | [Causal Survival Analysis](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/causal-survival-analysis) | Chapter 17: Causal Survival Analysis |
+| 18 | [Variable Selection and High-Dimensional Data](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/variable-selection) | Chapter 18: Variable Selection and High-Dimensional Data |
+| 19 | [Time-Varying Treatments](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/time-varying-treatments) | Chapter 19: Time-Varying Treatments |
+| 20 | [Treatment-Confounder Feedback](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/treatment-confounder) | Chapter 20: Treatment-Confounder Feedback |
+| 21 | [G-Methods for Time-Varying Treatments](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/g-methods-time-varying) | Chapter 21: G-Methods for Time-Varying Treatments |
+| 22 | [Target Trial Emulation](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/target-trial-emulation) | Chapter 22: Target Trial Emulation |
+| 23 | [Causal Mediation](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/causal-mediation) | Chapter 23: Causal Mediation |
+
 ## Projects in progress
 
-Collections whose repositories exist and whose tutorials are being written, one per chapter, in the book's order. Each package's README lists the tutorials written so far.
-
-| Package | Book | Edition | Authors | License | Source files | Chapters |
-|---|---|---|---|---|---|---|
-| [`hernan.causal`](https://github.com/learnr2-tutorials/hernan.causal) | [*Causal Inference: What If*](https://miguelhernan.org/whatifbook) | Revised August 19, 2026 | Miguel A. Hernán and James M. Robins | All rights reserved (© 2020, 2026 Miguel Hernán and James Robins); [free PDF](https://miguelhernan.org/whatifbook). | None public. Companion data in CRAN **causaldata**. | 23 |
-
-`hernan.causal` takes its lead author's surname and a distinctive word from its title. The book is not openly licensed, so its tutorials restate each chapter in their own words and write original R analyses and graphics rather than copying prose, code, or figures; `tools/overlap.py` checks tutorials against extracted chapter text.
+None at present.
 
 ## Forthcoming projects
 
