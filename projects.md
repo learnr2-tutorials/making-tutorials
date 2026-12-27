@@ -32,6 +32,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`gelman.regression`](#gelmanregression) | [*Regression and Other Stories*](https://avehtari.github.io/ROS-Examples/) (1st edition) by Andrew Gelman, Jennifer Hill, and Aki Vehtari | 22, one per chapter |
 | [`wickham.ggplot2`](#wickhamggplot2) | [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org/) (3rd edition) by Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen | 21, one per chapter |
 | [`hernan.causal`](#hernancausal) | [*Causal Inference: What If*](https://miguelhernan.org/whatifbook) (revised August 19, 2026) by Miguel A. Hernán and James M. Robins | 23, one per chapter |
+| [`efron.inference`](#efroninference) | [*Computer Age Statistical Inference: Algorithms, Evidence, and Data Science*](https://hastie.su.domains/CASI/) (1st edition, 2016; Student Edition, 2021) by Bradley Efron and Trevor Hastie | 21, one per chapter |
 
 ### openintro.modern
 
@@ -690,6 +691,38 @@ The package cannot be `ggplot2`, the CRAN package the book teaches, so `wickham.
 | 22 | [Target Trial Emulation](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/target-trial-emulation) | Chapter 22: Target Trial Emulation |
 | 23 | [Causal Mediation](https://github.com/learnr2-tutorials/hernan.causal/tree/main/inst/tutorials/causal-mediation) | Chapter 23: Causal Mediation |
 
+### efron.inference
+
+[Repository](https://github.com/learnr2-tutorials/efron.inference) · [Website](https://learnr2-tutorials.github.io/efron.inference/) · [Project guide](https://github.com/learnr2-tutorials/efron.inference/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Computer Age Statistical Inference: Algorithms, Evidence, and Data Science*](https://hastie.su.domains/CASI/) (1st edition, 2016; Student Edition, 2021) by Bradley Efron and Trevor Hastie. Personal use only (© 2016 Bradley Efron and Trevor Hastie; Cambridge University Press); free PDF online. The book has no public source files and no chapter pages, so the table names each chapter without a link.
+
+`efron.inference` takes lead author Bradley Efron's surname and `inference` from the title. The book is not openly licensed, so its tutorials restate each chapter in their own words and write original R analyses and graphics using CRAN **CASIdata**, Efron's CRAN packages (**bcaboot**, **deconvolveR**, **locfdr**, **lars**), **dslabs**, and nine compact CSVs built from the official CASI data archive and chapter tables rather than copying prose, code, or figures; `tools/overlap.py` checks each tutorial against the chapter's text. Shared CSVs ship once in the first tutorial that uses them, and Tutorial 21 incorporates the book's unnumbered Epilogue alongside Chapter 21.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Algorithms and Inference](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/algorithms-and-inference) | Chapter 1: Algorithms and Inference |
+| 2 | [Frequentist Inference](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/frequentist-inference) | Chapter 2: Frequentist Inference |
+| 3 | [Bayesian Inference](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/bayesian-inference) | Chapter 3: Bayesian Inference |
+| 4 | [Fisherian Inference and Maximum Likelihood Estimation](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/fisherian-inference) | Chapter 4: Fisherian Inference and Maximum Likelihood Estimation |
+| 5 | [Parametric Models and Exponential Families](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/parametric-models) | Chapter 5: Parametric Models and Exponential Families |
+| 6 | [Empirical Bayes](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/empirical-bayes) | Chapter 6: Empirical Bayes |
+| 7 | [James-Stein Estimation and Ridge Regression](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/james-stein-and-ridge) | Chapter 7: James-Stein Estimation and Ridge Regression |
+| 8 | [Generalized Linear Models and Regression Trees](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/glms-and-trees) | Chapter 8: Generalized Linear Models and Regression Trees |
+| 9 | [Survival Analysis and the EM Algorithm](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/survival-analysis-and-em) | Chapter 9: Survival Analysis and the EM Algorithm |
+| 10 | [The Jackknife and the Bootstrap](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/jackknife-and-bootstrap) | Chapter 10: The Jackknife and the Bootstrap |
+| 11 | [Bootstrap Confidence Intervals](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/bootstrap-intervals) | Chapter 11: Bootstrap Confidence Intervals |
+| 12 | [Cross-Validation and Cp Estimates of Prediction Error](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/cross-validation-and-cp) | Chapter 12: Cross-Validation and Cp Estimates of Prediction Error |
+| 13 | [Objective Bayes Inference and Markov Chain Monte Carlo](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/objective-bayes-and-mcmc) | Chapter 13: Objective Bayes Inference and Markov Chain Monte Carlo |
+| 14 | [Statistical Inference and Methodology in the Postwar Era](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/postwar-inference) | Chapter 14: Statistical Inference and Methodology in the Postwar Era |
+| 15 | [Large-Scale Hypothesis Testing and False-Discovery Rates](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/large-scale-testing) | Chapter 15: Large-Scale Hypothesis Testing and False-Discovery Rates |
+| 16 | [Sparse Modeling and the Lasso](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/sparse-modeling-and-lasso) | Chapter 16: Sparse Modeling and the Lasso |
+| 17 | [Random Forests and Boosting](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/random-forests-and-boosting) | Chapter 17: Random Forests and Boosting |
+| 18 | [Neural Networks and Deep Learning](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/neural-networks) | Chapter 18: Neural Networks and Deep Learning |
+| 19 | [Support-Vector Machines and Kernel Methods](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/svms-and-kernels) | Chapter 19: Support-Vector Machines and Kernel Methods |
+| 20 | [Inference After Model Selection](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/post-selection-inference) | Chapter 20: Inference After Model Selection |
+| 21 | [Empirical Bayes Estimation Strategies](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/empirical-bayes-strategies) | Chapter 21: Empirical Bayes Estimation Strategies (and Epilogue) |
+
 ## Projects in progress
 
 None at present.
@@ -707,7 +740,6 @@ A book's package name is chosen with care when its collection is taken up (guide
 | Not chosen | [*The Elements of Statistical Learning*](https://hastie.su.domains/ElemStatLearn) | 2nd, 2009 (12th printing, 2017) | Trevor Hastie, Robert Tibshirani, and Jerome Friedman | [All rights reserved](https://hastie.su.domains/ElemStatLearn/download.html) (Springer); free PDF by the publisher's permission. | None public. The PDF only. |
 | Not chosen | [*Deep Learning*](https://www.deeplearningbook.org) | 1st, 2016 | Ian Goodfellow, Yoshua Bengio, and Aaron Courville | None stated; free to read online. | None public. HTML only. |
 | Not chosen | [*Probabilistic Machine Learning*](https://probml.github.io/pml-book) | Two volumes: *An Introduction*, 2022; *Advanced Topics*, 2023 | Kevin P. Murphy | [CC BY-NC-ND](https://probml.github.io/pml-book) for the draft PDFs; version not stated. | None public. The PDFs only; [probml/pml-book](https://github.com/probml/pml-book) and [probml/pml2-book](https://github.com/probml/pml2-book) hold releases and issues, under an MIT license for the repos. |
-| Not chosen | [*Computer Age Statistical Inference*](https://hastie.su.domains/CASI) | 1st, 2016 (Student Edition, 2021) | Bradley Efron and Trevor Hastie | [Personal use only](https://hastie.su.domains/CASI); free PDF. | None public. The PDF only. |
 
 ### Regression and causal inference
 
