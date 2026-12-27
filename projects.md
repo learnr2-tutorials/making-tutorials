@@ -33,6 +33,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`wickham.ggplot2`](#wickhamggplot2) | [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org/) (3rd edition) by Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen | 21, one per chapter |
 | [`hernan.causal`](#hernancausal) | [*Causal Inference: What If*](https://miguelhernan.org/whatifbook) (revised August 19, 2026) by Miguel A. Hernán and James M. Robins | 23, one per chapter |
 | [`efron.inference`](#efroninference) | [*Computer Age Statistical Inference: Algorithms, Evidence, and Data Science*](https://hastie.su.domains/CASI/) (1st edition, 2016; Student Edition, 2021) by Bradley Efron and Trevor Hastie | 21, one per chapter |
+| [`hastie.esl`](#hastieesl) | [*The Elements of Statistical Learning*](https://hastie.su.domains/ElemStatLearn/) (2nd edition, 12th printing) by Trevor Hastie, Robert Tibshirani, and Jerome Friedman | 18, one per chapter |
 
 ### openintro.modern
 
@@ -723,6 +724,35 @@ The package cannot be `ggplot2`, the CRAN package the book teaches, so `wickham.
 | 20 | [Inference After Model Selection](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/post-selection-inference) | Chapter 20: Inference After Model Selection |
 | 21 | [Empirical Bayes Estimation Strategies](https://github.com/learnr2-tutorials/efron.inference/tree/main/inst/tutorials/empirical-bayes-strategies) | Chapter 21: Empirical Bayes Estimation Strategies (and Epilogue) |
 
+### hastie.esl
+
+[Repository](https://github.com/learnr2-tutorials/hastie.esl) · [Website](https://learnr2-tutorials.github.io/hastie.esl/) · [Project guide](https://github.com/learnr2-tutorials/hastie.esl/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*The Elements of Statistical Learning: Data Mining, Inference, and Prediction*](https://hastie.su.domains/ElemStatLearn/) (2nd edition, 2009; corrected 12th printing, January 2017) by Trevor Hastie, Robert Tibshirani, and Jerome Friedman. [All rights reserved](https://hastie.su.domains/ElemStatLearn/download.html) (Springer Science+Business Media, LLC); free PDF by the publisher's permission. The book has no public source files and no chapter pages, so the table names each chapter without a link.
+
+`hastie.esl` takes lead author Trevor Hastie's surname and the book's well-known initials, matching `james.islr`, `bishop.prml`, and `gelman.bda`. Because the book is not openly licensed, its tutorials restate each chapter in their own words and write original R code and graphics using datasets from the [companion data archive](https://hastie.su.domains/ElemStatLearn/data.html) and CRAN packages (**glmnet**, **MASS**, **splines**, **boot**, **mgcv**, **rpart**, **earth**, **xgboost**, **nnet**, **e1071**, **kernlab**, **class**, **FNN**, **cluster**, **fastICA**, **randomForest**, **igraph**) rather than copying prose, code, or figures; `tools/overlap.py` checks each tutorial against the chapter's text.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/introduction) | Chapter 1: Introduction |
+| 2 | [Overview of Supervised Learning](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/supervised-learning) | Chapter 2: Overview of Supervised Learning |
+| 3 | [Linear Methods for Regression](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/linear-regression) | Chapter 3: Linear Methods for Regression |
+| 4 | [Linear Methods for Classification](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/linear-classification) | Chapter 4: Linear Methods for Classification |
+| 5 | [Basis Expansions and Regularization](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/basis-expansions) | Chapter 5: Basis Expansions and Regularization |
+| 6 | [Kernel Smoothing Methods](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/kernel-smoothing) | Chapter 6: Kernel Smoothing Methods |
+| 7 | [Model Assessment and Selection](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/model-assessment) | Chapter 7: Model Assessment and Selection |
+| 8 | [Model Inference and Averaging](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/model-inference) | Chapter 8: Model Inference and Averaging |
+| 9 | [Additive Models, Trees, and Related Methods](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/additive-models-trees) | Chapter 9: Additive Models, Trees, and Related Methods |
+| 10 | [Boosting and Additive Trees](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/boosting-additive-trees) | Chapter 10: Boosting and Additive Trees |
+| 11 | [Neural Networks](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/neural-networks) | Chapter 11: Neural Networks |
+| 12 | [Support Vector Machines and Flexible Discriminants](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/support-vector-machines) | Chapter 12: Support Vector Machines and Flexible Discriminants |
+| 13 | [Prototype Methods and Nearest-Neighbors](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/nearest-neighbors) | Chapter 13: Prototype Methods and Nearest-Neighbors |
+| 14 | [Unsupervised Learning](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/unsupervised-learning) | Chapter 14: Unsupervised Learning |
+| 15 | [Random Forests](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/random-forests) | Chapter 15: Random Forests |
+| 16 | [Ensemble Learning](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/ensemble-learning) | Chapter 16: Ensemble Learning |
+| 17 | [Undirected Graphical Models](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/graphical-models) | Chapter 17: Undirected Graphical Models |
+| 18 | [High-Dimensional Problems](https://github.com/learnr2-tutorials/hastie.esl/tree/main/inst/tutorials/high-dimensional) | Chapter 18: High-Dimensional Problems |
+
 ## Projects in progress
 
 None at present.
@@ -737,7 +767,6 @@ A book's package name is chosen with care when its collection is taken up (guide
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| Not chosen | [*The Elements of Statistical Learning*](https://hastie.su.domains/ElemStatLearn) | 2nd, 2009 (12th printing, 2017) | Trevor Hastie, Robert Tibshirani, and Jerome Friedman | [All rights reserved](https://hastie.su.domains/ElemStatLearn/download.html) (Springer); free PDF by the publisher's permission. | None public. The PDF only. |
 | Not chosen | [*Deep Learning*](https://www.deeplearningbook.org) | 1st, 2016 | Ian Goodfellow, Yoshua Bengio, and Aaron Courville | None stated; free to read online. | None public. HTML only. |
 | Not chosen | [*Probabilistic Machine Learning*](https://probml.github.io/pml-book) | Two volumes: *An Introduction*, 2022; *Advanced Topics*, 2023 | Kevin P. Murphy | [CC BY-NC-ND](https://probml.github.io/pml-book) for the draft PDFs; version not stated. | None public. The PDFs only; [probml/pml-book](https://github.com/probml/pml-book) and [probml/pml2-book](https://github.com/probml/pml2-book) hold releases and issues, under an MIT license for the repos. |
 
