@@ -37,6 +37,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
 - **Package names** in prose are bold throughout. The first mention in each tutorial is also linked to the package's own documentation site, or its GitHub page when it has no site; CRAN is the fallback (e.g. **[ggplot2](https://ggplot2.tidyverse.org/)**, **[dplyr](https://dplyr.tidyverse.org/)**). Later mentions stay bold, with no repeated link. Package names are never in backticks in prose, and never bold or linked inside code, including strings such as a plot caption.
 - **Dollar signs in prose are escaped**, `\$88,985`, or Quarto reads a pair of them as math.
 - **Titles and headings.** A document's title (a tutorial, an `analysis.qmd`) is in Title Case: `"Sampling"`, not `"sampling"`. Section and subsection headings are in sentence case.
+- **Quotation marks.** Commas and periods go inside a closing quotation mark.
 - **Tool names.**
   - Terminal names are capitalized, including the shell name: `R Terminal` and `bash Terminal`, never "bash terminal".
   - Always name which terminal: *"In the bash Terminal, run `quarto render analysis.qmd`"*, never a bare "the Terminal". The vocabulary, as `vscode.tutorials` teaches it: the **Panel** is the bottom region, **the Terminal** is the Terminal view in the Panel, and each **terminal** is one session, selected by its **tab**.

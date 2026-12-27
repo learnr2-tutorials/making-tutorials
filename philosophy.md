@@ -40,7 +40,7 @@ We teach two skills. The first is building: telling an AI what you want and chec
 
 The second skill is the one that matters after graduation. Nobody is paid for making a graphic. People are paid for explaining the graphic to a boss, a colleague or a client, and for answering the question that follows. A student who can build anything and explain nothing is not useful.
 
-Explaining takes practice, and practice means many repetitions of easy things, the way a language learner says simple sentences hundreds of times before attempting an argument. So tutorials ask students to speak, often, in three simple ways. Most often, right after creating an image, the student describes the graphic. Next most often, she describes a newly created data frame or summary table. Just saying what it shows in the simplest way is enough. We do not expect students to solve puzzles about why it looks that way or what it reveals. Finally, we ask her to repeat or rephrase something from the last few knowledge drops, right after she was supposed to read them. Nearly every student can answer every one. Over a semester a student records dozens of such answers, and talking about data stops being frightening.
+Explaining takes practice, and practice means many repetitions of easy things, the way a language learner says simple sentences hundreds of times before attempting an argument. So each tutorial asks the student to speak about three times, usually in one of three simple ways. Right after creating an image, she describes the graphic. Right after creating a dataset or a table, she describes that. Just saying what it shows in the simplest way is enough. We do not expect students to solve puzzles about why it looks that way or what it reveals. And we ask her a question whose answer is in the last couple of knowledge drops, right after she was supposed to read them. Nearly every student can answer every one. Over a semester a student records dozens of such answers, and talking about data stops being frightening.
 
 The question is easy. The model answer is what teaches. The student records, then reads our short answer, notices what she skipped, and includes it next time. That is feedback without a grade.
 
@@ -74,7 +74,7 @@ Almost every exercise ends with a knowledge drop: a bit of information, rarely m
 
 Good knowledge drops are hard. Make them short.
 
-Voice questions help make sure students read them. Asking a student to restate a point from the last few drops, right after she was supposed to read them, gives her a reason to slow down and take them in.
+Voice questions help make sure students read them. Asking a student about a point from the last couple of drops, right after she was supposed to read them, gives her a reason to slow down and take them in.
 
 A knowledge drop is never a road sign, such as "In the next section we will explore the data further." Don't spend the student's time on what you are about to do, or what you have just done. Teach her something real.
 
