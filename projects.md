@@ -30,6 +30,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`hyndman.forecasting`](#hyndmanforecasting) | [*Forecasting: Principles and Practice*](https://otexts.com/fpp3/) (3rd edition) by Rob J Hyndman and George Athanasopoulos | 13, one per chapter |
 | [`blitzstein.probability`](#blitzsteinprobability) | [*Introduction to Probability*](https://probabilitybook.net) (2nd edition) by Joseph K. Blitzstein and Jessica Hwang | 13, one per chapter |
 | [`gelman.regression`](#gelmanregression) | [*Regression and Other Stories*](https://avehtari.github.io/ROS-Examples/) (1st edition) by Andrew Gelman, Jennifer Hill, and Aki Vehtari | 22, one per chapter |
+| [`wickham.ggplot2`](#wickhamggplot2) | [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org/) (3rd edition) by Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen | 21, one per chapter |
 
 ### openintro.modern
 
@@ -622,6 +623,38 @@ The book is not openly licensed, so its tutorials restate each chapter in their 
 | 21 | [Additional Topics in Causal Inference](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/additional-causal-topics) | Chapter 21: Additional Topics in Causal Inference |
 | 22 | [Advanced Regression and Multilevel Models](https://github.com/learnr2-tutorials/gelman.regression/tree/main/inst/tutorials/advanced-regression) | Chapter 22: Advanced Regression and Multilevel Models |
 
+### wickham.ggplot2
+
+[Repository](https://github.com/learnr2-tutorials/wickham.ggplot2) · [Website](https://learnr2-tutorials.github.io/wickham.ggplot2/) · [Project guide](https://github.com/learnr2-tutorials/wickham.ggplot2/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org/) (3rd edition, in progress online) by Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen, accompanied by [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book). [No license stated](https://github.com/hadley/ggplot2-book/issues/163): free to read online by the publisher's permission.
+
+The package cannot be `ggplot2`, the CRAN package the book teaches, so `wickham.ggplot2` puts lead author Hadley Wickham's surname before `ggplot2`, matching `wickham.r4ds` and `wickham.advanced`. Because the book carries no open license, its tutorials restate each chapter in their own words and write original R code and graphics rather than copying prose, code, or figures; `tools/overlap.py` checks each tutorial against its Quarto source chapter(s).
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/introduction) | [Chapter 1: Introduction](https://ggplot2-book.org/introduction.html) |
+| 2 | [First Steps](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/first-steps) | [Chapter 2: First steps](https://ggplot2-book.org/getting-started.html) |
+| 3 | [Individual Geoms](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/individual-geoms) | [Chapter 3: Individual geoms](https://ggplot2-book.org/individual-geoms.html) |
+| 4 | [Collective Geoms](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/collective-geoms) | [Chapter 4: Collective geoms](https://ggplot2-book.org/collective-geoms.html) |
+| 5 | [Statistical Summaries](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/statistical-summaries) | [Chapter 5: Statistical summaries](https://ggplot2-book.org/statistical-summaries.html) |
+| 6 | [Maps](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/maps) | [Chapter 6: Maps](https://ggplot2-book.org/maps.html) |
+| 7 | [Networks](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/networks) | [Chapter 7: Networks](https://ggplot2-book.org/networks.html) |
+| 8 | [Annotations](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/annotations) | [Chapter 8: Annotations](https://ggplot2-book.org/annotations.html) |
+| 9 | [Arranging Plots](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/arranging-plots) | [Chapter 9: Arranging plots](https://ggplot2-book.org/arranging-plots.html) |
+| 10 | [Position Scales and Axes](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/position-scales-and-axes) | [Chapter 10: Position scales and axes](https://ggplot2-book.org/scales-position.html) |
+| 11 | [Colour Scales and Legends](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/colour-scales-and-legends) | [Chapter 11: Colour scales and legends](https://ggplot2-book.org/scales-colour.html) |
+| 12 | [Other Aesthetics](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/other-aesthetics) | [Chapter 12: Other aesthetics](https://ggplot2-book.org/scales-other.html) |
+| 13 | [Build a Plot Layer by Layer](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/plot-layer-by-layer) | [Chapter 13: Build a plot layer by layer](https://ggplot2-book.org/layers.html) |
+| 14 | [Scales and Guides](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/scales-and-guides) | [Chapter 14: Scales and guides](https://ggplot2-book.org/scales-guides.html) |
+| 15 | [Coordinate Systems](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/coordinate-systems) | [Chapter 15: Coordinate systems](https://ggplot2-book.org/coord.html) |
+| 16 | [Faceting](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/faceting) | [Chapter 16: Faceting](https://ggplot2-book.org/facet.html) |
+| 17 | [Themes](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/themes) | [Chapter 17: Themes](https://ggplot2-book.org/themes.html) |
+| 18 | [Programming with ggplot2](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/programming-with-ggplot2) | [Chapter 18: Programming with ggplot2](https://ggplot2-book.org/programming.html) |
+| 19 | [Internals of ggplot2](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/internals-of-ggplot2) | [Chapter 19: Internals of ggplot2](https://ggplot2-book.org/internals.html) |
+| 20 | [Extending ggplot2](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/extending-ggplot2) | [Chapter 20: Extending ggplot2](https://ggplot2-book.org/extensions.html) |
+| 21 | [A Case Study](https://github.com/learnr2-tutorials/wickham.ggplot2/tree/main/inst/tutorials/a-case-study) | [Chapter 21: A case study](https://ggplot2-book.org/ext-springs.html) |
+
 ## Projects in progress
 
 Collections whose repositories exist and whose tutorials are being written, one per chapter, in the book's order. Each package's README lists the tutorials written so far.
@@ -652,13 +685,6 @@ A book's package name is chosen with care when its collection is taken up (guide
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
 | Not chosen | [*Causal Inference: The Mixtape*](https://mixtape.scunning.com) | 2nd, in progress online (1st, Yale, 2021) | Scott Cunningham | None stated on the site. | None public. Data and code only: [scunning1975/mixtape](https://github.com/scunning1975/mixtape) (MIT). |
-
-### Data science with R
-
-| Name | Book | Edition | Authors | License | Source files |
-|---|---|---|---|---|---|
-| Not chosen | [*ggplot2: Elegant Graphics for Data Analysis*](https://ggplot2-book.org) | 3rd, in progress online | Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen | [None](https://github.com/hadley/ggplot2-book/issues/163): free to read online by the publisher's permission. | Quarto, [hadley/ggplot2-book](https://github.com/hadley/ggplot2-book) |
-
 
 ### Data science with Python
 
