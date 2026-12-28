@@ -2,7 +2,7 @@
 
 This is the guide for **turning a package of tutorials into a Quarto book**, with one chapter per tutorial, and for keeping the two in step. It is written for any AI agent. **The tutorials lead and the book follows.** To go the other way, from a book to tutorials, use the [guide](guide.md) instead.
 
-This works for any tutorial package. Take the specifics from the tutorials themselves and from the two repositories' own guides (`AGENTS.md`, `CLAUDE.md`, `PROJECT-GUIDE.md`). **Where a repository's guide differs from this one, the guide wins.** The first book made this way is [`techne.book`](https://github.com/PPBDS/techne.book), a good model of layout and depth.
+This works for any tutorial package. Take the specifics from the tutorials themselves and from the two repositories' own guides: the tutorial package's `PROJECT-GUIDE.md`, and the book's `AGENTS.md` (section 3). **Where a repository's guide differs from this one, the guide wins.** The first book made this way is [`techne.book`](https://github.com/PPBDS/techne.book), a good model of layout and depth.
 
 ## Who the book is for
 

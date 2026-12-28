@@ -4,7 +4,7 @@ This is the authoring guide for **learnr2 tutorials**: the data science tutorial
 
 ## Contents
 
-1. **Scope and contract** — which tutorials this governs, the override protocol and the project guide (`PROJECT-GUIDE.md`), the assumed skills, the two ways to work.
+1. **Scope and contract** — which tutorials this governs, the override protocol and the project guide (`PROJECT-GUIDE.md`), the assumed skills, the two ways to work, R or Python.
 2. **The model** — what a tutorial is for, and how students work (QMD + render + Live Server; one working chunk; almost never the R Terminal; caching).
 3. **The shape of one exercise** — the canonical question pattern, the `echo = TRUE` answer, the knowledge drop; question types, including voice questions.
 4. **Structure of a whole tutorial** — Introduction / topic / Summary sequences, the sequencing guard, commits, the analysis path.
@@ -23,7 +23,7 @@ This guide is not specific to any one package. It applies to every **learnr2** t
 
 **Assumed skills.** Tutorials assume that students already have the skills below, and nothing more. They do not re-teach them.
 
-- **Working environment.** VS Code with an AI coding agent such as GitHub Copilot, and telling the agent to change files. The **bash Terminal**, for commands such as `ls`, and the **R Terminal**, for running R code and looking at an object by typing its name. Installing an R package.
+- **Working environment.** VS Code with an AI coding agent such as GitHub Copilot, and telling the agent to change files. The **bash Terminal**, for commands such as `ls`, and the **R Terminal**, for running R code and looking at an object by typing its name. Installing an R package, and, for a Python collection, a Python package.
 - **Git and GitHub.** Creating a GitHub repo and connecting to it. Commit and push. `.gitignore`, including why `analysis_files` belongs in it.
 - **Quarto.** QMD files: the YAML header, code chunks, and `#|` chunk options. Rendering with `quarto render`, viewing the HTML with Live Server, and what the `_files` directory is. Publishing a page or a website to GitHub Pages.
 - **The learnr2 evidence workflow.** Loading `library(learnr2)` in the R Terminal. Submitting a file or chunk with `show_file()`. CP/CR: copying and pasting both the command and its response. Taking a screenshot and pasting it into an answer box.
@@ -43,6 +43,32 @@ inst/tutorials/<name>/
   images/            # images included as ![](images/thing.png){width=90%}
 ```
 
+### R or Python
+
+A collection teaches in one language, R or Python. By default it is the source's language, and the project guide names it. Either way, the tutorials are learnr2 documents in an R package, and every rule in this guide and in the style rules applies.
+
+**This guide writes its examples in R.** Where it names something from R, a Python collection uses the Python counterpart below. Using a counterpart is not a departure, so a project guide does not record it.
+
+| This guide says | A Python collection does |
+|---|---|
+| Our answer is a live `{r}` chunk | Our answer is a live `{python}` chunk, with the same `#| label:`, `#| echo: true`, and `#| fig-alt:` lines. The tutorial keeps `engine: knitr` and runs Python through **reticulate**. Widget chunks (`question()`, `student_info()`) stay `{r}`. |
+| The setup chunk loads libraries and data (§6, *Setup chunk*) | The `setup` chunk, in R, sets `out.width` and loads `library(reticulate)`. A second hidden chunk, `{python}` with the label `setup-py`, holds the imports and data that our answer chunks need. |
+| The student adds the libraries in one chunk with `#| message: false` (§4, *Introduction exercises*) | The student adds the imports in one Python chunk. Our answer is that chunk's inner lines, as in R. |
+| `show_file()` in the R Terminal | The same. learnr2 is an R package, so the student still loads `library(learnr2)` and runs `show_file()` in the R Terminal. |
+| A tibble, `glimpse()`, `count()`, `summary()` | A **pandas** `DataFrame`, `.info()`, `.value_counts()`, `.describe()`. The rule behind each is unchanged: output that scrolls is too long (§6, *Answer chunk output*). |
+| The native pipe, one pipe expression | Method chaining, one chain (style rules §4). |
+| `theme_minimal()` and the four labeled slots | The Python plot finish in the style rules §6, with the same four slots. |
+| `read_csv("data/<file>")`, and `read_rds()` for a saved request (§6) | `pd.read_csv("data/<file>")`, and a saved request in a format **pandas** reads, which the project guide names. The paths, the `data/README.txt`, and the rule that a request is made once and saved are unchanged. |
+| Every package a tutorial uses goes in `Suggests` (§8) | `Suggests` holds the R packages, which include **reticulate**. The Python packages, and the Python version, go in the DESCRIPTION `SystemRequirements` field and in the project guide. |
+
+Three things are the same in both languages, and are easy to get wrong:
+
+- **The student's document** is still a QMD, rendered with `quarto render`. With Python chunks only, Quarto runs it with Jupyter, so the student does not need R to render it.
+- **Function names in prose** keep their parentheses, and package names are bold and linked (style rules §3), whatever the language.
+- **Knowledge drops name packages, not functions** (§5). In Python that means **pandas**, **NumPy**, **Matplotlib**, and their alternatives, such as **polars**.
+
+When a rule here has no counterpart above, apply its purpose in Python, and add the counterpart to this table. Record it in the project guide only if it is true of that one collection.
+
 ### The project guide: `PROJECT-GUIDE.md`
 
 Every tutorial collection has a file named `PROJECT-GUIDE.md` at the root of its repo. It is the project's own guide, and there is always one, even when the project departs from nothing. This guide and the style rules say what every collection does. `PROJECT-GUIDE.md` says everything else. With the two, and the sources themselves, an author could rebuild the collection from scratch.
@@ -50,7 +76,7 @@ Every tutorial collection has a file named `PROJECT-GUIDE.md` at the root of its
 It contains:
 
 1. **A link to this repo**, first, stating that this guide and the style rules are the default contract and win wherever the project guide is silent.
-2. **What this guide leaves to the project**: the sources and their licenses (which decide how much text and how many figures a tutorial may copy), the topic model (§7, *Choosing topics*), the reference tutorial to copy, and any default value or cadence the project sets.
+2. **What this guide leaves to the project**: the language, R or Python (*R or Python*, above), the sources and their licenses (which decide how much text and how many figures a tutorial may copy), the topic model (§7, *Choosing topics*), the reference tutorial to copy, and any default value or cadence the project sets.
 3. **Every departure from this guide or the style rules.** Each one is labeled as a departure, cites the rule it departs from, says what the project does instead, and gives the reason. A known gap that is not yet fixed is recorded the same way, labeled as not yet done. When a tutorial breaks a rule and the project guide records no departure, either the tutorial or the project guide is wrong.
 
 Two mechanics:
@@ -602,6 +628,7 @@ Every tutorial starts from a source. Most often it is a book chapter. It can als
 - **Its order.** The chapter's sections become the tutorial's topics, in the same order, merged into two. The one license to reorder within a chapter is to let a topic end on its plot.
 - **Its data.** Every dataset a tutorial uses is one the chapter uses, so the tutorial and the chapter tell the same story. Keep the chapter's places, variables, and years, and state the year in the prompt, since defaults move. When the chapter gives data only as a table or as counts, build a small CSV with the chapter's exact numbers and record that in `data/README.txt`.
 - **Its schedule.** Ask only about concepts this chapter or an earlier one introduces (§4, *Don't quiz concepts the student hasn't reached*). Skills students bring from earlier courses, such as the tidyverse, are fair game even when the book teaches them later.
+- **Its kind of exercise.** When the chapter works a formula by hand, or runs a simulation on made-up numbers, the tutorial may do the same, even though no dataset is involved. If the author thinks an example is worth working through, we want students to try it. We defer to the author's judgment.
 - **Not its outdated code.** Packages change after a book is written. Follow each package's current version: write its current syntax, follow a function's current behavior, use a bug fix the book could not, and never copy a book sentence that names a removed or renamed argument. The project guide records the package versions it requires, in `DESCRIPTION` and in prose, and the book's version where it differs.
 - **Not its exercises.** A book's end-of-chapter exercises are usually open-ended, with no answer to compare against, so they are not ours to assign.
 
@@ -675,7 +702,7 @@ For a book, the topic model is set: by default one tutorial per chapter, its sec
 
 ## 8. The package
 
-A tutorial collection is an R package in its own repo in the [learnr2-tutorials](https://github.com/learnr2-tutorials) organization. The current packages (see [`projects.md`](projects.md)) are the working examples of everything below. Copy their files when starting a new one.
+A tutorial collection is an R package in its own repo, whether it teaches R or Python (§1, *R or Python*), in the [learnr2-tutorials](https://github.com/learnr2-tutorials) organization. The current packages (see [`projects.md`](projects.md)) are the working examples of everything below. Copy their files when starting a new one.
 
 ### Naming the package
 
@@ -712,7 +739,7 @@ _pkgdown.yml           the package website, at https://learnr2-tutorials.github.
 ```
 
 - **Each tutorial is a learnr2 Quarto document**, `inst/tutorials/<slug>/<slug>.qmd`, with `format: live-html`, `engine: knitr`, `learnr2: ordering: <n>`, and `toc-depth: 2` (which keeps the `### Exercise N` headings out of the sidebar) in its YAML header. Read learnr2's [`AGENTS.md`](https://github.com/PPBDS/learnr2/blob/main/AGENTS.md) before writing one: it is the authoring guide for the file format.
-- **The boilerplate.** `## Information` holds `learnr2::student_info()`, and the closing `## Your Answers` holds the minutes question and `learnr2::download_answers_button(filename_prefix = "<slug>")` (§6, *Code chunk conventions*).
+- **The boilerplate.** `## Student Information` holds `learnr2::student_info()`, and the closing `## Your Answers` holds the minutes question and `learnr2::download_answers_button(filename_prefix = "<slug>")` (§6, *Code chunk conventions*).
 - **Never** `library(learnr)`, `library(tutorial.helpers)`, child documents, a `tutorial: id:` field, `{webr}` cells, or exercise code chunks.
 - **Never mention learnr or tutorial.helpers in anything a student reads.** Students know only learnr2.
 - The `_extensions/` directory and other render byproducts (`*.html`, `*_files/`, `.quarto/`) are git-ignored and build-ignored, never committed.
@@ -729,6 +756,8 @@ The README is the collection's homepage, both on GitHub and as the front page of
 ### Suggests
 
 **Every package a tutorial uses goes in `Suggests`**, including data packages, and nothing else goes there. `Imports` holds only learnr2. `Suggests` is the complete list of what the tutorials need, so R CMD check, which installs it, renders every tutorial, and anyone setting up an environment for students knows what to install.
+
+A Python collection lists its Python packages in `SystemRequirements` instead (§1, *R or Python*).
 
 A collection makes no promise about any particular student environment. Whoever runs the tutorials for a course installs the collection with its `Suggests` (`pak::pkg_install("<org>/<pkg>", dependencies = TRUE)`), and a collection is never tested against one course's image.
 

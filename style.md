@@ -1,6 +1,6 @@
 # Style rules
 
-These rules cover the prose, facts, formatting, code, data, figures, and numbers of every tutorial. Read this file along with the [tutorial guide](guide.md), which does not repeat these rules. A project may override a rule here the same way as one in the guide: on the record, in its `PROJECT-GUIDE.md`, with a reason.
+These rules cover the prose, facts, formatting, code, data, figures, and numbers of every tutorial. The code examples are in R. Where a rule has a Python counterpart, it is given beside the rule, and the guide lists the rest (§1, *R or Python*). Read this file along with the [tutorial guide](guide.md), which does not repeat these rules. A project may override a rule here the same way as one in the guide: on the record, in its `PROJECT-GUIDE.md`, with a reason.
 
 ## Contents
 
@@ -40,14 +40,14 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
 - **Quotation marks.** Commas and periods go inside a closing quotation mark.
 - **Tool names.**
   - Terminal names are capitalized, including the shell name: `R Terminal` and `bash Terminal`, never "bash terminal".
-  - Always name which terminal: *"In the bash Terminal, run `quarto render analysis.qmd`"*, never a bare "the Terminal". The vocabulary, as `vscode.tutorials` teaches it: the **Panel** is the bottom region, **the Terminal** is the Terminal view in the Panel, and each **terminal** is one session, selected by its **tab**.
+  - Always name which terminal: *"In the bash Terminal, run `quarto render analysis.qmd`"*, never a bare "the Terminal". The vocabulary, as [`vscode.tutorials`](https://github.com/PPBDS/vscode.tutorials) teaches it: the **Panel** is the bottom region, **the Terminal** is the Terminal view in the Panel, and each **terminal** is one session, selected by its **tab**.
   - VS Code's file sidebar is the **Explorer**, not "File Explorer" (that is the Windows file manager).
   - Write **"Commit and push"**, never "Save and push". Saving is assumed, and you cannot push without committing first.
 
 ## 4. Code
 
-- **The native pipe `|>`** in all displayed code, never the magrittr `%>%`.
-- **One pipe expression over intermediate variables.** Chain operations from source to result in one unbroken pipe rather than assigning partial results to named intermediate variables. Intermediate assignments obscure the data flow, add names that mean nothing outside their three-line scope, and make it harder for a reader to study the whole transformation at once. Break the chain only to create a genuinely reusable object, one used in more than one later expression, or a step expensive enough to cache on its own.
+- **The native pipe `|>`** in all displayed R code, never the magrittr `%>%`. In Python, the counterpart is method chaining: `df.dropna().groupby("species")`, wrapped in parentheses with one method per line when it is long.
+- **One pipe expression over intermediate variables.** Chain operations from source to result in one unbroken pipe, or one unbroken method chain in Python, rather than assigning partial results to named intermediate variables. Intermediate assignments obscure the data flow, add names that mean nothing outside their three-line scope, and make it harder for a reader to study the whole transformation at once. Break the chain only to create a genuinely reusable object, one used in more than one later expression, or a step expensive enough to cache on its own.
 - **Concise and modern.** Readers study our code and compare it with their own, so it should be worth studying.
 - **No cargo-culted helpers.** If you are unsure whether a function or argument is needed, test with and without it and keep the simpler version.
 - **Chunk options are Quarto `#| key: value` lines** inside the chunk (`#| echo: false`, `#| fig-cap: "…"`), never the inline `{r, key = value}` header form or knitr's dotted names (`fig.cap`).
@@ -80,6 +80,8 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
 - **Distribution plots state `n`** when missing values or filters exclude rows. Put it in the subtitle or caption, so readers know whether they are seeing all the data.
 
 **Style.** Use `theme_minimal()` or `theme_classic()`, never a custom theme. A map is the exception: it uses `theme_void()`, because a map has no axes worth keeping. Keep ggplot's default colors unless a palette does real work (a red–blue scale for US political parties, say).
+
+**In Python**, the same rules hold, with **Matplotlib** or **Seaborn** in place of ggplot2. The title is `fig.suptitle()`, the subtitle is `ax.set_title()`, and the caption is `fig.text()`. The counterpart of `theme_minimal()` is to hide the top and right spines (`ax.spines[["top", "right"]].set_visible(False)`) and add a light grid (`ax.grid(True, alpha=0.3)`), with the library's default colors. Tick labels use a formatter, such as `matplotlib.ticker.PercentFormatter`, the way R uses `scales`.
 
 **Alt text.** Every plot, map, image, and screenshot that a tutorial shows carries alt text describing what it shows: `#| fig-alt:` for a chunk, and a `fig-alt` attribute for a Markdown image, `![](images/file.png){fig-alt="…"}`. Not the bracketed text: Quarto shows that as a visible caption. This covers our graphics only: never ask a student to add alt text to a plot they make (guide §6, *Alt text*).
 

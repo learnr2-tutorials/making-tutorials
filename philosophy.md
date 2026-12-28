@@ -70,7 +70,7 @@ Students will not read more than two sentences at a time without a break. Many w
 
 ## Knowledge drops
 
-Almost every exercise ends with a knowledge drop: a bit of information, rarely more than two sentences, given after the student has followed the instructions. Imagine that you are giving the student a private lesson. You ask her to do something. She does it, and shows you the result. What would you say to her next? What do you want to teach her, given that context? That is the knowledge drop.
+Every exercise ends with a knowledge drop: a bit of information, rarely more than two sentences, given after the student has followed the instructions. Imagine that you are giving the student a private lesson. You ask her to do something. She does it, and shows you the result. What would you say to her next? What do you want to teach her, given that context? That is the knowledge drop.
 
 Good knowledge drops are hard. Make them short.
 

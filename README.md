@@ -20,7 +20,7 @@ file its agent reads (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`,
 
 ## What a tutorial is
 
-An interactive learnr2 lesson that ships inside an R package. A student works
+An interactive learnr2 lesson that ships inside an R package. It teaches in R or in Python. A student works
 through it at their own pace. Most steps have the student direct an AI to change a
 QMD file, render it, and paste evidence of what they did. Then the page shows our
 answer and a short "knowledge drop".

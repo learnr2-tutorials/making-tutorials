@@ -1,6 +1,6 @@
 # Projects
 
-Every tutorial package in the [learnr2-tutorials](https://github.com/learnr2-tutorials) organization follows the [guide](guide.md) and the [style rules](style.md). This file lists each package, the source it is built from, and its tutorials in order, then the books chosen for collections not yet started. Use the completed packages as worked examples. Each package's project guide, its `PROJECT-GUIDE.md`, records where the package departs from the guide. When the guide and a tutorial disagree and the project guide records no departure, the guide wins, and the tutorial needs fixing.
+Every tutorial package in the [learnr2-tutorials](https://github.com/learnr2-tutorials) organization follows the [guide](guide.md) and the [style rules](style.md). This file lists each package, the source it is built from, and its tutorials in order, then the books chosen for collections not yet started, and the repositories elsewhere that these guides refer to. Use the completed packages as worked examples. Each package's project guide, its `PROJECT-GUIDE.md`, records where the package departs from the guide. When the guide and a tutorial disagree and the project guide records no departure, the guide wins, and the tutorial needs fixing.
 
 When a package or a tutorial is added, renamed, or removed, update this file. Each tutorial's link goes to its folder, `inst/tutorials/<name>/`. The tutorial number is its `learnr2: ordering:` value.
 
@@ -8,9 +8,9 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 
 | Package | Source | Tutorials |
 |---|---|---|
-| [`openintro.modern`](#openintromodern) | [*Introduction to Modern Statistics*](https://openintrostat.github.io/ims/) by Mine Çetinkaya-Rundel and Johanna Hardin | 27, one per chapter |
+| [`openintro.modern`](#openintromodern) | [*Introduction to Modern Statistics*](https://openintrostat.github.io/ims/) (2nd edition) by Mine Çetinkaya-Rundel and Johanna Hardin | 27, one per chapter |
 | [`walker.census`](#walkercensus) | [*Analyzing US Census Data: Methods, Maps, and Models in R*](https://walker-data.com/census-r/) by Kyle Walker | 12, one per chapter |
-| [`ismay.moderndive`](#ismaymoderndive) | [*Statistical Inference via Data Science: A ModernDive into R and the Tidyverse*](https://moderndive.com/v2/) by Chester Ismay, Albert Y. Kim, and Arturo Valdivia | 11, one per chapter |
+| [`ismay.moderndive`](#ismaymoderndive) | [*Statistical Inference via Data Science: A ModernDive into R and the Tidyverse*](https://moderndive.com/v2/) (2nd edition) by Chester Ismay, Albert Y. Kim, and Arturo Valdivia | 11, one per chapter |
 | [`think.stats`](#thinkstats) | [*Think Stats*](https://allendowney.github.io/ThinkStats/) (3rd edition) by Allen B. Downey | 14, one per chapter |
 | [`wickham.r4ds`](#wickhamr4ds) | [*R for Data Science*](https://r4ds.hadley.nz) (2nd edition) by Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund | 29, one per chapter |
 | [`james.islr`](#jamesislr) | [*An Introduction to Statistical Learning, with Applications in R*](https://www.statlearning.com) (2nd edition) by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani | 13, one per chapter |
@@ -35,12 +35,16 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 | [`efron.inference`](#efroninference) | [*Computer Age Statistical Inference: Algorithms, Evidence, and Data Science*](https://hastie.su.domains/CASI/) (1st edition, 2016; Student Edition, 2021) by Bradley Efron and Trevor Hastie | 21, one per chapter |
 | [`hastie.esl`](#hastieesl) | [*The Elements of Statistical Learning*](https://hastie.su.domains/ElemStatLearn/) (2nd edition, 12th printing) by Trevor Hastie, Robert Tibshirani, and Jerome Friedman | 18, one per chapter |
 | [`vanderplas.handbook`](#vanderplashandbook) | [*Python Data Science Handbook*](https://jakevdp.github.io/PythonDataScienceHandbook/) (2nd edition) by Jake VanderPlas | 56, one per substantive chapter notebook |
+| [`mckinney.pydata`](#mckinneypydata) | [*Python for Data Analysis*](https://wesmckinney.com/book) (3rd edition) by Wes McKinney | 19, one per chapter, section of Chapter 13, or appendix |
+| [`cunningham.mixtape`](#cunninghammixtape) | [*Causal Inference: The Mixtape*](https://mixtape.scunning.com) (2nd edition, in progress online) by Scott Cunningham | 9, one per chapter from Chapter 3 |
+| [`murphy.probabilistic`](#murphyprobabilistic) | [*Probabilistic Machine Learning: An Introduction*](https://probml.github.io/pml-book/book1.html) (2022) by Kevin P. Murphy | 23, one per chapter |
+| [`goodfellow.deeplearning`](#goodfellowdeeplearning) | [*Deep Learning*](https://www.deeplearningbook.org) (1st edition, 2016) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville | 20, one per chapter |
 
 ### openintro.modern
 
 [Repository](https://github.com/learnr2-tutorials/openintro.modern) · [Website](https://learnr2-tutorials.github.io/openintro.modern/) · [Project guide](https://github.com/learnr2-tutorials/openintro.modern/blob/main/PROJECT-GUIDE.md)
 
-**Source:** [*Introduction to Modern Statistics*](https://openintrostat.github.io/ims/) by Mine Çetinkaya-Rundel and Johanna Hardin, a book.
+**Source:** [*Introduction to Modern Statistics*](https://openintrostat.github.io/ims/) (2nd edition) by Mine Çetinkaya-Rundel and Johanna Hardin, a book under [CC BY-SA 3.0](https://github.com/OpenIntroStat/ims/blob/main/LICENSE.md), built from its Quarto source, [OpenIntroStat/ims](https://github.com/OpenIntroStat/ims).
 
 | # | Tutorial | Source chapter |
 |---|---|---|
@@ -76,7 +80,7 @@ When a package or a tutorial is added, renamed, or removed, update this file. Ea
 
 [Repository](https://github.com/learnr2-tutorials/walker.census) · [Website](https://learnr2-tutorials.github.io/walker.census/) · [Project guide](https://github.com/learnr2-tutorials/walker.census/blob/main/PROJECT-GUIDE.md)
 
-**Source:** [*Analyzing US Census Data: Methods, Maps, and Models in R*](https://walker-data.com/census-r/) by Kyle Walker, a book.
+**Source:** [*Analyzing US Census Data: Methods, Maps, and Models in R*](https://walker-data.com/census-r/) by Kyle Walker, a book under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), built from its R Markdown source, [walkerke/census-with-r-book](https://github.com/walkerke/census-with-r-book).
 
 | # | Tutorial | Source chapter |
 |---|---|---|
@@ -821,6 +825,121 @@ The package cannot be `ggplot2`, the CRAN package the book teaches, so `wickham.
 | 55 | [In-Depth: Kernel Density Estimation](https://github.com/learnr2-tutorials/vanderplas.handbook/tree/main/inst/tutorials/kernel-density) | [Chapter 5.13: In-Depth: Kernel Density Estimation](https://jakevdp.github.io/PythonDataScienceHandbook/05.13-kernel-density-estimation.html) |
 | 56 | [Application: A Face Detection Pipeline](https://github.com/learnr2-tutorials/vanderplas.handbook/tree/main/inst/tutorials/face-detection-pipeline) | [Chapter 5.14: Application: A Face Detection Pipeline](https://jakevdp.github.io/PythonDataScienceHandbook/05.14-image-features.html) |
 
+### mckinney.pydata
+
+[Repository](https://github.com/learnr2-tutorials/mckinney.pydata) · [Website](https://learnr2-tutorials.github.io/mckinney.pydata/) · [Project guide](https://github.com/learnr2-tutorials/mckinney.pydata/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Python for Data Analysis*](https://wesmckinney.com/book) (3rd edition, 2022) by Wes McKinney, a book that is all rights reserved and free to read online, with code under MIT in [wesm/pydata-book](https://github.com/wesm/pydata-book) (`3rd-edition` branch).
+
+`mckinney.pydata` takes the author's surname and `pydata` from the name of the book's code repository. The book states no license for its text, so each tutorial restates it in its own words, and `tools/overlap.py` checks for copied runs. Students work in Python inside `work.qmd`. Chapters 1 to 12 and the two appendices each become one tutorial; Chapter 13, the data analysis examples, becomes five, one per section. The data come from the book's repository, with two exceptions: *Data Cleaning and Preparation* uses the FDIC failed-bank list where the book uses a MovieLens file, and *MovieLens 1M Dataset* ships no data, because GroupLens does not allow redistribution. Students download that data from GroupLens, and rendering that tutorial needs network access.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Preliminaries](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/preliminaries) | [Chapter 1: Preliminaries](https://wesmckinney.com/book/preliminaries.html) |
+| 2 | [Python Language Basics, IPython, and Jupyter Notebooks](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/python-basics) | [Chapter 2: Python Language Basics, IPython, and Jupyter Notebooks](https://wesmckinney.com/book/python-basics.html) |
+| 3 | [Built-In Data Structures, Functions, and Files](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/builtin-data-structures) | [Chapter 3: Built-In Data Structures, Functions, and Files](https://wesmckinney.com/book/python-builtin.html) |
+| 4 | [NumPy Basics: Arrays and Vectorized Computation](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/numpy-basics) | [Chapter 4: NumPy Basics: Arrays and Vectorized Computation](https://wesmckinney.com/book/numpy-basics.html) |
+| 5 | [Getting Started with pandas](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/pandas-basics) | [Chapter 5: Getting Started with pandas](https://wesmckinney.com/book/pandas-basics.html) |
+| 6 | [Data Loading, Storage, and File Formats](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/data-loading) | [Chapter 6: Data Loading, Storage, and File Formats](https://wesmckinney.com/book/accessing-data.html) |
+| 7 | [Data Cleaning and Preparation](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/data-cleaning) | [Chapter 7: Data Cleaning and Preparation](https://wesmckinney.com/book/data-cleaning.html) |
+| 8 | [Data Wrangling: Join, Combine, and Reshape](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/data-wrangling) | [Chapter 8: Data Wrangling: Join, Combine, and Reshape](https://wesmckinney.com/book/data-wrangling.html) |
+| 9 | [Plotting and Visualization](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/plotting-and-visualization) | [Chapter 9: Plotting and Visualization](https://wesmckinney.com/book/plotting-and-visualization.html) |
+| 10 | [Data Aggregation and Group Operations](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/data-aggregation) | [Chapter 10: Data Aggregation and Group Operations](https://wesmckinney.com/book/data-aggregation.html) |
+| 11 | [Time Series](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/time-series) | [Chapter 11: Time Series](https://wesmckinney.com/book/time-series.html) |
+| 12 | [Introduction to Modeling Libraries in Python](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/modeling-libraries) | [Chapter 12: Introduction to Modeling Libraries in Python](https://wesmckinney.com/book/modeling.html) |
+| 13 | [Bitly Data from 1.USA.gov](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/bitly-data) | [Section 13.1: Bitly Data from 1.USA.gov](https://wesmckinney.com/book/data-analysis-examples.html) |
+| 14 | [MovieLens 1M Dataset](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/movielens) | [Section 13.2: MovieLens 1M Dataset](https://wesmckinney.com/book/data-analysis-examples.html) |
+| 15 | [US Baby Names 1880–2010](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/baby-names) | [Chapter 13.3: US Baby Names 1880–2010](https://wesmckinney.com/book/data-analysis-examples.html#baby_names) |
+| 16 | [USDA Food Database](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/usda-food) | [Chapter 13.4: USDA Food Database](https://wesmckinney.com/book/data-analysis-examples.html#prep_example) |
+| 17 | [2012 Federal Election Commission Database](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/fec-donations) | [Chapter 13.5: 2012 Federal Election Commission Database](https://wesmckinney.com/book/data-analysis-examples.html#groupby_fec) |
+| 18 | [Advanced NumPy](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/advanced-numpy) | [Appendix A: Advanced NumPy](https://wesmckinney.com/book/advanced-numpy.html) |
+| 19 | [More on the IPython System](https://github.com/learnr2-tutorials/mckinney.pydata/tree/main/inst/tutorials/ipython-system) | [Appendix B: More on the IPython System](https://wesmckinney.com/book/ipython.html) |
+
+### cunningham.mixtape
+
+[Repository](https://github.com/learnr2-tutorials/cunningham.mixtape) · [Website](https://learnr2-tutorials.github.io/cunningham.mixtape/) · [Project guide](https://github.com/learnr2-tutorials/cunningham.mixtape/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Causal Inference: The Mixtape*](https://mixtape.scunning.com) (2nd edition, in progress online; 1st edition, Yale, 2021) by Scott Cunningham, a book with no license stated on its site, with data and code under MIT in [scunning1975/mixtape](https://github.com/scunning1975/mixtape).
+
+`cunningham.mixtape` takes the author's surname and `mixtape` from the title. The book states no license, so each tutorial restates it in its own words, and `tools/overlap.py` checks for copied runs. The tutorials follow the second edition's chapters, and a tutorial's number is its chapter's number: Chapters 1 and 2 have no tutorial. Students work in R.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 3 | [Potential Outcomes and Randomization](https://github.com/learnr2-tutorials/cunningham.mixtape/tree/main/inst/tutorials/potential-outcomes) | [Chapter 3: Potential Outcomes and Randomization](https://mixtape.scunning.com/03-Potential_Outcomes_and_Randomization.html) |
+| 4 | [Directed Acyclic Graphs](https://github.com/learnr2-tutorials/cunningham.mixtape/tree/main/inst/tutorials/directed-acyclic-graphs) | [Chapter 4: Directed Acyclic Graphs](https://mixtape.scunning.com/04-Directed_Acyclical_Graphs.html) |
+| 5 | [Unconfoundedness](https://github.com/learnr2-tutorials/cunningham.mixtape/tree/main/inst/tutorials/unconfoundedness) | [Chapter 5: Unconfoundedness](https://mixtape.scunning.com/05-Causal_Cross_Sectional_Designs.html) |
+| 6 | [Regression Discontinuity](https://github.com/learnr2-tutorials/cunningham.mixtape/tree/main/inst/tutorials/regression-discontinuity) | [Chapter 6: Regression Discontinuity](https://mixtape.scunning.com/06-Regression_Discontinuity.html) |
+| 7 | [Instrumental Variables](https://github.com/learnr2-tutorials/cunningham.mixtape/tree/main/inst/tutorials/instrumental-variables) | [Chapter 7: Instrumental Variables](https://mixtape.scunning.com/07-Instrumental_Variables.html) |
+| 8 | [Causal Panel Designs](https://github.com/learnr2-tutorials/cunningham.mixtape/tree/main/inst/tutorials/panel-data) | [Chapter 8: Causal Panel Designs](https://mixtape.scunning.com/08-Panel_Data.html) |
+| 9 | [Difference-in-Differences Fundamentals](https://github.com/learnr2-tutorials/cunningham.mixtape/tree/main/inst/tutorials/difference-in-differences) | [Chapter 9: Difference-in-Differences Fundamentals](https://mixtape.scunning.com/09-Difference_in_Differences.html) |
+| 10 | [Complex Diff-in-Diff Designs](https://github.com/learnr2-tutorials/cunningham.mixtape/tree/main/inst/tutorials/complex-diff-in-diff) | [Chapter 10: Complex Diff-in-Diff Designs](https://mixtape.scunning.com/10-Complex_Diff_in_Diff.html) |
+| 11 | [Synthetic Control](https://github.com/learnr2-tutorials/cunningham.mixtape/tree/main/inst/tutorials/synthetic-control) | [Chapter 11: Synthetic Control](https://mixtape.scunning.com/11-Synthetic_Control.html) |
+
+### murphy.probabilistic
+
+[Repository](https://github.com/learnr2-tutorials/murphy.probabilistic) · [Website](https://learnr2-tutorials.github.io/murphy.probabilistic/) · [Project guide](https://github.com/learnr2-tutorials/murphy.probabilistic/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Probabilistic Machine Learning: An Introduction*](https://probml.github.io/pml-book/book1.html) (2022) by Kevin P. Murphy, a book whose draft PDF is under [CC BY-NC-ND](https://probml.github.io/pml-book), read from the PDF release pinned in the package, with figure code under MIT in [probml/pyprobml](https://github.com/probml/pyprobml).
+
+`murphy.probabilistic` takes the author's surname and `probabilistic` from the title. It covers the first volume only; the second, *Advanced Topics*, is listed below. The license allows no adaptations, so a tutorial quotes the book unaltered or restates it, and `tools/verbatim.py` checks the quotations. Students work in Python inside `work.qmd`. Each tutorial ships its own data. *Generalized Linear Models* uses a seeded 20,000-row sample of its insurance claims data, *Recommender Systems* uses simulated ratings in place of MovieLens, and only the tutorial for Chapter 14 needs PyTorch.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/introduction) | [Chapter 1: Introduction](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=31) |
+| 2 | [Probability: Univariate Models](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/probability-univariate) | [Chapter 2: Probability: Univariate Models](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=63) |
+| 3 | [Probability: Multivariate Models](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/probability-multivariate) | [Chapter 3: Probability: Multivariate Models](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=107) |
+| 4 | [Statistics](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/statistics) | [Chapter 4: Statistics](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=137) |
+| 5 | [Decision Theory](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/decision-theory) | [Chapter 5: Decision Theory](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=197) |
+| 6 | [Information Theory](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/information-theory) | [Chapter 6: Information Theory](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=237) |
+| 7 | [Linear Algebra](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/linear-algebra) | [Chapter 7: Linear Algebra](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=259) |
+| 8 | [Optimization](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/optimization) | [Chapter 8: Optimization](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=305) |
+| 9 | [Linear Discriminant Analysis](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/linear-discriminant) | [Chapter 9: Linear Discriminant Analysis](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=353) |
+| 10 | [Logistic Regression](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/logistic-regression) | [Chapter 10: Logistic Regression](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=369) |
+| 11 | [Linear Regression](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/linear-regression) | [Chapter 11: Linear Regression](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=401) |
+| 12 | [Generalized Linear Models](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/glms) | [Chapter 12: Generalized Linear Models](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=445) |
+| 13 | [Neural Networks for Tabular Data](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/neural-nets-tabular) | [Chapter 13: Neural Networks for Tabular Data](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=455) |
+| 14 | [Neural Networks for Images](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/neural-nets-images) | [Chapter 14: Neural Networks for Images](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=497) |
+| 15 | [Neural Networks for Sequences](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/neural-nets-sequences) | [Chapter 15: Neural Networks for Sequences](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=533) |
+| 16 | [Exemplar-based Methods](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/exemplar-methods) | [Chapter 16: Exemplar-based Methods](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=577) |
+| 17 | [Kernel Methods](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/kernel-methods) | [Chapter 17: Kernel Methods](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=597) |
+| 18 | [Trees, Forests, Bagging, and Boosting](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/trees-forests-boosting) | [Chapter 18: Trees, Forests, Bagging, and Boosting](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=633) |
+| 19 | [Learning with Fewer Labeled Examples](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/fewer-labels) | [Chapter 19: Learning with Fewer Labeled Examples](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=657) |
+| 20 | [Dimensionality Reduction](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/dimensionality-reduction) | [Chapter 20: Dimensionality Reduction](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=687) |
+| 21 | [Clustering](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/clustering) | [Chapter 21: Clustering](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=745) |
+| 22 | [Recommender Systems](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/recommender-systems) | [Chapter 22: Recommender Systems](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=771) |
+| 23 | [Graph Embeddings](https://github.com/learnr2-tutorials/murphy.probabilistic/tree/main/inst/tutorials/graph-embeddings) | [Chapter 23: Graph Embeddings](https://github.com/probml/pml-book/releases/download/2025-04-18/book1.pdf#page=783) |
+
+### goodfellow.deeplearning
+
+[Repository](https://github.com/learnr2-tutorials/goodfellow.deeplearning) · [Website](https://learnr2-tutorials.github.io/goodfellow.deeplearning/) · [Project guide](https://github.com/learnr2-tutorials/goodfellow.deeplearning/blob/main/PROJECT-GUIDE.md)
+
+**Source:** [*Deep Learning*](https://www.deeplearningbook.org) (1st edition, 2016) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville, a book with no license stated that is free to read online as HTML.
+
+`goodfellow.deeplearning` takes the first author's surname and `deeplearning` from the title. The book states no license, so each tutorial restates it in its own words, and `tools/overlap.py` checks for copied runs. The book has no code and no data, so each tutorial builds its own small experiments in Python inside `work.qmd`, mostly on Scikit-Learn's built-in datasets and on simulated data, with NumPy and, in some tutorials, the CPU build of PyTorch.
+
+| # | Tutorial | Source chapter |
+|---|---|---|
+| 1 | [Introduction](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/introduction) | [Chapter 1: Introduction](https://www.deeplearningbook.org/contents/intro.html) |
+| 2 | [Linear Algebra](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/linear-algebra) | [Chapter 2: Linear Algebra](https://www.deeplearningbook.org/contents/linear_algebra.html) |
+| 3 | [Probability and Information Theory](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/probability-information) | [Chapter 3: Probability and Information Theory](https://www.deeplearningbook.org/contents/prob.html) |
+| 4 | [Numerical Computation](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/numerical-computation) | [Chapter 4: Numerical Computation](https://www.deeplearningbook.org/contents/numerical.html) |
+| 5 | [Machine Learning Basics](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/machine-learning-basics) | [Chapter 5: Machine Learning Basics](https://www.deeplearningbook.org/contents/ml.html) |
+| 6 | [Deep Feedforward Networks](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/feedforward-networks) | [Chapter 6: Deep Feedforward Networks](https://www.deeplearningbook.org/contents/mlp.html) |
+| 7 | [Regularization for Deep Learning](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/regularization) | [Chapter 7: Regularization for Deep Learning](https://www.deeplearningbook.org/contents/regularization.html) |
+| 8 | [Optimization for Training Deep Models](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/optimization) | [Chapter 8: Optimization for Training Deep Models](https://www.deeplearningbook.org/contents/optimization.html) |
+| 9 | [Convolutional Networks](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/convolutional-networks) | [Chapter 9: Convolutional Networks](https://www.deeplearningbook.org/contents/convnets.html) |
+| 10 | [Sequence Modeling: Recurrent and Recursive Nets](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/recurrent-networks) | [Chapter 10: Sequence Modeling: Recurrent and Recursive Nets](https://www.deeplearningbook.org/contents/rnn.html) |
+| 11 | [Practical Methodology](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/practical-methodology) | [Chapter 11: Practical Methodology](https://www.deeplearningbook.org/contents/guidelines.html) |
+| 12 | [Applications](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/applications) | [Chapter 12: Applications](https://www.deeplearningbook.org/contents/applications.html) |
+| 13 | [Linear Factor Models](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/linear-factor-models) | [Chapter 13: Linear Factor Models](https://www.deeplearningbook.org/contents/linear_factors.html) |
+| 14 | [Autoencoders](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/autoencoders) | [Chapter 14: Autoencoders](https://www.deeplearningbook.org/contents/autoencoders.html) |
+| 15 | [Representation Learning](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/representation-learning) | [Chapter 15: Representation Learning](https://www.deeplearningbook.org/contents/representation.html) |
+| 16 | [Structured Probabilistic Models for Deep Learning](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/structured-models) | [Chapter 16: Structured Probabilistic Models for Deep Learning](https://www.deeplearningbook.org/contents/graphical_models.html) |
+| 17 | [Monte Carlo Methods](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/monte-carlo) | [Chapter 17: Monte Carlo Methods](https://www.deeplearningbook.org/contents/monte_carlo.html) |
+| 18 | [Confronting the Partition Function](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/partition-function) | [Chapter 18: Confronting the Partition Function](https://www.deeplearningbook.org/contents/partition.html) |
+| 19 | [Approximate Inference](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/approximate-inference) | [Chapter 19: Approximate Inference](https://www.deeplearningbook.org/contents/inference.html) |
+| 20 | [Deep Generative Models](https://github.com/learnr2-tutorials/goodfellow.deeplearning/tree/main/inst/tutorials/deep-generative-models) | [Chapter 20: Deep Generative Models](https://www.deeplearningbook.org/contents/generative_models.html) |
+
 ## Projects in progress
 
 None at present.
@@ -835,17 +954,16 @@ A book's package name is chosen with care when its collection is taken up (guide
 
 | Name | Book | Edition | Authors | License | Source files |
 |---|---|---|---|---|---|
-| Not chosen | [*Deep Learning*](https://www.deeplearningbook.org) | 1st, 2016 | Ian Goodfellow, Yoshua Bengio, and Aaron Courville | None stated; free to read online. | None public. HTML only. |
-| Not chosen | [*Probabilistic Machine Learning*](https://probml.github.io/pml-book) | Two volumes: *An Introduction*, 2022; *Advanced Topics*, 2023 | Kevin P. Murphy | [CC BY-NC-ND](https://probml.github.io/pml-book) for the draft PDFs; version not stated. | None public. The PDFs only; [probml/pml-book](https://github.com/probml/pml-book) and [probml/pml2-book](https://github.com/probml/pml2-book) hold releases and issues, under an MIT license for the repos. |
+| Not chosen | [*Probabilistic Machine Learning: Advanced Topics*](https://probml.github.io/pml-book/book2.html) | 2023 | Kevin P. Murphy | [CC BY-NC-ND](https://probml.github.io/pml-book) for the draft PDF; version not stated. | None public. The PDF only; [probml/pml2-book](https://github.com/probml/pml2-book) holds releases and issues, under an MIT license for the repo. The first volume is [`murphy.probabilistic`](#murphyprobabilistic). |
 
-### Regression and causal inference
+## Related repositories
 
-| Name | Book | Edition | Authors | License | Source files |
-|---|---|---|---|---|---|
-| Not chosen | [*Causal Inference: The Mixtape*](https://mixtape.scunning.com) | 2nd, in progress online (1st, Yale, 2021) | Scott Cunningham | None stated on the site. | None public. Data and code only: [scunning1975/mixtape](https://github.com/scunning1975/mixtape) (MIT). |
+These are in the [PPBDS](https://github.com/PPBDS) organization, not this one. The guides in this repo refer to them.
 
-### Data science with Python
-
-| Name | Book | Edition | Authors | License | Source files |
-|---|---|---|---|---|---|
-| Not chosen | [*Python for Data Analysis*](https://wesmckinney.com/book) | 3rd, 2022 | Wes McKinney | [All rights reserved](https://wesmckinney.com/book/); free to read online. Code MIT. | None public. Code notebooks only: [wesm/pydata-book](https://github.com/wesm/pydata-book), `3rd-edition` branch. |
+| Repository | What it is |
+|---|---|
+| [`learnr2`](https://github.com/PPBDS/learnr2) | The R package that every tutorial is built with. Its `AGENTS.md` is the authoring guide for the file format. |
+| [`techne.tutorials`](https://github.com/PPBDS/techne.tutorials) | Tutorials on VS Code, Codespaces, the terminal, Git, GitHub, Quarto, and AI coding tools. |
+| [`vscode.tutorials`](https://github.com/PPBDS/vscode.tutorials) | Tutorials on VS Code with GitHub Codespaces. The style rules take their terminal vocabulary from it. |
+| [`techne.book`](https://github.com/PPBDS/techne.book) | The companion book for `techne.tutorials`, and the model for [`books.md`](books.md). |
+| [`codespace-starter`](https://github.com/PPBDS/codespace-starter) | The template for a student's Codespace, used when checking tutorials ([`checking.md`](checking.md)). |

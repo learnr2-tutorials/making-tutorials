@@ -4,7 +4,7 @@ The guides in this repo are for any AI. Each file here is for one AI only, and h
 
 | AI | File |
 |---|---|
-| Claude | [`claude.md`](claude.md) |
+| Claude | [`claude-notes.md`](claude-notes.md) |
 
 To add one, copy the headings from an existing file and write down only what you found by doing a run. Before adding a line, ask whether another AI would meet the same thing. If it would, the line belongs in [`checking.md`](../checking.md) or [`books.md`](../books.md) instead.
 

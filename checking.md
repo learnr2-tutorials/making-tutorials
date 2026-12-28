@@ -1,6 +1,6 @@
 # Checking tutorials
 
-This is the guide for **checking tutorials that already exist**: one tutorial or a whole package. It is written for any AI agent. Read it with the [guide](guide.md) and the [style rules](style.md), which say what a tutorial should be, and the package's `PROJECT-GUIDE.md` or `AGENTS.md`, which says where that package differs. If [`agents/`](agents/) has a file for the AI you are, read that too. It covers what is particular to your tools.
+This is the guide for **checking tutorials that already exist**: one tutorial or a whole package. It is written for any AI agent. Read it with the [guide](guide.md) and the [style rules](style.md), which say what a tutorial should be, and the package's own guide, which says where that package differs. In this organization that is its `PROJECT-GUIDE.md`. A package elsewhere may keep it in `AGENTS.md`. If [`agents/`](agents/) has a file for the AI you are, read that too. It covers what is particular to your tools.
 
 Checking always means all of this, for every tutorial, in one run:
 
@@ -40,7 +40,7 @@ An AI can follow this guide only if it can:
 
 Without the browser, you can still run the commands and check the output, numbers, and links. Say in the report that the pictures and the page itself were not checked.
 
-**The environment.** Use a new Codespace for the run, so that nothing left over from earlier work hides a problem. If the package's guide names a starter repo, start from that. The `techne.tutorials` package uses [`PPBDS/codespace-starter`](https://github.com/PPBDS/codespace-starter). Work on the person's own computer only if they ask for it.
+**The environment.** Use a new Codespace for the run, so that nothing left over from earlier work hides a problem. If the package's guide names a starter repo, start from that. The [`techne.tutorials`](https://github.com/PPBDS/techne.tutorials) package uses [`PPBDS/codespace-starter`](https://github.com/PPBDS/codespace-starter). Work on the person's own computer only if they ask for it.
 
 ## 2. Ground rules
 
