@@ -428,7 +428,7 @@ Prose, formatting, and tool names follow the [style rules](style.md) §1–§3. 
 
 ### Code chunk conventions
 
-- **Every chunk has a `#| label:` on its own line inside the chunk**, never the inline `{r label}` form. The question chunk is `section-name-N` and our answer chunk `section-name-N-answer` (`billboard-3`, `billboard-3-answer`). A question's label is the key its saved answer is stored under, so renaming one resets that question for every student.
+- **Every chunk has a `#| label:` on its own line inside the chunk**, never the inline `{r label}` form. The question chunk is `section-name-N` and our answer chunk `section-name-N-answer` (`billboard-3`, `billboard-3-answer`). When an exercise is added, removed or moved, or a section renamed, renumber the labels after it to match.
 - **Number exercises and labels by hand.** learnr2 has no `make_exercise()` or `check_current_tutorial()`. `learnr2::check_tutorial()` reports a missing, inline, or duplicated label, but renumbers nothing.
 - **`#| echo: false` on every widget chunk** — `student_info()`, `question()`, `download_answers_button()`, `tutorial_options()` — so the student sees the widget, not the call. Our answer chunk is `#| echo: true`.
 - There is no global `echo` setting: each chunk says what it is. The routine `#| echo: true` chunk is our answer shown after the question (see §3 and *Submission evidence*).
@@ -773,7 +773,7 @@ A collection makes no promise about any particular student environment. Whoever 
 
 ### Renaming a tutorial
 
-A tutorial's place in the list is its `ordering:`, so reordering never renames anything. Renaming a directory fans out to: the `.qmd` file name and `filename_prefix`; the work repo's name, which is the directory name (the repo-name line, the data-directory prompt, and the example URLs); every download URL, which names the tutorial's `data/` directory; every `run_tutorial()` call; README.Rmd and README.md; `R/<pkg>-package.R`; and the project guide. Never rename a question chunk's label in a released tutorial: it is the key a student's saved answer is stored under.
+A tutorial's place in the list is its `ordering:`, so reordering never renames anything. Renaming a directory fans out to: the `.qmd` file name and `filename_prefix`; the work repo's name, which is the directory name (the repo-name line, the data-directory prompt, and the example URLs); every download URL, which names the tutorial's `data/` directory; every `run_tutorial()` call; README.Rmd and README.md; `R/<pkg>-package.R`; and the project guide.
 
 ### Tests and CI
 

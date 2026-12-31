@@ -167,9 +167,8 @@ Check each file: the right tutorial, `answered` equal to `of_questions`, picture
 ## 9. Publish
 
 1. Run `learnr2::check_tutorials("<package>")`. Check that every image a `.qmd` uses exists, and that every file in each `images/` folder is used.
-2. Never rename a question's label. It is the key a student's saved answer is stored under.
-3. Open one pull request for the whole run, on a new branch from the latest `main`. Include a `NEWS.md` entry.
-4. In the pull request, list each change with its reason, show the old and new pictures, and say what was not checked.
+2. Open one pull request for the whole run, on a new branch from the latest `main`. Include a `NEWS.md` entry.
+3. In the pull request, list each change with its reason, show the old and new pictures, and say what was not checked.
 5. Wait for the automatic checks, and fix the failures that this change caused.
 6. Merge only if the person said so at the start. Then confirm that `main` has the changes.
 
