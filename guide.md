@@ -30,7 +30,12 @@ This guide is not specific to any one package. It applies to every **learnr2** t
 
 The contract runs both ways. A tutorial may assume anything on this list and nothing beyond it. When a tutorial needs a skill that is not listed, it teaches that skill explicitly, or scaffolds it in the student's earliest tutorials. It never assumes the skill silently.
 
-**The first tutorial in a collection repeats the most important lessons of Getting Started, on purpose.** [*Getting Started*](https://ppbds.github.io/techne.book/getting-started.html), the opening chapter of the Techne book, covers screenshots, spoken answers, CP/CR, the two terminals, and how answers are saved and downloaded. Do not assume that every student has done it, or that those who have remember it all. So the first tutorial gives short reminders of the lessons students will use most, each at the exercise that first needs it. Orientation in `techne.tutorials` is the model. Later tutorials do not repeat them.
+**The first tutorial in a collection reminds students of everything most important in Getting Started, on purpose.** [*Getting Started*](https://ppbds.github.io/techne.book/getting-started.html) is the opening chapter of the Techne book. Do not assume that every student has done it, or that those who have remember it all. Orientation in `techne.tutorials` is the model.
+
+- **Include:** opening the tutorial in Chrome or Edge, the two terminals, CP/CR, taking a screenshot, recording a spoken answer, how answers are saved, downloading the answer file and sending it in, and stopping or deleting a Codespace.
+- **Leave out:** signing up for GitHub and the student developer pack.
+- **Keep each reminder short**, and put it where students first need it. The browser reminder goes in the Introduction, after the two opening sentences (§4, *Openings*).
+- **Later tutorials do not repeat them.**
 
 **Two ways to work.** Students can do the tutorials in either of two environments, and a tutorial must work in both. **Locally**, they install VS Code, R, Quarto, and Git on their own computer and work there. **In the cloud**, they use a GitHub Codespace: VS Code running in a web browser, on a computer that GitHub provides, so nothing needs to be installed on their own machine. Either way, students see the same editor, the same two terminals, and the same files. So tutorials do not name an environment. The one exception is a sentence in the Introduction of a collection's first three tutorials (§4, *Openings*).
 
@@ -233,7 +238,7 @@ Follow these rules for every voice question:
 - **The model answer is short, plain prose**: one to three sentences after the first `###`, where our answer always goes. For a graphic or table, state plainly what it shows and the main numbers or pattern visible on the screen (and, for a finished plot, the takeaway in its subtitle). For a knowledge-drop question, restate the point from those drops clearly.
 - **Short.** `max_seconds` between 30 and 60. `check_tutorial()` warns when a tutorial's `max_seconds` add up to more than ten minutes, because every tutorial on the same site shares about 5 MB of browser storage.
 - **Voice only.** `allow_text = FALSE`, always. A typed answer invites pasting.
-- **Say nothing about the browser.** Getting Started covers Chrome and Edge, and learnr2 shows a notice in a browser that cannot record. The **learnr2** vignette suggests a sentence about it in the Introduction. Leave it out.
+- **Only a collection's first tutorial tells students to use Chrome or Edge** (§1, *Assumed skills*). The **learnr2** vignette suggests that sentence for every tutorial with a voice question. Leave it out of the later ones.
 - **Never mention cheating**, in the tutorial or in the prompt.
 
 **Yes-answer questions.** When the student writes something that has a model answer, the call is the same. The model answer is simply what we show after Continue. learnr2 never grades a text answer. Under *Students only code, using AI, and explain out loud* (above), never use a written question for definitional or conceptual recall.
@@ -264,7 +269,7 @@ Every tutorial follows this order:
 
 **The Introduction opens with two full sentences**, in one paragraph, that say what the tutorial covers and what students will do. Every tutorial has them, and nothing else goes in that paragraph. A Continue button (`###`) comes between this opening and the first exercise.
 
-**The first three tutorials in a collection add one sentence about where the student is working.** It is its own paragraph, after the two opening sentences and before the Continue button: *"You probably started the tutorial from a [GitHub Codespace](https://github.com/features/codespaces), as set up [here](https://ppbds.github.io/techne.book/getting-started.html)."*
+**The first three tutorials in a collection add one sentence about where the student is working.** It is its own paragraph, after the two opening sentences and before the Continue button: *"You probably started the tutorial from a [GitHub Codespace](https://github.com/features/codespaces), as set up [here](https://ppbds.github.io/techne.book/getting-started.html)."* In the first tutorial, the browser reminder follows it, in the same paragraph: *"Open the tutorial in Chrome or Edge, because some exercises ask you to record a spoken answer."*
 
 **Every other section that has exercises opens with two sentences** that summarize its main points. *"The **bash Terminal** is a text-based interface in which you type commands to tell your Codespace what to do. You send a command, the terminal executes it, and it (usually) gives you something back."*
 
