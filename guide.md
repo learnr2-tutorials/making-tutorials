@@ -376,6 +376,8 @@ Describe the **goal**, not the implementation. Students should tell AI what they
 
 **Don't recommend or praise AI.** AI is wonderful, so wonderful that we hardly need to tell students to use it. They should always be using it, and our exercises more or less force them to. Cut general advice such as *"an AI is often the quickest way to get an answer"* and *"Use AI however you like."* An exercise that gives students a specific task to hand to an AI is fine.
 
+**Don't discuss chunk labels.** Students no longer write the code, so they no longer use labels or worry about them. The AI decides whether a chunk has a label and what it is. Do not explain labels, ask students to add one, or name one in a prompt, and leave them out of the student code that we show. This rule is about students' documents. The chunks in a tutorial's own source file still need labels (§6, *Code chunk conventions*).
+
 - **Do not** list functions for students to include in their AI prompt (e.g., "use `geom_histogram()` and `scale_x_log10()`").
 - **Do not** dictate the pipe steps or function arguments students should pass to AI.
 - **Never paste a block of analysis code for the student to copy.** State the goal — what the code should *produce* — and let AI write it. If a goal is too complex to state cleanly, split it into several smaller questions that build the result step by step ("first read the file and pull out the features; then flatten those into a table; …"). It is fine if the student can't produce it on their own — that is exactly why the question is followed by our good code and its result. (Giving the `library()` lines to load is the one routine exception: that's setup, not analysis.)
@@ -465,7 +467,7 @@ R 4.6.2>
 **The two `show_file()` usages — and how the faked answer differs.** `show_file()` is called one of two ways, and our faked answer differs by which:
 
 - **`show_file("analysis.qmd")`** — no `chunk` argument. `chunk = "auto"` resolves to `"Last"` for any file with code chunks, so this prints only the *inner lines* of the last chunk (its `#|` options and code), with no ` ```{r} ` fence. This is the default evidence. Our answer is the live `echo = TRUE` chunk when the code has a result worth showing. Otherwise it is a transcript: the prompt with the `show_file()` call, those inner lines, and the next prompt. It is **not** a whole-file check: a tutorial whose shown answer is the entire QMD against this call is wrong.
-- **`show_file("analysis.qmd", start = 0)`** — the *entire file*: YAML, prose, and every chunk with its fences. (`chunk = "All"` prints every chunk's inner lines without the prose; a label such as `chunk = "load-packages"` prints one chunk.) No tutorial asks for the whole QMD any more: the Summary collects the committed file's GitHub URL instead. A file with no code chunks — `.gitignore`, a `.yml` — prints whole with no argument. If a whole QMD ever is the answer, put it in a four-backtick ```` ````{verbatim} ```` block, which shows the inner fences without running them.
+- **`show_file("analysis.qmd", start = 0)`** — the *entire file*: YAML, prose, and every chunk with its fences. (`chunk = "All"` prints every chunk's inner lines without the prose. Don't ask for a chunk by its label, because the AI chooses the labels.) No tutorial asks for the whole QMD any more: the Summary collects the committed file's GitHub URL instead. A file with no code chunks — `.gitignore`, a `.yml` — prints whole with no argument. If a whole QMD ever is the answer, put it in a four-backtick ```` ````{verbatim} ```` block, which shows the inner fences without running them.
 
 **Never leave a *literal* own-line ` ```{r} ` or ` ``` ` fence inside an ordinary answer block.** A last-chunk answer has no fence to reproduce (`show_file` returns the inner lines only), so this rarely comes up. An answer that must show fences — a whole file, or a chunk with its header — goes in a four-backtick ```` ````{verbatim} ```` block. The older `<pre><code>` form with `&#96;` entities is retired; `check_tutorial()` flags it.
 
@@ -520,7 +522,7 @@ Prose, formatting, and tool names follow the [style rules](style.md) §1–§3. 
 
 ### Setup chunk
 
-This section is about the tutorial's own source file. **Students never hear about a "setup chunk."** It was a feature of R Markdown, and Quarto has no such thing. A student's document has an ordinary code chunk that loads the packages. Call it that, and give it a label that says what it does, such as `load-packages`, if it needs one. Do not ask students to label a chunk `setup`. An introduction to Quarto may say once, in passing, that older documents use that label.
+This section is about the tutorial's own source file. **Students never hear about a "setup chunk."** It was a feature of R Markdown, and Quarto has no such thing. A student's document has an ordinary code chunk that loads the packages. Call it that.
 
 ```{r}
 #| label: setup
