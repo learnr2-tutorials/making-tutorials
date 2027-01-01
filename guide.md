@@ -431,6 +431,10 @@ Some points confuse many students, even after a tutorial has explained them. Rem
 
 - **Open with Live Server works only from the Explorer.** Students right-click the file in the Source Control view, which looks a lot like the Explorer to them, and it does not work. *"The right-click only works in the Explorer, not in the Source Control view."*
 
+### Problems that students are unlikely to have
+
+**Explain a problem once, and do not warn about one that students are unlikely to have.** Give the fix at the step where the problem happens, and do not repeat it later in the same tutorial. Before you write a warning, check that the problem is real: read the code, or make it happen. A warning about something that almost never happens makes every student read, and worry about, what almost no student needs. *"The reload may stop this tutorial. Restart it the same way you started it"* fails on both counts. The exception is a mistake that many students make, as in the list above.
+
 ### Submission evidence
 
 CP/CR means **Copy/Paste the Command/Response**. Use CP/CR only for terminal or R Terminal submissions where students paste both the command they ran and the response they got. Do not add extra wording like "the command and response" or "the terminal output"; that is already implied by CP/CR. Students already know what CP/CR means (§1, *Assumed skills*), so do **not** explain it; just use the shorthand. Put the `CP/CR.` instruction on its own line at the end of the prompt.
