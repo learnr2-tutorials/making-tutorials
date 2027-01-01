@@ -23,12 +23,13 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
   - hedging filler (*"It might be worth noting that…"*, *"As we mentioned before…"*, *"It is important to recognize that…"*);
   - self-negating tails (*"X is the habit we want to build, not the habit you have to justify"*: keep the positive statement, cut the tail);
   - restatements of what the reader has just seen or done.
-- **Never delegate a step to memory.** A reader may not remember an earlier tutorial. Referring to one is fine (*"the same caching steps as in the previous tutorial"*), but every command or click the reader must perform appears in full where it is needed. *"Cache the data the way you did last time"* is not an instruction. One-time setup that an earlier tutorial taught, such as installing an API key, is the exception: name that tutorial instead of repeating its steps (guide §7, *A tutorial builds on the ones before it*).
+- **Never delegate a step to memory.** A reader may not remember an earlier tutorial, and will not go back to it, so do not refer to one (guide §5, *Mentioning other tutorials*). Every command or click the reader must perform appears in full where it is needed. *"Cache the data the way you did last time"* is not an instruction. One-time setup that an earlier tutorial taught, such as installing an API key, is the exception: name that tutorial instead of repeating its steps (guide §7, *A tutorial builds on the ones before it*).
 
 ## 2. Facts and links
 
 - **Don't make things up.** If you do not know an actual number, leave the fact out rather than guess. Vague assertions (*"research suggests…"*, *"most experts agree…"*) have no place. A fact worth including is specific and verifiable.
 - **Link to high-quality sources:** a package's own documentation, Posit, *R for Data Science*, the original data provider, the paper itself. Never link to ad-supported sites.
+- **Link to a page only once in a tutorial**, at its first mention. Later mentions, in the Summary too, have no link. Students almost never follow the links anyway. The exception is a page an exercise tells the student to open: link it each time, because the student needs to click it there.
 
 ## 3. Formatting
 
