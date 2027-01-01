@@ -23,7 +23,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
   - hedging filler (*"It might be worth noting that…"*, *"As we mentioned before…"*, *"It is important to recognize that…"*);
   - self-negating tails (*"X is the habit we want to build, not the habit you have to justify"*: keep the positive statement, cut the tail);
   - restatements of what the reader has just seen or done.
-- **Never delegate a step to memory.** A reader may not remember an earlier tutorial. Referring to one is fine (*"the same caching steps as in the previous tutorial"*), but every command or click the reader must perform appears in full where it is needed. *"Cache the data the way you did last time"* is not an instruction. One-time setup that an earlier tutorial taught, such as installing an API key, is the exception: name that tutorial instead of repeating its steps (guide §7, *A tutorial builds on the ones before it*).
+- **Never delegate a step to memory.** A reader may not remember an earlier tutorial, and will not go back to it, so do not refer to one (guide §5, *Mentioning an earlier tutorial*). Every command or click the reader must perform appears in full where it is needed. *"Cache the data the way you did last time"* is not an instruction. One-time setup that an earlier tutorial taught, such as installing an API key, is the exception: name that tutorial instead of repeating its steps (guide §7, *A tutorial builds on the ones before it*).
 
 ## 2. Facts and links
 
