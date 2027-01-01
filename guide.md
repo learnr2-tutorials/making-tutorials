@@ -37,7 +37,7 @@ The contract runs both ways. A tutorial may assume anything on this list and not
 - **Keep each reminder short**, and put it where students first need it. The browser reminder goes in the Introduction, after the two opening sentences (§4, *Openings*).
 - **Later tutorials do not repeat them.**
 
-**Two ways to work.** Students can do the tutorials in either of two environments, and a tutorial must work in both. **Locally**, they install VS Code, R, Quarto, and Git on their own computer and work there. **In the cloud**, they use a GitHub Codespace: VS Code running in a web browser, on a computer that GitHub provides, so nothing needs to be installed on their own machine. Either way, students see the same editor, the same two terminals, and the same files. So tutorials do not name an environment. The one exception is a sentence in the Introduction of a collection's first three tutorials (§4, *Openings*).
+**Two ways to work.** Students can do the tutorials in either of two environments, and a tutorial must work in both. **Locally**, they install VS Code, R, Quarto, and Git on their own computer and work there. **In the cloud**, they use a GitHub Codespace: VS Code running in a web browser, on a computer that GitHub provides, so nothing needs to be installed on their own machine. Either way, students see the same editor, the same two terminals, and the same files. So tutorials do not name an environment. There are two exceptions: a sentence in the Introduction of a collection's first three tutorials (§4, *Openings*), and the first tutorial's reminder about stopping or deleting a Codespace, for students who use one.
 
 Almost everything below is **universal** — true of any tutorial regardless of package. What a project guide adds is its source and that source's license, any default a rule leaves to it (such as its reference tutorial), and its departures.
 
@@ -285,7 +285,7 @@ Every tutorial follows this order:
 
 **The first three tutorials in a collection add one sentence about where the student is working.** It is its own paragraph, after the two opening sentences and before the Continue button: *"You probably started the tutorial from a [GitHub Codespace](https://github.com/features/codespaces), as set up [here](https://ppbds.github.io/techne.book/getting-started.html)."* In the first tutorial, the browser reminder follows it, in the same paragraph: *"Open the tutorial in Chrome or Edge, because some exercises ask you to record a spoken answer."*
 
-**Every other section that has exercises opens with two sentences** that summarize its main points. *"The **bash Terminal** is a text-based interface in which you type commands to tell your Codespace what to do. You send a command, the terminal executes it, and it (usually) gives you something back."*
+**Every other section that has exercises opens with two sentences** that summarize its main points. *"The **bash Terminal** is a text-based interface in which you type commands to tell the computer what to do. You send a command, the terminal executes it, and it (usually) gives you something back."*
 
 **Two clicks at most from a section's title to its first exercise.** The student first sees the title and the two-sentence summary. She presses Continue and sees an image, some more information, or both. She presses Continue again and sees the first exercise, or the next section when this one has no exercises. The middle step is optional, but there is usually something worth mentioning. In the file, that is one bare `###` at most, because learnr2 adds the second button itself, before `### Exercise 1`. If the information does not fit in one step, move the rest to the knowledge drop of the exercise where it matters.
 
@@ -427,7 +427,7 @@ CP/CR means **Copy/Paste the Command/Response**. Use CP/CR only for terminal or 
 
 **Showing our answer.** Almost every exercise should be followed — as the *first* thing after the student submits and clicks Continue — by **our answer**, in the §3 form (an unlabeled `echo = TRUE` chunk). The `echo = TRUE` chunk shows code and its result with no prompt, because it stands for what the student's page contains. An answer that comes from a terminal is a transcript, with its prompts (next paragraph).
 
-**An answer from a terminal looks like the terminal.** When the evidence is CP/CR, our answer is a ```` ```{.output} ```` block that shows what students type and see: the prompt with the command, the result, and then the next, empty prompt. Seeing the command and its result in context helps students more than the result alone. In the bash Terminal:
+**An answer from a terminal looks like the terminal.** When students copy a command and its response, our answer (unless it is a live `echo = TRUE` chunk, as above) is a ```` ```{.output} ```` block that shows what students type and see: the prompt with the command, the result, and then the next, empty prompt. Seeing the command and its result in context helps students more than the result alone. In the bash Terminal:
 
 ````
 ```{.output}
