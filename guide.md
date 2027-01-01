@@ -612,6 +612,10 @@ Some tutorials have students request data live, from an API that needs a key, su
 
 **Never ask the student for alt text.** The rule covers the graphics we include, not the ones students make. The plot a student draws in their own document needs none, so no prompt asks for it.
 
+### Text or a screenshot, never both
+
+**Do not show the same thing twice, as text and as a screenshot of that text. Keep the screenshot.** A student who is watching the Terminal recognizes the picture at once, and a second copy is only more to read. Check that the screenshot shows everything the text did and is still current, and put the words that matter in its alt text. Two things are still text, with no screenshot: a command or prompt that students copy, and our answer to a CP/CR question, which students compare with what they pasted.
+
 ### Displaying code verbatim in tutorials
 
 Every fenced block names what it is (learnr2's "Code, commands and output" convention, which `check_tutorial()` enforces): a command to type carries its language (```` ```r ````, ```` ```bash ````, ```` ```yaml ````), text to type that is in no language — a commit message, a `.gitignore` line, a URL — is ```` ```default ````, and anything the student compares against — our answer after Continue, a transcript, an `ls` listing — is ```` ```{.output} ````. Never a bare ```` ``` ```` fence, and never `<pre><code>` with `&#96;` entities (the pre-learnr2 form). When it is not obvious where a command runs, label its block: ```` ```{.bash filename="bash Terminal"} ````.

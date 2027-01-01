@@ -28,6 +28,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
 ## 2. Facts and links
 
 - **Don't make things up.** If you do not know an actual number, leave the fact out rather than guess. Vague assertions (*"research suggests…"*, *"most experts agree…"*) have no place. A fact worth including is specific and verifiable.
+- **Say exactly what a command does, step by step.** Name each thing that it creates, changes, or connects, in order, and check the list against the command's own code or help, and its real output. Not *"`connect-repo` opens your repo,"* but *"`connect-repo` creates (or finds) a repo with the name you give it, creates a folder with the name of that repo, connects that folder to GitHub, and then places your bash Terminal into that folder."* When a command does several things, say so before students run it, and afterward point out each step in the output.
 - **Link to high-quality sources:** a package's own documentation, Posit, *R for Data Science*, the original data provider, the paper itself. Never link to ad-supported sites.
 - **Link to a page only once in a tutorial**, at its first mention. Later mentions, in the Summary too, have no link. Students almost never follow the links anyway. The exception is a page an exercise tells the student to open: link it each time, because the student needs to click it there.
 
