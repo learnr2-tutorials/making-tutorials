@@ -29,6 +29,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
 
 - **Don't make things up.** If you do not know an actual number, leave the fact out rather than guess. Vague assertions (*"research suggests…"*, *"most experts agree…"*) have no place. A fact worth including is specific and verifiable.
 - **Link to high-quality sources:** a package's own documentation, Posit, *R for Data Science*, the original data provider, the paper itself. Never link to ad-supported sites.
+- **Link to a page only once in a tutorial**, at its first mention. Later mentions, in the Summary too, have no link. Students almost never follow the links anyway. The exception is a page an exercise tells the student to open: link it each time, because the student needs to click it there.
 
 ## 3. Formatting
 

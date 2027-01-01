@@ -372,7 +372,9 @@ Most tutorials build a single page in a GitHub repo and publish it to GitHub Pag
 
 Describe the **goal**, not the implementation. Students should tell AI what they want to see — a plot of X by Y, a table of the top 10, the distribution of Z — and let the AI choose the functions. This is how professionals actually work, and it gives students practice evaluating whether the AI's approach is correct.
 
-**Don't narrate the AI.** State each task as a direct instruction — *"Add a chunk to `analysis.qmd` that plots X by Y, then render"* — not *"ask your AI agent to add a chunk that…"*. Say **once**, in the first exercise, that the student may use AI however they like (e.g. *"Use AI however you like."*); after that, every exercise simply states the goal, and the student knows AI is how they get there. Repeating "ask your AI agent to…" on every exercise is noise.
+**Don't narrate the AI.** State each task as a direct instruction — *"Add a chunk to `analysis.qmd` that plots X by Y, then render"* — not *"ask your AI agent to add a chunk that…"*. Every exercise simply states the goal, and the student knows AI is how they get there. Repeating "ask your AI agent to…" on every exercise is noise.
+
+**Don't recommend or praise AI.** AI is wonderful, so wonderful that we hardly need to tell students to use it. They should always be using it, and our exercises more or less force them to. Cut general advice such as *"an AI is often the quickest way to get an answer"* and *"Use AI however you like."* An exercise that gives students a specific task to hand to an AI is fine.
 
 - **Do not** list functions for students to include in their AI prompt (e.g., "use `geom_histogram()` and `scale_x_log10()`").
 - **Do not** dictate the pipe steps or function arguments students should pass to AI.
@@ -686,7 +688,7 @@ Every tutorial starts from a source. Most often it is a book chapter. It can als
 
 **Read the chapter's source, whole, before designing anything.** Most open books are written in R Markdown or Quarto, with the source on GitHub. Work from that file, not the web page, so that every sentence you copy is exact and every figure is the original.
 
-**Link the exact chapter.** The Introduction's first sentence is *"This tutorial covers [Chapter N: Title](url) from [*Book Title*](url) by Author and Author."* (§4, *Companion-text link*). Its second says what students will learn. The Summary repeats that paragraph in the past tense ("covers" becomes "covered"), then points to one or two of the best further readings, ideally a source the chapter cites that an earlier knowledge drop already mentioned.
+**Link the exact chapter.** The Introduction's first sentence is *"This tutorial covers [Chapter N: Title](url) from [*Book Title*](url) by Author and Author."* (§4, *Companion-text link*). Its second says what students will learn. The Summary repeats that paragraph in the past tense ("covers" becomes "covered"), without the links ([style rules](style.md) §2), then points to one or two of the best further readings, ideally a source the chapter cites that an earlier knowledge drop already mentioned.
 
 **A tutorial is an analysis of one or two datasets, not a tour of the chapter.** A tutorial that gives every example in the chapter its own exercise has nothing to discover, and its final page shows whatever came last. Instead:
 
