@@ -135,7 +135,7 @@ Whenever a tutorial describes how to work with AI, it gives these steps, and no 
 
 Getting good at these steps takes lots of practice, but this is the workflow.
 
-**Students look at the result, not at the agent's changes.** We do not review, by hand, the changes an agent makes in files, and most of the time we do not look at its code. So never write *"review its changes"*, *"check the code"*, or *"let the agent edit your files, review its changes, render, and inspect the output"*. When something is wrong with the result, the student tells the agent, which is step 1 again.
+**Students look at the result, not at the agent's changes.** Except in rare circumstances, we do not look at the code an agent writes or at the diffs of its changes. So never write *"review its changes"*, *"check the code"*, *"look at the diff before every commit"*, or *"let the agent edit your files, review its changes, render, and inspect the output"*. A tutorial about Git may explain what a diff is, but it does not tell students to make a habit of reading them. When something is wrong with the result, the student tells the agent, which is step 1 again.
 
 ### Student workflow: render + Live Server
 
