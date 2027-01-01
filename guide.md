@@ -191,6 +191,8 @@ The canonical loop is:
 
 An exercise asks the student to paste **one** thing. If a question says "copy and paste the URLs for: 1. … 2. …", or asks for two screenshots, or for the outputs of two unrelated commands, split it into consecutive exercises. Shorter exercises are better, and two exercises give two occasions for a knowledge drop. The test is how many things the student pastes, not how many steps precede the paste: an Introduction step that creates a file, renders, adds a `.gitignore`, commits, and then submits `show_file(".gitignore")` is one exercise, because the evidence is one paste.
 
+**Split a wordy exercise in two when it has a natural break.** A lot of words in one exercise tires students. Look for a break when an exercise runs past about 250 words, not counting code and output. Good breaks are between making a change and rendering it, between seeing an error and fixing it, and between doing a task and reading about a new idea. Each half must give students something real to do and submit. A voice question about the idea they just read counts (*Voice questions*, below). Keep all the material and images. If the only way to split an exercise is to make up a question, leave it whole.
+
 ### The canonical question shape
 
 Nearly every regular question looks exactly like this:
