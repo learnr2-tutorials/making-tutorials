@@ -241,18 +241,18 @@ Showing our code *and* its result, via `echo = TRUE`, is the **default for every
 
 **Text questions (the default).** `learnr2::question(text, type = "reflection", show_text = FALSE)`: one Submit, then the box locks and our answer appears after Continue, so it cannot be copied back. The prompt lives in the prose above the chunk; `text` carries a plain-text copy (no backticks or Markdown) so the downloaded answers still show what was asked, and `show_text = FALSE` keeps it from printing twice. A **screenshot question** adds `allow_image = TRUE, allow_text = FALSE` (see *Submission evidence*).
 
-**Voice questions.** `learnr2::question(text, type = "reflection", allow_audio = TRUE, allow_text = FALSE, max_seconds = 45)`: the student records a spoken answer in the browser, and our model answer appears after Continue. Voice questions are practice at talking about data and ideas, not tests (philosophy, *Build, then explain*). **Each tutorial has about three.** These are the most common types:
+**Voice questions.** `learnr2::question(text, type = "reflection", allow_audio = TRUE, allow_text = FALSE, max_seconds = 45)`: the student records a spoken answer in the browser, and our model answer appears after Continue. **Their main purpose is to check that a student is actually there**, so they are easy on purpose. They are also practice at talking about data and ideas, and never a test (philosophy, *Build, then explain*). **Each tutorial has about three.** These are the most common types:
 
 1. **Describe the graphic you just made.** *"Describe what this graphic shows."* Almost every topic ends with a graphic, so there is nearly always one to describe. Simply saying what it shows is enough.
 2. **Describe the dataset or table you just made.** *"Describe what this table shows."* Explaining what it shows in the simplest way is enough. Do not ask students to solve puzzles about why it looks that way or what it reveals.
 3. **Answer a question from the last couple of knowledge drops.** *"In your own words, what is a relative path?"* The drops she has just read give the answer, so she only has to restate it. This encourages students to read and understand the knowledge drops instead of clicking past them.
 
-**Tutorials about tools**, such as Git, terminals, or Quarto, have few graphics or tables, so most of their voice questions are the third type. They may also ask the student to describe terminal output, a file, or a web page on her screen: *"Describe what the output of `git status` shows."* Every rule below applies to these questions too.
+**Tutorials about tools**, such as Git, terminals, or Quarto, have few graphics or tables, so most of their voice questions are the third type. Do not ask the student to describe terminal output, a file, or a web page, unless the last question or two explained how to read it. *"Describe what the output of `git status` shows"* is a bad question when nobody has told her what `git status` shows. Instead, explain it in the knowledge drop, *"`git status` compares the files in your folder with what Git has saved, and reports the differences,"* and then ask her to repeat it: *"In your own words, explain what `git status` does."*
 
 Follow these rules for every voice question:
 
 - **A voice question is its own exercise.** The exercise that creates the graphic or prints the table collects its screenshot or `show_file()` evidence and shows our code and output, as usual. The voice question follows as the next exercise (or right after the last of the knowledge drops it asks about), with the prompt in the prose above the chunk, a plain-text copy in `text`, and `show_text = FALSE`, like any text question, followed by `###`, our model answer, `###`, and a knowledge drop.
-- **Straightforward for 90% of students — never a puzzle.** Ask only what is on the screen or what the last couple of knowledge drops just stated. Never ask *"why"* a graphic or table looks the way it does, what hidden pattern it reveals, *"what would happen if"*, or *"what did that command do"*, and never ask about a concept the recent drops did not just explain.
+- **Straightforward for 90% of students — never a puzzle.** The answer is either a graphic or table she just made, or something she read in the last question or two. For a question that is not about a graphic or table, point to the sentence that answers it before you keep it. If there is no such sentence, change the question, or add the sentence to the knowledge drop just before it. Write the knowledge drop and the question together. Never ask *"why"* a graphic or table looks the way it does, what hidden pattern it reveals, *"what would happen if"*, or *"what did that command do"*, and never ask about a concept the recent drops did not just explain.
 - **The model answer is short, plain prose**: one to three sentences after the first `###`, where our answer always goes. For a graphic or table, state plainly what it shows and the main numbers or pattern visible on the screen (and, for a finished plot, the takeaway in its subtitle). For a knowledge-drop question, restate the point from those drops clearly.
 - **Short.** `max_seconds` between 30 and 60. `check_tutorial()` warns when a tutorial's `max_seconds` add up to more than ten minutes, because every tutorial on the same site shares about 5 MB of browser storage.
 - **Voice only.** `allow_text = FALSE`, always. A typed answer invites pasting.
@@ -294,6 +294,8 @@ Every tutorial follows this order:
 **The Summary keeps the promise of the Introduction.** The Introduction says that students will do X. The Summary says that they did X. So the Summary opens with nearly the same two sentences, in the past tense: *"You will run commands in both terminals"* becomes *"You ran commands in both terminals."* Both must be true of what the tutorial teaches now. When you add or remove an exercise, check the description, the Introduction, and the Summary together. Details of what students found or built may follow, in a separate paragraph.
 
 **Two clicks at most from a section's title to its first exercise.** The student first sees the title and the two-sentence summary. She presses Continue and sees an image, some more information, or both. She presses Continue again and sees the first exercise, or the next section when this one has no exercises. The middle step is optional, but there is usually something worth mentioning. In the file, that is one bare `###` at most, because learnr2 adds the second button itself, before `### Exercise 1`. If the information does not fit in one step, move the rest to the knowledge drop of the exercise where it matters.
+
+**One step for each part of a screen.** When a section or an exercise explains several parts of a window or a page, do not list them as bullets above one picture. Give each part its own step: about two sentences, then a picture with that part outlined in red, then Continue. The sentences say where the part is and what the student uses it for, and name the one or two things in it that matter most: *"The **Activity Bar** is the column of icons on the far left. Its two most important icons are **Explorer**, which shows your files, and **Source Control**, which is where you work with Git."* The pictures can be the same screenshot with a different part outlined each time, or each can show just a portion of the screen. Parts that share one explanation, such as three buttons that do the same thing, share a step and are all outlined. This is the one exception to the two-click limit above: there is one bare `###` before each part.
 
 ### Introduction exercises (standard sequence)
 
@@ -397,6 +399,11 @@ Describe the **goal**, not the implementation. Students should tell AI what they
 
 If a drop isn't doing one of these three, cut it. Do **not** reach for a canned infrastructure lesson to fill the slot.
 
+**Every drop teaches something true.** Two faults to look for:
+
+- *It teaches nothing.* Before you keep a drop, say what the student knows after reading it that she did not know before. *"This report is short, and you will read many like it"* has no answer. *"`git status` compares the files in your folder with what Git has saved, and reports the differences. It never changes anything, so it is always safe to run"* has one.
+- *It claims that students will do by hand what they will leave to AI.* They will not read `git status` reports, write commit messages, or type commands every day, because they will ask AI. It is still good to have a student run an underlying command once, to see what it does and to confirm that the last step worked. Say what the command shows, not that she will use it often.
+
 **The third kind is the most common.** Most knowledge drops are simply an observation about the result the student has just displayed — something interesting in the plot or table that she may not have noticed. Very often that observation leads directly into the next question, so the drop doubles as the setup for what comes next.
 
 - Every exercise must have a knowledge drop after submission, and it must be one of the three kinds above. This holds even when the exercise is mostly setup, committing, publishing, or verification — for those, pull a key point from the source or say something about the data, rather than narrating the mechanics. Some voice questions ask about a point from the last couple of drops (§3, *Voice questions*), so state each drop's point clearly enough for a student who just read it to put it in her own words.
@@ -423,11 +430,22 @@ If a drop isn't doing one of these three, cut it. Do **not** reach for a canned 
 
 **Do not say what a tutorial assumes students have already done.** No *"This tutorial assumes that you have completed the previous tutorials."* Instructors are responsible for assigning tutorials in a sensible order, and they almost always do.
 
+### Terms and advanced ideas
+
+**Use no term that the student has not met, and leave an advanced idea to the tutorial about it.** An early tutorial gives students the basic knowledge they need for the next step, and no more. *"The report shows a repo on a branch called `main`, with one untracked file"* uses two terms, *branch* and *untracked*, that a beginner has not met. Do not fix this by explaining them. Cut the sentence, or say the same thing in plain words: *"Git has not saved this file yet."* Branches, untracked files, and history belong in a tutorial about Git. The terms that a tutorial may assume (§1), such as *repo* and *render*, need no explanation.
+
+- Real output may contain such words, because students see them on the screen. Show the output, and explain only the part they need now.
+- Before you cut an explanation, check that a later tutorial covers it. If none does, move it there.
+
 ### Points that often confuse students
 
 Some points confuse many students, even after a tutorial has explained them. Remind students of these more than once, in several tutorials, each time at the step where the mistake happens. Keep the reminder to a sentence or two: what goes wrong, and what to do instead. Add to this list whenever a new one turns up.
 
 - **Open with Live Server works only from the Explorer.** Students right-click the file in the Source Control view, which looks a lot like the Explorer to them, and it does not work. *"The right-click only works in the Explorer, not in the Source Control view."*
+
+### Problems that students are unlikely to have
+
+**Explain a problem once, and do not warn about one that students are unlikely to have.** Give the fix at the step where the problem happens, and do not repeat it later in the same tutorial. Before you write a warning, check that the problem is real: read the code, or make it happen. A warning about something that almost never happens makes every student read, and worry about, what almost no student needs. *"The reload may stop this tutorial. Restart it the same way you started it"* fails on both counts. The exception is a mistake that many students make, as in the list above.
 
 ### Submission evidence
 
@@ -596,7 +614,8 @@ Some tutorials have students request data live, from an API that needs a key, su
 
 - Store in `images/` directory alongside `<name>.qmd`.
 - Include with plain Markdown, `![](images/example.png){width=90% fig-alt="…"}`. There is no chunk to label or hide, and the width attribute keeps the image a sensible size on screens of any width.
-- Crop a screenshot to what its sentence is about: the menu, the panel, or the button in question. It shows no email address, and no account name except the one the tutorials are worked through with.
+- Crop a screenshot to what its sentence is about: the menu, the panel, or the button in question. It shows no email address.
+- **All the pictures in a package show the same GitHub account**, and at the very least all the pictures in one tutorial do. Choose an account whose name looks like a student's, and use it for everything: screenshots, example output, and sentences such as "with your username in place of ...". A picture that shows another account must be retaken, never edited.
 
 ### Alt text
 
@@ -609,6 +628,10 @@ Some tutorials have students request data live, from an API that needs a key, su
 - **A book figure keeps the book's alt text** when the book has one and its license allows the copy. Otherwise, write our own.
 
 **Never ask the student for alt text.** The rule covers the graphics we include, not the ones students make. The plot a student draws in their own document needs none, so no prompt asks for it.
+
+### Text or a screenshot, never both
+
+**Do not show the same thing twice, as text and as a screenshot of that text. Keep the screenshot.** A student who is watching the Terminal recognizes the picture at once, and a second copy is only more to read. Check that the screenshot shows everything the text did and is still current, and put the words that matter in its alt text. Two things are still text, with no screenshot: a command or prompt that students copy, and our answer to a CP/CR question, which students compare with what they pasted.
 
 ### Displaying code verbatim in tutorials
 

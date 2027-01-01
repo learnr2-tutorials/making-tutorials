@@ -16,7 +16,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
 
 ## 1. Prose
 
-- **Short sentences are good sentences.** One idea per sentence. Avoid semicolons almost entirely. Where you would write one, end the sentence and start another. (Semicolons inside code, transcripts, and URLs are not prose.)
+- **Short sentences are good sentences.** One idea per sentence. Do not use a semicolon unless you have a good reason to. Where you would write one, end the sentence and start another: *"AI tools read a file named `AGENTS.md` before they do anything. The file tells whichever AI you use how to work with a student."* Before you finish, search the prose and the question text for semicolons. (Semicolons inside code, transcripts, and URLs are not prose.)
 - **Every sentence teaches.** A sentence stays only if it gives a fact, or tells the reader what to notice, what to do, or why. The test: delete the sentence. If nothing is lost, leave it deleted. Cut in particular:
   - commentary on the artifact itself (*"There is no magic here --- the script says so itself"*) and narration of the reader's experience (*"You will see this shorthand throughout"*);
   - reassurance and rhetorical flourishes;
@@ -28,6 +28,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
 ## 2. Facts and links
 
 - **Don't make things up.** If you do not know an actual number, leave the fact out rather than guess. Vague assertions (*"research suggests…"*, *"most experts agree…"*) have no place. A fact worth including is specific and verifiable.
+- **Say exactly what a command does, step by step.** Name each thing that it creates, changes, or connects, in order, and check the list against the command's own code or help, and its real output. Not *"`connect-repo` opens your repo,"* but *"`connect-repo` creates (or finds) a repo with the name you give it, creates a folder with the name of that repo, connects that folder to GitHub, and then places your bash Terminal into that folder."* When a command does several things, say so before students run it, and afterward point out each step in the output.
 - **Link to high-quality sources:** a package's own documentation, Posit, *R for Data Science*, the original data provider, the paper itself. Never link to ad-supported sites.
 - **Link to a page only once in a tutorial**, at its first mention. Later mentions, in the Summary too, have no link. Students almost never follow the links anyway. The exception is a page an exercise tells the student to open: link it each time, because the student needs to click it there.
 
@@ -43,6 +44,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
   - Terminal names are capitalized, including the shell name: `R Terminal` and `bash Terminal`, never "bash terminal".
   - Always name which terminal: *"In the bash Terminal, run `quarto render analysis.qmd`"*, never a bare "the Terminal". The vocabulary, as [`vscode.tutorials`](https://github.com/PPBDS/vscode.tutorials) teaches it: the **Panel** is the bottom region, **the Terminal** is the Terminal view in the Panel, and each **terminal** is one session, selected by its **tab**.
   - VS Code's file sidebar is the **Explorer**, not "File Explorer" (that is the Windows file manager).
+  - Write the names of repos, folders, and views as VS Code shows them, which is never in all caps: `codespace-starter` and **Terminal**, not `CODESPACE-STARTER` or **TERMINAL**. A picture that shows them in all caps is from an old version, so retake it.
   - Write **"Commit and push"**, never "Save and push". Saving is assumed, and you cannot push without committing first.
 
 ## 4. Code
