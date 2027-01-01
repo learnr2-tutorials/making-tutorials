@@ -407,7 +407,9 @@ If a drop isn't doing one of these three, cut it. Do **not** reach for a canned 
 
 ### Mentioning an earlier tutorial
 
-**Do not mention an earlier tutorial, except in special circumstances.** It is mostly a waste of the student's time, because no student goes back to review an old tutorial. Give the reminder itself, in a few words, where it is needed: *"A **repo** is a folder that Git watches, with a copy kept on GitHub,"* not *"Recall from the Workflow tutorial: a repo is …"* Cut phrases such as *"as you did in the Workflow tutorial"* and *"this tutorial assumes that you have completed …"* The special circumstance is a later tutorial that cannot work without something the student made or set up earlier, such as an API key. When students may want more than a short reminder, and the collection has a companion book, link to the exact section of the book, which is easy to open. Without such a book, leave the link out.
+**Do not mention an earlier tutorial, except in special circumstances.** It is mostly a waste of the student's time, because no student goes back to review an old tutorial. Give the reminder itself, in a few words, where it is needed: *"A **repo** is a folder that Git watches, with a copy kept on GitHub,"* not *"Recall from the Workflow tutorial: a repo is …"* Cut phrases such as *"as you did in the Workflow tutorial."* The special circumstance is a later tutorial that cannot work without something the student made or set up earlier, such as an API key. When students may want more than a short reminder, and the collection has a companion book, link to the exact section of the book, which is easy to open. Without such a book, leave the link out.
+
+**Do not say what a tutorial assumes students have already done.** No *"This tutorial assumes that you have completed the previous tutorials."* Instructors are responsible for assigning tutorials in a sensible order, and they almost always do.
 
 ### Points that often confuse students
 
