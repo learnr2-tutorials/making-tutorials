@@ -441,9 +441,9 @@ The R Terminal works the same way, with its own prompt:
 
 ````
 ```{.output}
-R 4.6.1> getwd()
+R 4.6.2> getwd()
 [1] "/workspaces/analysis-1"
-R 4.6.1>
+R 4.6.2>
 ```
 ````
 
@@ -463,10 +463,10 @@ So for a question whose evidence is `show_file("analysis.qmd")` on the chunk con
 
 ````
 ```{.output}
-R 4.6.1> show_file("analysis.qmd")
+R 4.6.2> show_file("analysis.qmd")
 #| message: false
 library(tidyverse)
-R 4.6.1>
+R 4.6.2>
 ```
 ````
 
@@ -596,10 +596,10 @@ When the content represents a **single** QMD chunk (our answer for a `show_file(
 
 ````
 ```{.output}
-R 4.6.1> show_file("analysis.qmd")
+R 4.6.2> show_file("analysis.qmd")
 #| message: false
 library(tidyverse)
-R 4.6.1>
+R 4.6.2>
 ```
 ````
 
@@ -627,7 +627,7 @@ When showing multiple commands for students to copy/paste, make sure they render
 - **Only the last chunk.** `show_file("analysis.qmd")` shows only the last chunk, so never ask the student to edit a chunk that is not the last one: the evidence would show the wrong chunk. Refine a chunk while it is still last, and start a new one when the topic moves on.
 - **An answer chunk has no option the student was not told to set.** Quarto does not echo `#|` lines, so a hidden `#| fig-width: 8` or `#| message: false` gives us a page the student cannot get: a clipped subtitle, or a message above the table. If the answer needs an option, the prompt asks for it. Otherwise make the code work at the defaults: wrap a long title or subtitle with `\n`, and use `.by` in `summarize()` so no regrouping message appears. `#| fig-alt:` is the exception, since it changes nothing the student sees.
 - **A cached chunk replays its warnings on every render.** When a chunk warns, the exercise that caches it also has the student add `#| warning: false`.
-- **The bash prompt in a faked answer** is the working directory's basename, a space, and a dollar sign: `hello-data $`, and `~ $` in the home directory. Never GitHub's stock long prompt, and never a bare `$`. The R prompt is the R version and `>`, such as `R 4.6.1>`, never a bare `>`.
+- **The bash prompt in a faked answer** is the working directory's basename, a space, and a dollar sign: `hello-data $`, and `~ $` in the home directory. Never GitHub's stock long prompt, and never a bare `$`. The R prompt is the R version and `>`, such as `R 4.6.2>`, never a bare `>`. Use the version students have now, which is the one in the course's Codespace image, and the same one throughout a collection. When the image moves to a new R, search every tutorial for the old number (`grep -rn "4\.6\." inst/tutorials`), and change it in the prompts, the prose, and any printed version string or release date. Retake pictures that show it.
 - **Refer to a tutorial by its title** in prose, never its directory name. Quote a title written out as one (*the next tutorial, "Study Design," covers…*). Short attributive references (the Hello Data tutorial) stay unquoted. Keep the directory name for paths, URLs, `run_tutorial()` calls, and ids.
 - **Every plot a topic finishes** gets `theme_minimal()`, or `theme_void()` for a map (style rules §6), and the prompt that finishes it asks for that theme, alongside the title, subtitle, and caption.
 
