@@ -632,6 +632,16 @@ library(tidyverse)
 
 Inside these blocks, placeholders such as `<your name>` and `<your-github-username>` are plain text; nothing needs HTML escaping.
 
+**Wrap long lines of code, but not output.** VS Code wraps a long line in a file, so a tutorial should too. A line that runs off to the right confuses students. Set this in the YAML header of every tutorial:
+
+```yaml
+format:
+  live-html:
+    code-overflow: wrap
+```
+
+This wraps the blocks that hold code, files or text to type, including ```` ````{verbatim} ```` blocks. It changes only the display: a wrapped line still copies as one line. ```` ```{.output} ```` blocks do not wrap, and should not, because wrapping scrambles the columns of a wide table. An early tutorial in a collection explains wrapping once, beside a picture of a wrapped line in VS Code: the line has one line number, so it is still one line.
+
 When showing multiple commands for students to copy/paste, make sure they render as separate lines. Do not let Markdown collapse separate commands into one paragraph.
 
 ### Conventions for prompts and answers
@@ -811,7 +821,7 @@ _pkgdown.yml           the package website, at https://learnr2-tutorials.github.
 .github/workflows/     R-CMD-check.yaml and pkgdown.yaml
 ```
 
-- **Each tutorial is a learnr2 Quarto document**, `inst/tutorials/<slug>/<slug>.qmd`, with `format: live-html`, `engine: knitr`, `learnr2: ordering: <n>`, and `toc-depth: 2` (which keeps the `### Exercise N` headings out of the sidebar) in its YAML header. Read learnr2's [`AGENTS.md`](https://github.com/PPBDS/learnr2/blob/main/AGENTS.md) before writing one: it is the authoring guide for the file format.
+- **Each tutorial is a learnr2 Quarto document**, `inst/tutorials/<slug>/<slug>.qmd`, with `format: live-html` (and its `code-overflow: wrap`, §6, *Displaying code verbatim in tutorials*), `engine: knitr`, `learnr2: ordering: <n>`, and `toc-depth: 2` (which keeps the `### Exercise N` headings out of the sidebar) in its YAML header. Read learnr2's [`AGENTS.md`](https://github.com/PPBDS/learnr2/blob/main/AGENTS.md) before writing one: it is the authoring guide for the file format.
 - **The boilerplate.** `## Student Information` holds `learnr2::student_info()`, and the closing `## Your Answers` holds the minutes question and `learnr2::download_answers_button(filename_prefix = "<slug>")` (§6, *Code chunk conventions*).
 - **Never** `library(learnr)`, `library(tutorial.helpers)`, child documents, a `tutorial: id:` field, `{webr}` cells, or exercise code chunks.
 - **Never mention learnr or tutorial.helpers in anything a student reads.** Students know only learnr2.
