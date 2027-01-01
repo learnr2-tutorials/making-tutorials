@@ -8,7 +8,7 @@ This is the authoring guide for **learnr2 tutorials**: the data science tutorial
 2. **The model** — what a tutorial is for, and how students work (QMD + render + Live Server; one working chunk; almost never the R Terminal; caching).
 3. **The shape of one exercise** — the canonical question pattern, the `echo = TRUE` answer, the knowledge drop; question types, including voice questions.
 4. **Structure of a whole tutorial** — Introduction / topic / Summary sequences, the sequencing guard, commits, the analysis path.
-5. **Writing rules** — prompts to AI, knowledge drops, submission evidence, tutorial-specific prose and formatting.
+5. **Writing rules** — prompts to AI, knowledge drops, points that often confuse students, submission evidence, tutorial-specific prose and formatting.
 6. **Mechanics and checking** — chunk conventions, setup chunk, answer-chunk length, data handling, data from an API, images, alt text, verbatim display, conventions for prompts and answers, checking.
 7. **From source to tutorial** — a book chapter (by default one tutorial per chapter, the book's words and figures), the source's license, an article, a statistical concept, choosing topics.
 8. **The package** — files and format, the homepage and its suggested paths, Suggests, adding and renaming a tutorial, tests and CI.
@@ -404,6 +404,12 @@ If a drop isn't doing one of these three, cut it. Do **not** reach for a canned 
 - **Discuss packages and libraries, not specific functions.** Students don't write code, so they don't need to learn individual functions — a knowledge drop should rarely name one. What students *do* need is a map of the **infrastructure**: which packages exist, what each is for, and which alternative packages they could have used for this job even though the tutorial didn't (e.g. mention **data.table** or **arrow** alongside **dplyr**; **httr2** alongside a domain API package). We teach infrastructure, not code, and packages are part of the infrastructure. When a transformation matters, teach the **concept** and the reason for it — "turning rows into columns so each variable has its own column makes plotting and modeling easier" — not the function that does it (`pivot_wider()`). The concept transfers; the function name does not.
 - No road signs ("In the next section..."). Teach something real.
 - No rhetorical questions.
+
+### Points that often confuse students
+
+Some points confuse many students, even after a tutorial has explained them. Remind students of these more than once, in several tutorials, each time at the step where the mistake happens. Keep the reminder to a sentence or two: what goes wrong, and what to do instead. Add to this list whenever a new one turns up.
+
+- **Open with Live Server works only from the Explorer.** Students right-click the file in the Source Control view, which looks a lot like the Explorer to them, and it does not work. *"The right-click only works in the Explorer, not in the Source Control view."*
 
 ### Submission evidence
 
