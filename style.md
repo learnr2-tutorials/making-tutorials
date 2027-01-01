@@ -44,6 +44,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
   - Terminal names are capitalized, including the shell name: `R Terminal` and `bash Terminal`, never "bash terminal".
   - Always name which terminal: *"In the bash Terminal, run `quarto render analysis.qmd`"*, never a bare "the Terminal". The vocabulary, as [`vscode.tutorials`](https://github.com/PPBDS/vscode.tutorials) teaches it: the **Panel** is the bottom region, **the Terminal** is the Terminal view in the Panel, and each **terminal** is one session, selected by its **tab**.
   - VS Code's file sidebar is the **Explorer**, not "File Explorer" (that is the Windows file manager).
+  - Write the names of repos, folders, and views as VS Code shows them, which is never in all caps: `codespace-starter` and **Terminal**, not `CODESPACE-STARTER` or **TERMINAL**. A picture that shows them in all caps is from an old version, so retake it.
   - Write **"Commit and push"**, never "Save and push". Saving is assumed, and you cannot push without committing first.
 
 ## 4. Code

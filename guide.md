@@ -241,18 +241,18 @@ Showing our code *and* its result, via `echo = TRUE`, is the **default for every
 
 **Text questions (the default).** `learnr2::question(text, type = "reflection", show_text = FALSE)`: one Submit, then the box locks and our answer appears after Continue, so it cannot be copied back. The prompt lives in the prose above the chunk; `text` carries a plain-text copy (no backticks or Markdown) so the downloaded answers still show what was asked, and `show_text = FALSE` keeps it from printing twice. A **screenshot question** adds `allow_image = TRUE, allow_text = FALSE` (see *Submission evidence*).
 
-**Voice questions.** `learnr2::question(text, type = "reflection", allow_audio = TRUE, allow_text = FALSE, max_seconds = 45)`: the student records a spoken answer in the browser, and our model answer appears after Continue. Voice questions are practice at talking about data and ideas, not tests (philosophy, *Build, then explain*). **Each tutorial has about three.** These are the most common types:
+**Voice questions.** `learnr2::question(text, type = "reflection", allow_audio = TRUE, allow_text = FALSE, max_seconds = 45)`: the student records a spoken answer in the browser, and our model answer appears after Continue. **Their main purpose is to check that a student is actually there**, so they are easy on purpose. They are also practice at talking about data and ideas, and never a test (philosophy, *Build, then explain*). **Each tutorial has about three.** These are the most common types:
 
 1. **Describe the graphic you just made.** *"Describe what this graphic shows."* Almost every topic ends with a graphic, so there is nearly always one to describe. Simply saying what it shows is enough.
 2. **Describe the dataset or table you just made.** *"Describe what this table shows."* Explaining what it shows in the simplest way is enough. Do not ask students to solve puzzles about why it looks that way or what it reveals.
 3. **Answer a question from the last couple of knowledge drops.** *"In your own words, what is a relative path?"* The drops she has just read give the answer, so she only has to restate it. This encourages students to read and understand the knowledge drops instead of clicking past them.
 
-**Tutorials about tools**, such as Git, terminals, or Quarto, have few graphics or tables, so most of their voice questions are the third type. They may also ask the student to describe terminal output, a file, or a web page on her screen: *"Describe what the output of `git status` shows."* Every rule below applies to these questions too.
+**Tutorials about tools**, such as Git, terminals, or Quarto, have few graphics or tables, so most of their voice questions are the third type. Do not ask the student to describe terminal output, a file, or a web page, unless the last question or two explained how to read it. *"Describe what the output of `git status` shows"* is a bad question when nobody has told her what `git status` shows. Instead, explain it in the knowledge drop, *"`git status` compares the files in your folder with what Git has saved, and reports the differences,"* and then ask her to repeat it: *"In your own words, explain what `git status` does."*
 
 Follow these rules for every voice question:
 
 - **A voice question is its own exercise.** The exercise that creates the graphic or prints the table collects its screenshot or `show_file()` evidence and shows our code and output, as usual. The voice question follows as the next exercise (or right after the last of the knowledge drops it asks about), with the prompt in the prose above the chunk, a plain-text copy in `text`, and `show_text = FALSE`, like any text question, followed by `###`, our model answer, `###`, and a knowledge drop.
-- **Straightforward for 90% of students — never a puzzle.** Ask only what is on the screen or what the last couple of knowledge drops just stated. Never ask *"why"* a graphic or table looks the way it does, what hidden pattern it reveals, *"what would happen if"*, or *"what did that command do"*, and never ask about a concept the recent drops did not just explain.
+- **Straightforward for 90% of students — never a puzzle.** The answer is either a graphic or table she just made, or something she read in the last question or two. Before you keep a voice question, point to the sentence that answers it. If there is no such sentence, change the question, or add the sentence to the knowledge drop just before it. Write the knowledge drop and the question together. Never ask *"why"* a graphic or table looks the way it does, what hidden pattern it reveals, *"what would happen if"*, or *"what did that command do"*, and never ask about a concept the recent drops did not just explain.
 - **The model answer is short, plain prose**: one to three sentences after the first `###`, where our answer always goes. For a graphic or table, state plainly what it shows and the main numbers or pattern visible on the screen (and, for a finished plot, the takeaway in its subtitle). For a knowledge-drop question, restate the point from those drops clearly.
 - **Short.** `max_seconds` between 30 and 60. `check_tutorial()` warns when a tutorial's `max_seconds` add up to more than ten minutes, because every tutorial on the same site shares about 5 MB of browser storage.
 - **Voice only.** `allow_text = FALSE`, always. A typed answer invites pasting.
@@ -398,6 +398,11 @@ Describe the **goal**, not the implementation. Students should tell AI what they
 3. **Comment on what the most recent command displayed** — point out something in the plot or table the student just produced that they probably didn't notice, or that guides them toward the next question.
 
 If a drop isn't doing one of these three, cut it. Do **not** reach for a canned infrastructure lesson to fill the slot.
+
+**Every drop teaches something true.** Two faults to look for:
+
+- *It teaches nothing.* Before you keep a drop, say what the student knows after reading it that she did not know before. *"This report is short, and you will read many like it"* has no answer. *"`git status` compares the files in your folder with what Git has saved, and reports the differences. It never changes anything, so it is always safe to run"* has one.
+- *It claims that students will do by hand what they will leave to AI.* They will not read `git status` reports, write commit messages, or type commands every day, because they will ask AI. It is still good to have a student run an underlying command once, to see what it does and to confirm that the last step worked. Say what the command shows, not that she will use it often.
 
 **The third kind is the most common.** Most knowledge drops are simply an observation about the result the student has just displayed — something interesting in the plot or table that she may not have noticed. Very often that observation leads directly into the next question, so the drop doubles as the setup for what comes next.
 
@@ -602,7 +607,8 @@ Some tutorials have students request data live, from an API that needs a key, su
 
 - Store in `images/` directory alongside `<name>.qmd`.
 - Include with plain Markdown, `![](images/example.png){width=90% fig-alt="…"}`. There is no chunk to label or hide, and the width attribute keeps the image a sensible size on screens of any width.
-- Crop a screenshot to what its sentence is about: the menu, the panel, or the button in question. It shows no email address, and no account name except the one the tutorials are worked through with.
+- Crop a screenshot to what its sentence is about: the menu, the panel, or the button in question. It shows no email address.
+- **All the pictures in a package show the same GitHub account**, and at the very least all the pictures in one tutorial do. Choose an account whose name looks like a student's, and use it for everything: screenshots, example output, and sentences such as "with your username in place of ...". A picture that shows another account must be retaken, never edited.
 
 ### Alt text
 
