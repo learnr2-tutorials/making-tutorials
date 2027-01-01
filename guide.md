@@ -430,6 +430,13 @@ If a drop isn't doing one of these three, cut it. Do **not** reach for a canned 
 
 **Do not say what a tutorial assumes students have already done.** No *"This tutorial assumes that you have completed the previous tutorials."* Instructors are responsible for assigning tutorials in a sensible order, and they almost always do.
 
+### Terms and advanced ideas
+
+**Use no term that the tutorial has not explained, and leave an advanced idea to the tutorial about it.** An early tutorial gives students the basic knowledge they need for the next step, and no more. *"The report shows a repo on a branch called `main`, with one untracked file"* uses two terms, *branch* and *untracked*, that a beginner has not met. Do not fix this by explaining them. Cut the sentence, or say the same thing in plain words: *"Git has not saved this file yet."* Branches, untracked files, and history belong in a tutorial about Git.
+
+- Real output may contain such words, because students see them on the screen. Show the output, and explain only the part they need now.
+- Before you cut an explanation, check that a later tutorial covers it. If none does, move it there.
+
 ### Points that often confuse students
 
 Some points confuse many students, even after a tutorial has explained them. Remind students of these more than once, in several tutorials, each time at the step where the mistake happens. Keep the reminder to a sentence or two: what goes wrong, and what to do instead. Add to this list whenever a new one turns up.
