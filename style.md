@@ -16,7 +16,7 @@ These rules cover the prose, facts, formatting, code, data, figures, and numbers
 
 ## 1. Prose
 
-- **Short sentences are good sentences.** One idea per sentence. Avoid semicolons almost entirely. Where you would write one, end the sentence and start another. (Semicolons inside code, transcripts, and URLs are not prose.)
+- **Short sentences are good sentences.** One idea per sentence. Do not use a semicolon unless you have a good reason to. Where you would write one, end the sentence and start another: *"AI tools read a file named `AGENTS.md` before they do anything. The file tells whichever AI you use how to work with a student."* Before you finish, search the prose and the question text for semicolons. (Semicolons inside code, transcripts, and URLs are not prose.)
 - **Every sentence teaches.** A sentence stays only if it gives a fact, or tells the reader what to notice, what to do, or why. The test: delete the sentence. If nothing is lost, leave it deleted. Cut in particular:
   - commentary on the artifact itself (*"There is no magic here --- the script says so itself"*) and narration of the reader's experience (*"You will see this shorthand throughout"*);
   - reassurance and rhetorical flourishes;
