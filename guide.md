@@ -122,14 +122,26 @@ The goal is not to teach coding — it is to teach students how to **use AI to c
 
 - These are data science tutorials. They should follow an exploratory path through data toward a useful artifact (usually a published page or website, but sometimes just a polished local document).
 - Show students **results** (plots, printed tibbles, summary statistics, rendered pages), not just the code that produced them.
-- Questions ask students to prompt AI for file edits, render, inspect output, and compare their output to ours.
+- Questions ask students to tell AI what they want, look at the rendered result, and compare it to ours.
 - Prefer many small exercises that form a data analysis path over one large prompt that solves the whole section.
+
+### Working with an agent: three steps
+
+Whenever a tutorial describes how to work with AI, it gives these steps, and no others:
+
+1. You tell the agent what you want.
+2. The agent edits the files and renders the result, usually as an HTML file.
+3. You look at the result and decide what to do next.
+
+Getting good at these steps takes lots of practice, but this is the workflow.
+
+**Students look at the result, not at the agent's changes.** We do not review, by hand, the changes an agent makes in files, and most of the time we do not look at its code. So never write *"review its changes"*, *"check the code"*, or *"let the agent edit your files, review its changes, render, and inspect the output"*. When something is wrong with the result, the student tells the agent, which is step 1 again.
 
 ### Student workflow: render + Live Server
 
 Students view all QMD output via **render + Live Server**, not by running code in the R Terminal:
 
-- After editing `analysis.qmd`, students run `quarto render analysis.qmd` in a bash Terminal.
+- After each change to `analysis.qmd`, the agent renders it. Students can also run `quarto render analysis.qmd` themselves in a bash Terminal.
 - They open `analysis.html` with Live Server once at the start (right-click in Explorer → "Open with Live Server"); it auto-refreshes on every subsequent render.
 - **"Render" is the shorthand.** Once the Introduction has set up Live Server, later exercises just say **"Render."** — not *"in a bash Terminal, run `quarto render analysis.qmd` and check your Live Server tab"* spelled out every time. The Introduction establishes the shorthand explicitly (see *Introduction exercises*); the one place you still spell out `quarto render analysis.qmd` is that first setup render, before the shorthand is introduced.
 - Render + Live Server is the **primary** interaction methodology. `Cmd/Ctrl + Enter` — running a line of QMD code in the R Terminal — is sometimes useful, and sometimes worth teaching, especially when students are first learning a new skill. But use it deliberately, not as the routine way to see output; when a tutorial is not teaching a brand-new topic, stick to render + Live Server. Rendering itself is usually delegated — students mostly tell AI to render (or run `quarto render`) — but rendering by hand with `Cmd/Ctrl + Shift + K` is fine too.
@@ -161,15 +173,15 @@ Students do their work by prompting the AI agent to edit `analysis.qmd`, then re
 
 Most exercises should follow this rhythm:
 
-1. **Edit `analysis.qmd`** — change the topic's working chunk to do something concrete (in a topic's first exercise, create that chunk). See *One evolving working chunk per topic* (§2).
-2. **Render** — students run `quarto render analysis.qmd` in a bash Terminal and inspect the rendered HTML.
-3. **Verify** — students submit evidence that they completed the exercise. Use CP/CR only for terminal command-and-response evidence.
+1. **Tell the agent what you want** — a change to the topic's working chunk in `analysis.qmd` that does something concrete (in a topic's first exercise, create that chunk). See *One evolving working chunk per topic* (§2).
+2. **The agent edits and renders, and the student looks at the result** — the rendered HTML, not the agent's changes (§2, *Working with an agent*).
+3. **Submit evidence** — students submit evidence that they completed the exercise. Use CP/CR only for terminal command-and-response evidence.
 4. **Show the expected output** — after students submit and press Continue, show our expected output, answer, plot, tibble, or representative paste. **The author (the AI agent writing the tutorial) is responsible for writing the text inside the backticks that shows students what they should see at the bottom of their rendered HTML.** Because an exercise almost always evolves the topic's *working* chunk (the last chunk in the document), this expected-output block must match that chunk's current result. Keep it accurate: when the data or analysis upstream changes, the displayed expected output has to change with it.
 5. **Knowledge drop** — insert another `###` separator so students press Continue again before seeing the knowledge drop. Then provide one or two sentences (never more without a reason; see *Knowledge drops*) that tell students what to notice, teaches domain knowledge, or foreshadows the next exercise.
 
 The canonical loop is:
 
-`prompt AI/edit analysis.qmd -> render -> inspect rendered HTML -> submit evidence -> expected output/answer -> Continue -> knowledge drop -> next exercise`
+`tell the agent -> agent edits and renders -> look at the rendered HTML -> submit evidence -> expected output/answer -> Continue -> knowledge drop -> next exercise`
 
 ### One exercise, one thing to submit
 
