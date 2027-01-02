@@ -52,7 +52,11 @@ publish)
   unset GITHUB_TOKEN
   gh auth setup-git
   user=$(gh api user --jq .login)
+  # Keep going round while `all` is still working through the others
+  while :; do
+  waiting=
   for name in $(names "$2"); do
+    grep -q " $name DONE" "$check/progress.txt" || { waiting=1; continue; }
     repo=$(sed -n 's/.*cd \/workspaces\///p' "$check/$name.run" | head -1)
     [ -n "$repo" ] || continue   # already published
     cd "/workspaces/$repo" || continue
@@ -69,6 +73,9 @@ publish)
     git push -q -u origin main
     cp "$check/full/$name.run" "$check/$name.run"
     steps "$name" "$(grep -oP '^@@ \K(?!-|summary|your)\S+' "$check/$name.run" | tail -1)"
+  done
+  [ -n "$waiting" ] || break
+  sleep 60
   done ;;
 pages)
   mkdir -p "$check/answers"
