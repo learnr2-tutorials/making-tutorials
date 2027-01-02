@@ -90,7 +90,7 @@ pages)
       [ "$(grep -c " $name DONE" "$check/progress.txt")" -ge 2 ] || { waiting=1; continue; }
       url=http://127.0.0.1:7446/$3/$name/
       "$tools/start_server.sh" "$3" "$name"
-      for _ in $(seq 90); do curl -sf -o /dev/null "$url" && break; sleep 2; done
+      for _ in $(seq 90); do curl -sf "$url" | grep -q data-learnr2-question && break; sleep 2; done
       python3 "$tools/answer_page.py" "$url" ~/.cache/R/learnr2/_check/"$name.json" \
         "$answers" "$4" "$5" 2>&1 | tail -4 | tee -a "$check/progress.txt"
       [ -e "$answers" ] && [ -n "${SEND_TO:-}" ] && "$tools/send_files.sh" "$SEND_TO" answers "$answers"
