@@ -11,7 +11,9 @@
 # no GitHub sign-in: each repo pushes to a stand-in on this machine. `publish`
 # needs `gh` to be signed in, points each repo at GitHub, and finishes the
 # tutorial. So the person can sign in at any time before `publish`. Results are
-# in ~/.check/progress.txt, and the answer files in ~/.check/answers/.
+# in ~/.check/progress.txt, and the answer files in ~/.check/answers/. With
+# SEND_TO=owner/repo, `pages` also sends each answer file with send_files.sh.
+# `publish` and `pages` can run while `all` is still running.
 set -uo pipefail
 tools=$(cd "$(dirname "$0")" && pwd)
 check=~/.check
@@ -79,11 +81,21 @@ publish)
   done ;;
 pages)
   mkdir -p "$check/answers"
-  for name in $(names "$2"); do
-    url=http://127.0.0.1:7446/$3/$name/
-    "$tools/start_server.sh" "$3" "$name"
-    for _ in $(seq 90); do curl -sf -o /dev/null "$url" && break; sleep 2; done
-    python3 "$tools/answer_page.py" "$url" ~/.cache/R/learnr2/_check/"$name.json" \
-      "$check/answers/$name-answers.json" "$4" "$5" 2>&1 | tail -4 | tee -a "$check/progress.txt"
+  # Each tutorial is answered once `all` and `publish` have both finished it
+  while :; do
+    waiting=
+    for name in $(names "$2"); do
+      answers=$check/answers/$name-answers.json
+      [ -e "$answers" ] && continue
+      [ "$(grep -c " $name DONE" "$check/progress.txt")" -ge 2 ] || { waiting=1; continue; }
+      url=http://127.0.0.1:7446/$3/$name/
+      "$tools/start_server.sh" "$3" "$name"
+      for _ in $(seq 90); do curl -sf -o /dev/null "$url" && break; sleep 2; done
+      python3 "$tools/answer_page.py" "$url" ~/.cache/R/learnr2/_check/"$name.json" \
+        "$answers" "$4" "$5" 2>&1 | tail -4 | tee -a "$check/progress.txt"
+      [ -e "$answers" ] && [ -n "${SEND_TO:-}" ] && "$tools/send_files.sh" "$SEND_TO" answers "$answers"
+    done
+    [ -n "$waiting" ] || break
+    sleep 60
   done ;;
 esac
